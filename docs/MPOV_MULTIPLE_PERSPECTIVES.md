@@ -82,3 +82,12 @@ A functional MPOV implementation should pass independent cases in which:
 No new table, independent narrative engine, mandatory source-school taxonomy, or runtime change follows automatically from this document. Use existing **SAS/CIN/SPP**, provenance, perspective, template, and view components where they can support the intended behavior. New mechanisms require concrete counterexamples and tests.
 
 See also [Project Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) and [Vernadsky and the Common Scientific Apparatus](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md).
+
+## 8. Alternative readings versus perspectives
+
+A text may admit multiple interpretations before any contextual perspective is selected. A source assertion and its alternative contextual readings must not be conflated with different authors' statements, conflicting source accounts or independent corroboration. Surrounding evidence can resolve a linguistic ambiguity; otherwise alternatives remain qualified or held. MPOV can display supported situated interpretations, but does not automatically promote every reading to an established SPP. [LegalRuleML's representation of alternative interpretations](https://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/os/legalruleml-core-spec-v1.0-os.html) provides a comparative research direction, not a direct equivalence to CIN or a new implementation requirement.
+
+
+## S07 research observation — competing readings and rule applicability (non-normative)
+
+The LegalRuleML standard, §4.2.4 and Annex F examples 11–12, represent competing formal interpretations and their source associations. Two readings of one passage need not be two attributed perspectives. Keep source occurrence, CIN reading and SPP content distinct; do not invent an interpreter, merge incompatible readings, or use a generic context link as evidence of equivalence. A qualified exception or a priority between applicable rules is not inherently a disagreement between perspectives. The MPOV presentation should expose the scope and provenance of each grounded interpretation, not arbitrate legal validity. This is a comparison with a formalism, not a change to the MPOV contract.

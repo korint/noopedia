@@ -3,6 +3,9 @@
 **Document role:** guiding requirements for contextual selection, grouping, prioritization, and ordering.  
 **Implementation status:** a design principle and evaluation target, not proof of a deployed end-to-end ranking mechanism.
 
+
+**Graph-driven formation:** Molecules may be discovered from typed local and reciprocal cross-object atom vectors **before** choosing an article template. Typed link semantics, scope, accepted/candidate state and grouping policy determine which edges are structural, mandatory dependencies, contrasts or weak search hints. A semantic link is not automatically a grouping rule: a required premise and an incidental association have different roles. A template then selects and orders such compositions, without making an atom's place in a source its permanent narrative order.
+
 ## 1. Core principle
 
 **Atomic knowledge in Noopedia does not have one universal, permanent importance rank.**
@@ -193,6 +196,10 @@ The quality of automatic molecular assembly should be evaluated on these indepen
 
 **Implementation boundary:** These principles are design and evaluation criteria, not evidence that an automatic ranking pipeline already meets them. They do not mandate a new database schema.
 
+## Detailed molecular model (design candidate)
+
+A more detailed, **unimplemented** design explores contextual versus reusable molecules, member roles, link classes, dependency closure, explanation and historical-perspective profiles, optional persistent identifiers, reproducible builds, source binding and negative controls. It does **not** convert this ranking policy into a new fact type or mandate a durable molecule table.
+
 ## Cross-source narrative feasibility research
 
-Context-dependent grouping and ranking are design principles rather than proven narrative-generation quality. The [TS001 experiment](RESEARCH_TESTS_AND_RESULTS.md) tests whether an unordered cross-source atom pool can be assembled into distinct, faithful texts under different output templates, with independent review and negative controls. **Current evidence status: `NOT_RUN`.**
+Context-dependent grouping and ranking are design principles rather than proven narrative-generation quality. The [TS001 experiment](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly) tests whether an unordered cross-source atom pool can be assembled into distinct, faithful texts under different output templates, with independent review and negative controls. **Current evidence status: `NOT_RUN`.**

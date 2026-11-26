@@ -7,15 +7,11 @@
 
 The ideas of **Vladimir Ivanovich Vernadsky**, especially scientific thought as a planetary phenomenon, the growth of the common scientific apparatus, and the noosphere, are the intellectual starting point of **Noopedia**. They do not serve merely as an analogy for a software architecture devised for unrelated reasons.
 
-Vernadsky wrote in §61 of *Scientific Thought as a Planetary Phenomenon*:
-
-> Every scientific fact and every scientific observation, wherever and by whomever it has been made, enters a unified scientific apparatus. There it is classified and brought into a common form, and immediately becomes a shared resource for criticism, reflection, and scientific work.
-
-*English translation prepared for this project from the Russian passage taken from the Russian passage; not presented as an official published English translation. “Shared resource” conveys the idea of common intellectual access and does not by itself define the legal copyright status of an individual source.*
+In §61 of *Scientific Thought as a Planetary Phenomenon*, Vernadsky treats observations as contributions to a shared scientific apparatus regardless of who made them or where. Classification and common forms help other researchers examine them, challenge conclusions, and use the observations in further inquiry. This paraphrases his account of scientific access; it does not imply that individual sources are exempt from copyright.
 
 This is a philosophical point of departure, not an engineering blueprint. In the same section Vernadsky also emphasizes the conditions in which science can develop, including broad dissemination of scientific knowledge and freedom of scientific inquiry. A common apparatus must be useful for **critique and further investigation**, rather than an apparatus that merely stores authoritative conclusions.
 
-**Source:** V. I. Vernadsky, *Научная мысль как планетное явление* (*Scientific Thought as a Planetary Phenomenon*), §61, chapter 3. [Read the Russian text of §61](https://infoliolib.ru/philos/vernadsky/nmysl3.html). Bibliographic reference: Vernadsky, *Философские мысли натуралиста* (Moscow: Nauka, 1988); also published in *Размышления натуралиста*, book 2 (Moscow: Nauka, 1977, with omissions). The [Archive of the Russian Academy of Sciences](https://www.arran.ru/node/1369) documents the latter publication history.
+**Source:** V. I. Vernadsky, *Scientific Thought as a Planetary Phenomenon*, §61, chapter 3. [Read the Russian text of §61](https://infoliolib.ru/philos/vernadsky/nmysl3.html). Bibliographic reference: Vernadsky, *Filosofskie mysli naturalista* (Moscow: Nauka, 1988; in Russian); also published in *Razmyshleniia naturalista*, book 2 (Moscow: Nauka, 1977, with omissions). The [Archive of the Russian Academy of Sciences](https://www.arran.ru/node/1369) documents the latter publication history.
 
 ## 2. The aim: a common human scientific apparatus
 
@@ -29,7 +25,7 @@ Human knowledge has been preserved in books, papers, records, observations, arch
 - relationships between otherwise separated areas of knowledge can be made discoverable;
 - differing perspectives, interpretations, and competing explanations can coexist without being collapsed into one unattributed narrative;
 - corrections, counterarguments, and revisions can remain visible in the history of knowledge;
-- gaps, contradictions, unanswered questions, and new lines of inquiry can become discoverable and actionable.
+- researchers can identify gaps, contradictions, and unanswered questions, then decide what to investigate.
 
 The goal is therefore **not simply to digitize, summarize, or collect the knowledge already in existence**. The proposed apparatus should also help people **create further knowledge**. The proposal may influence other independent research efforts even if its eventual technical realization is very different from the current design.
 
@@ -63,7 +59,7 @@ A human correction to an initial machine interpretation is part of scientific an
 
 A shared structure could enable forms of research that are difficult when knowledge remains isolated in individual documents: finding previously overlooked connections, comparing historical explanations, discovering contradictions between domains, revealing missing evidence, and generating more precise questions for human investigation.
 
-This is the potentially transformative direction of the project. Better **organization of knowledge** may alter the conditions under which **new knowledge is created**. Its value is therefore not limited to reading an encyclopedia or reusing extracted facts.
+The hypothesis is that organizing existing knowledge differently can change which questions researchers notice and which ones they can investigate. That is a research aim beyond reading an encyclopedia or reusing extracted facts.
 
 A conceptual hypothesis, not a prediction:
 

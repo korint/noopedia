@@ -101,7 +101,7 @@ The outcome is a reviewed *candidate* for the current admission system. Even an 
 
 ## 5. What constitutes independent work?
 
-**Different API keys do not necessarily produce independent evidence.** Keys can belong to different owners but call the same provider, model, snapshot, prompt, or shared upstream service. Likewise, two Python workers can copy one another's outputs, and two different model families can share systematic errors.
+**Different API keys do not necessarily produce independent evidence.** Different contributors can use the same provider, model snapshot, prompt, or upstream service. Likewise, two Python workers can copy one another's outputs, and two different model families can share systematic errors.
 
 To make redundancy meaningful, track at least:
 
@@ -190,15 +190,15 @@ Use authenticated transport, scoped worker identity, server-issued leases, rate 
 3. **Run B:** Contributor 2's Python worker independently obtains `T-042` without seeing A and submits a candidate using a locally held key or local model.
 4. The coordinator validates both envelopes and compares their normalized meaning, qualifiers, and evidence anchors. If they disagree materially, it holds the task.
 5. If they agree, **Run V:** the server requests a separate source-grounded critique, using Contributor 3's authorized API budget or its own key, or performs an approved equivalent independent review.
-6. Only a candidate that passes this review proceeds to the existing Noopedia admission machinery. No worker can bypass source support, epistemic limits, review requirements, or publication gates.
+6. Only a candidate that passes this review proceeds to Noopedia's existing acceptance checks. No worker can bypass source support, epistemic limits, review requirements, or publication gates.
 
 This example is an intended control flow, **not a measured reliability claim**. It illustrates how one person contributes API funding, another contributes execution, and a third resource can fund verification.
 
 ## 13. Decisions reserved for implementation planning
 
-Before writing a production service, establish the authoritative existing code paths, the exact task/prompt/schema contract, source-rights rules, accepted worker authentication, provider integrations, secure donated-key custody, actual cost ceilings, what qualifies as a separate trust domain, benchmark adjudication ownership, and how review outcomes map to current HOLD/READMITTED/other states. None of these decisions should be hidden inside a “simple” worker script.
+Before building a production service, identify where it would connect to the existing system. Specify task, prompt, and schema versions; which sources may be shared; how workers authenticate; which providers are supported; how donated keys are stored and revoked; and what each run may cost. Define when runs count as independent, who resolves benchmark disagreements, and which review outcomes hold or readmit a candidate.
 
-A first standalone Python worker plus a small **non-production coordinator adapter** would be a reasonable experiment after repository inspection. Prefer the smallest integration surface and avoid modifying core Pi/workflow or Noopedia components until an independently reviewed need is demonstrated.
+An initial experiment could pair a standalone Python worker with a small **non-production coordinator adapter**. Keep it separate from the core system unless independent review establishes a need to integrate it.
 
 ## 14. Related documentation
 

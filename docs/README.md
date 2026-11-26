@@ -1,27 +1,47 @@
-# Noopedia — Documentation
+# Noopedia — Documentation Guide
 
-**Noopedia is a concept and an evolving research project proposing a new approach to the organization of human knowledge.** Its aim is not confined to an encyclopedia or any particular technical system. Inspired by Vernadsky's account of scientific thought and the noosphere, it asks how a shared, evolving structure of knowledge could support further human inquiry.
+Noopedia asks how knowledge can be accumulated, connected, corrected, and reused so that the resulting structure helps people discover and investigate new questions. The project is a research concept with experimental implementations, not a finished encyclopedia or a claim about what a live service can do.
 
-The idea is meaningful **before its software realization is complete**. Its methods, principles, and possible forms remain open to investigation and change. The three present guiding principles are **unity, continuity, and commonality of knowledge**.
+## Purpose and intellectual foundations
 
-## Start here
+- [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) — the guiding question, the project's objectives, and the principles of unity, continuity, and commonality of knowledge.
+- [Vernadsky, the Noosphere, and a Common Human Scientific Apparatus](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) — the intellectual roots of the project and the limits of the analogy.
+- [MPOV — Multiple Perspectives](MPOV_MULTIPLE_PERSPECTIVES.md) and [Evolution of Understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md) — how to present situated perspectives and the history of changing explanations without collapsing their differences or treating all claims as equally warranted.
 
-1. [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) — the concept, central question, intellectual purpose, and research directions.
-2. [About Noopedia](ABOUT.md) — short public statement and credits.
-3. [Vernadsky, the Noosphere, and the Scientific Apparatus](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) — origins and the open question of the noosphere's future.
-4. [MPOV — Multiple Perspectives](MPOV_MULTIPLE_PERSPECTIVES.md) — situated projections over shared knowledge.
-5. [Evolution of Understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md) — how articles should represent changes in human understanding.
-6. [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) — meaning, evidence, and uncertainty.
-7. [Knowledge Atoms and Structural Model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) — initial conceptual anatomy of atoms, SAS/CIN/SPP roles, semantic constraints, provenance, and typed relations (not a database migration).
-8. [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md) — why meaning is reusable beyond an original text's order, how templates compose new narratives, and how originals and citations remain inspectable.
-9. [Research Tests and Recorded Results](RESEARCH_TESTS_AND_RESULTS.md) — TS001 and its ten subtests, result statuses, and the requirement to publish conclusions in the main documentation.
-10. [Contextual Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md) — how knowledge can be recombined without changing its evidential meaning.
-11. [Technical Foundations](TECHNICAL_FOUNDATIONS.md) — basic proposed processing mechanisms.
-12. [Knowledge Lifecycle and Architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) — conceptual system map.
-13. [Noopedia@home](DISTRIBUTED_VOLUNTEER_PROCESSING.md) — voluntary distributed computing and double processing with independent verification.
-14. [Documentation Scope](DOCUMENTATION_SCOPE.md) — what is proposed, designed, and actually evidenced.
-15. [File Index](FILE_INDEX.md) — complete index of the published documentation.
+## Knowledge model and methodology
 
-## Scope
+- [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) — what it means to preserve meaning, uncertainty, attribution, and evidence. Source support is not independent verification.
+- [Knowledge Atoms and Structural Model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) — units of source-grounded meaning and the distinct roles of source assertion (SAS), contextual interpretation (CIN), and normalized proposition (SPP).
+- [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md) — how reusable knowledge remains linked to exact original evidence and what a new narrative may and may not change.
+- [Context-Dependent Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md) — how related atoms can be grouped and selected for different outputs without assigning them a single global narrative order.
 
-These documents describe the project concept, research questions, and proposed technical principles. They do not, by themselves, establish that the described capabilities are implemented or deployed.
+## Architecture and implementation boundaries
+
+- [Knowledge Lifecycle and Architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) — follow evidence from original sources through interpretation, review, assembly, and presentation.
+- [Technical Foundations](TECHNICAL_FOUNDATIONS.md) — proposed storage, processing, provenance, and verification constraints. This is not an API or a description of a deployed system.
+- [Noopedia@home](DISTRIBUTED_VOLUNTEER_PROCESSING.md) — a research proposal for volunteer processing and independent checks, not a service that accepts contributions today.
+
+## Development status and ways to contribute
+
+- [Project Status](PROJECT_STATUS.md) — scoped prototype findings, negative results, and experiments that have not run.
+- [Documentation Scope and Evidence Boundaries](DOCUMENTATION_SCOPE.md) — how to distinguish philosophical claims, design candidates, scoped experiments, and verified runtime behavior.
+
+Researchers can start with a specific representation gap or an evaluation confound described in the status page. Developers can trace a proposed invariant from the architecture to a concrete example in the model documents. Potential contributors can identify a counterexample, document the original evidence and intended meaning, and state what would distinguish a design flaw from an extraction or presentation error. The architecture is subject to revision when such evidence warrants it.
+
+## Scientific foundations and research
+
+- [Related Research and References](RELATED_RESEARCH_AND_REFERENCES.md) — annotated bibliography, source-access levels, and the limits of the comparisons.
+- [Comparative Semantic Research Program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) — questions, hypotheses, controls, staged literature comparisons, and open problems.
+- [Research Tests and Recorded Results](RESEARCH_TESTS_AND_RESULTS.md) — scoped findings, experiment dispositions, and [what evidence is available here](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
+- [Research Notes](research/README.md) — individual empirical and methodological studies, including limitations and the TS001 plan.
+
+## Detailed design candidates and reference
+
+These documents specify options and testable invariants. None of the candidate specifications defines the deployed interface or authorizes a migration.
+
+- [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md) and [Atom Types, Properties, Links, and Vectors](ATOM_TYPES_PROPERTIES_LINKS_AND_VECTORS.md) — expression forms, qualifiers, predicate and argument roles, and the historical mapping that motivated the design.
+- [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md) and [Source Registry and Text-Span References](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md) — addresses, revisions, reciprocal references, and version-specific evidence coordinates.
+- [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md) and its [experimental YAML companion](ATOM_VECTOR_RELATIONS_PROPOSED.yaml) — proposed typed links, inverses, and grouping roles. The YAML is a research fixture, not a runtime registry.
+- [Knowledge Molecules and the Composition Model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) — alternative membership and composition rules with proposed tests.
+- [English as Semantic Syntax for Atoms](ENGLISH_AS_SEMANTIC_SYNTAX_FOR_ATOMS.md) — a linguistic analogy and worked examples of context, negation, attribution, and scope.
+- [Research Glossary](reference/GLOSSARY.md) — terminology used in these documents, not historical operational policy.

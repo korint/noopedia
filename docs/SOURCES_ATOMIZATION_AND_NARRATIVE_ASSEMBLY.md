@@ -1,5 +1,8 @@
 # Noopedia — Original Sources, Atomization, and Narrative Assembly
 
+**Source address convention (design candidate).** For exact textual provenance in object-contained atoms, use `[source_id INT, start INT, end INT]` with immutable numbered source texts and half-open UTF-8 byte spans. This locator identifies evidence, not what follows from it.
+
+
 **Document role:** conceptual and architectural foundations for separating source expression, reusable knowledge, and newly composed representations. This document states principles, design boundaries, and research questions; it does not claim that the whole workflow has been implemented or validated.
 
 ## 1. The central principle
@@ -112,6 +115,18 @@ Reversibility therefore has at least three distinct meanings:
 1. **Evidence reversibility:** from a generated assertion, recover the source(s), version(s), and specific evidence supporting it. This is an essential design goal.
 2. **Semantic re-expression:** from selected, grounded knowledge, produce an alternative explanation with equivalent material meaning and clearly marked qualifications. This is an experimental goal that can be evaluated.
 3. **Verbatim reconstruction:** reproduce the exact original document. This is **not** something semantic atomization promises. Where an exact original is needed and rights permit, retrieve or display the authenticated original; do not fabricate it by generation.
+
+### 4.4. Natural-language grammar as a source program — a bounded analogy
+
+English can be treated as *program-like input syntax* during atomization: `if`, `not`, possessive forms, reference words, tense/aspect and phase-bearing verbs contribute instructions that constrain a semantic interpretation. For example, `Mary's blouse was getting wet` and `Mary's blouse got wet` share referents but differ in process versus change of state. `They finished reading` is not equivalent to `They were reading`. English remains a natural language with ambiguity and contextual interpretation; these examples do **not** make it a deterministic programming language or privileged ontology.
+
+Conceptually, extraction resembles a compiler front end **only to the extent that it retains source locations, operands, roles, operators, scope and unresolved ambiguity**. A generator resembles a pretty-printer only when it is constrained by the meaning representation and receives no verbatim input text. Unlike machine code, an atom set is not guaranteed to reconstruct the author's exact language or all rhetorical effects. Separate tests should locate loss at extraction, representation and reconstruction, and distinguish an unsupported added cause or attribution from acceptable paraphrase. This analogy is research guidance, not a requirement for new atom fields.
+
+### 4.5. Context-aware decomposition and explicit semantic dependencies
+
+Atomization must be contextual before it is compact. A referent, assertion scope, event phase, or state interpretation may be established outside the sentence that contains it. Extract the target meaning with its evidence and dependencies, keeping supplied context distinct from the assertion itself. A context reference is not a license to add every nearby statement to the target or to assert an inferred causal connection. Preserve unresolved readings if the context does not settle them. Different language forms may express the same semantic content.
+
+Related work includes [Claimify](https://aclanthology.org/2025.acl-long.348/) and [DnDScore](https://aclanthology.org/2025.emnlp-main.1205/) on extraction and context, [MinIE](https://aclanthology.org/D17-1278/) on compact annotated extractions, [UMR](https://aclanthology.org/2024.lrec-main.229/) on document-level semantics, and [DisSim](https://aclanthology.org/W19-8662/) on linked context. These motivate controlled comparisons; they are not evidence of Noopedia's implementation.
 
 ## 5. Source order, semantic dependencies, and presentation order
 
@@ -355,16 +370,16 @@ The long-term goal is not to eliminate original texts or enforce one way of tell
 
 The first dedicated experimental program for this idea is **TS001 — Cross-Source Knowledge-to-Narrative Assembly**. It asks whether **unsequenced atoms extracted from different, separately attributed source versions** can be selected, grouped and written into original coherent explanations without copying any source's exposition order and without adding unsupported facts. It is not enough to show that an LLM writes fluent prose from a single summarized article.
 
-The ten registered subtests are `TS001.01` (corpus/input integrity), `TS001.02` (order independence), `TS001.03` (template sensitivity), `TS001.04` (cross-source assembly), `TS001.05` (evidence/citation integrity), `TS001.06` (semantic constraints), `TS001.07` (MPOV/history of understanding), `TS001.08` (blind baseline comparison), `TS001.09` (source updates/replay), and `TS001.10` (negative controls). The [test registry](RESEARCH_TESTS_AND_RESULTS.md) records the subtests, evaluation requirements, and observed outcomes.
+The ten registered subtests are `TS001.01` (corpus/input integrity), `TS001.02` (order independence), `TS001.03` (template sensitivity), `TS001.04` (cross-source assembly), `TS001.05` (evidence/citation integrity), `TS001.06` (semantic constraints), `TS001.07` (MPOV/history of understanding), `TS001.08` (blind baseline comparison), `TS001.09` (source updates/replay), and `TS001.10` (negative controls). [Project Status](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly) records whether the study has run and what evidence is required.
 
 **Evidence status: `NOT_RUN`.** Preparing the protocol does not establish that Noopedia can carry out these operations in a working system.
 
-**Mandatory result propagation:** every concluded TS001 run, including `FAIL`, `PARTIAL` or `INCONCLUSIVE`, must update **this main document** with a dated, source-scoped finding and the limits of the claim; update the [canonical results register](RESEARCH_TESTS_AND_RESULTS.md) with all ten dispositions and auditable evidence links; update the [atom model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) for established lessons and the [technical foundations](TECHNICAL_FOUNDATIONS.md) only for demonstrated runtime behavior. The published findings must remain linked to retained raw evidence and independent reviews; an unverified summary is not sufficient to close TS001.
+**Mandatory result propagation:** every concluded TS001 run, including `FAIL`, `PARTIAL` or `INCONCLUSIVE`, must update **this main document** with a dated, source-scoped finding and the limits of the claim; record all ten dispositions and auditable evidence links in the project's detailed research results registry and reflect the outcome in [Project Status](PROJECT_STATUS.md); update the [atom model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) for established lessons and the [technical foundations](TECHNICAL_FOUNDATIONS.md) only for demonstrated runtime behavior. The published findings must remain linked to retained raw evidence and independent reviews; an unverified summary is not sufficient to close TS001.
 
 ## Related documentation and source background
 
 - [Knowledge Atoms and Structural Model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) — preliminary logical anatomy and traceable interpretation model.
-- [TS001 — Research Tests and Results](RESEARCH_TESTS_AND_RESULTS.md) — named subtests, publication obligation, and current evidence status.
+- [TS001 — Cross-Source Knowledge-to-Narrative Assembly](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly) — planned tests and current evidence status.
 - [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) — why Noopedia investigates a different organization of human knowledge.
 - [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) — meaning, support, uncertainty, and non-inflation during assembly.
 - [Context-Dependent Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md) — relevance, grouping, output templates, coverage, and ordering.
@@ -373,3 +388,21 @@ The ten registered subtests are `TS001.01` (corpus/input integrity), `TS001.02` 
 - [MPOV — Multiple Perspectives](MPOV_MULTIPLE_PERSPECTIVES.md) and [Evolution of Understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md) — situated projections and historical shifts in understanding.
 
 **Research boundary:** These are intended principles and evaluation directions, not a claim of implemented lossless atomization, complete source archiving, universally verified claims, or production-ready narrative generation.
+
+
+## The knowledge unit and source structure (S02)
+
+**The unit of atomization is a unit of knowledge precisely defined by the source, not a sentence or an arbitrary text fragment.** Knowledge need not inherit the grammatical structure, sentence boundaries or exposition order of the original. One sentence may contain multiple semantic units; one unit may require context and evidence from several sentences, a table or a definition. Keep its source-grounded meaning, necessary operands, conditions, attribution, temporal binding and exact evidence traceable independently of the chosen presentation. Source-defined does not mean universally verified or necessarily unambiguous: where the source does not settle a reading, preserve or hold that uncertainty. Retain original sequence and its meaning-bearing effects as source information, but do not make that sequence an intrinsic order of the knowledge corpus. This clarifies §§4–5, without changing the existing atom model.
+
+
+## Research note — contextual atomization (S04, proposal only)
+A processing block is not a knowledge unit. Investigate minimal sufficient context by resolving dependencies to earlier/later statements, definitions, table headers and attribution, rather than imposing a universal sentence window. The assertion and its disambiguating spans retain different roles; question framing is not evidence. Preserve source-defined meaning with inline qualifiers or mandatory resolvable references; do not discard unambiguous content merely because another component is unresolved. This is a proposed method, not a change to the extraction or storage contract.
+
+
+## S08 research synthesis — source-defined units and faithful composition (non-normative)
+Text boundaries do not determine the boundaries of knowledge, but all source-defined semantic obligations must remain supported and interpretable. Claimify context and coverage, MinIE annotations, UMR scope, and [MATRES](https://aclanthology.org/P18-1122/) ordering motivate distinguishing the processing window, the knowledge unit, its evidence span, and its required context. Concision must not delete meaning or promote an embedded clause into an assertion. Preserve unresolved alternatives; do not assume missing time or author content. Matching final strings does not establish faithful internal representation.
+
+
+## Research note — LIT-C: semantic completeness and surface freedom
+
+Sentence splitting and semantic atomization have different boundaries. Figure 1 of [Transforming Complex Sentences into a Semantic Hierarchy](https://aclanthology.org/P19-1333/) illustrates a potential change of aggregate quantity scope after distribution over a list (analytical counterexample, not an author-reported error rate). Preserve the complete source-defined expression or an equivalent scoped representation; unresolved grouping of operands must not produce asserted extra facts. Conversely, several faithful verbalizations of the same admitted payload may differ in word order, sentences, referring expressions and aggregation; see the [WebNLG+ shared task](https://aclanthology.org/2020.webnlg-1.7/). Assess coverage, correct roles/scope, unsupported additions and source fidelity independently of fluency and text structure. In a source-blind composer trial keep the full source and adjudicated obligation ledger outside the composer but accessible to the reviewer. Do not confuse anchor integrity with semantic entailment, or the EXACT_MATCH fast-path with internal validation. These are evaluation considerations, not proposed admission rules.

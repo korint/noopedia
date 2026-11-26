@@ -1,0 +1,363 @@
+# Draft machine-readable relation lookup; NOT an adopted runtime standard.
+document: Noopedia atom-vector relation registry (design candidates)
+status: PROPOSED_NOT_IMPLEMENTED
+note: 'Source of definitions: ATOM_VECTOR_RELATION_CATALOG.md. Do not import as a production enum without review.
+  Each pair is one logical relation recorded in reciprocal object BLOB half-links.'
+address:
+- object_id_INT
+- local_atom_id_INT
+required_logical_edge_fields:
+- kind
+- source_atom_address
+- target_atom_address
+- edge_ref
+- scope
+- status
+- evidence_or_rationale
+- catalog_revision
+relation_pairs:
+- candidate_id: V01
+  forward: CAUSE_TO
+  inverse: CAUSED_BY
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Causal influence from source described event/process to target; never inferred from chronology.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: causing_event_description
+  target_role: affected_event_description
+  required_scope_or_review: causal mechanism and applicability
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V02
+  forward: CONTRIBUTES_TO
+  inverse: INFLUENCED_BY
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Contributory influence; not necessarily sole or sufficient cause.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: influencing_event_or_factor
+  target_role: influenced_event_or_state
+  required_scope_or_review: extent, attribution, and effect scope
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V03
+  forward: PRECEDES
+  inverse: FOLLOWS
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Time precedence, not causality.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: earlier_event_or_state
+  target_role: later_event_or_state
+  required_scope_or_review: compatible temporal basis, uncertainty
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V04
+  forward: TEMPORALLY_OVERLAPS
+  inverse: TEMPORALLY_OVERLAPS
+  symmetric: true
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Overlapping intervals in compatible time frames.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: interval_a
+  target_role: interval_b
+  required_scope_or_review: interval overlap and time frame
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V05
+  forward: STATE_CHANGES_TO
+  inverse: STATE_CHANGES_FROM
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: World-state transition for the same resolved referent.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: earlier_state_claim
+  target_role: later_state_claim
+  required_scope_or_review: same referent and world validity intervals
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V06
+  forward: SAME_EVENT_AS
+  inverse: SAME_EVENT_AS
+  symmetric: true
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Reviewed event co-reference; avoid generating all pairwise links.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: event_description_a
+  target_role: event_description_b
+  required_scope_or_review: reviewed same-event identity
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V07
+  forward: PART_OF_EVENT
+  inverse: HAS_EVENT_PART
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Part-whole between described occurrence and event.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: part_event_or_phase
+  target_role: parent_event
+  required_scope_or_review: event identity and part/whole scope
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V08
+  forward: QUALIFIES
+  inverse: QUALIFIED_BY
+  symmetric: false
+  grouping_role: mandatory
+  endpoint_kind: atom_to_atom
+  meaning: Material qualifier constraining another atom.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: qualifier_claim
+  target_role: qualified_claim
+  required_scope_or_review: which portion of target is qualified
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V09
+  forward: REQUIRES_CONTEXT
+  inverse: CONTEXT_FOR
+  symmetric: false
+  grouping_role: mandatory
+  endpoint_kind: atom_to_atom
+  meaning: Another atom is required to interpret content faithfully.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: context_dependent_claim
+  target_role: required_context_claim
+  required_scope_or_review: specific source-context obligation
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V10
+  forward: HAS_PRECONDITION
+  inverse: PRECONDITION_FOR
+  symmetric: false
+  grouping_role: mandatory
+  endpoint_kind: atom_to_atom
+  meaning: Antecedent of conditional/rule; no assertion that antecedent occurred.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: conditional_or_rule_atom
+  target_role: antecedent_expression_atom
+  required_scope_or_review: the IF/THEN scope, not occurrence
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V11
+  forward: DEPENDS_ON
+  inverse: DEPENDENCY_OF
+  symmetric: false
+  grouping_role: mandatory
+  endpoint_kind: atom_to_atom
+  meaning: Premise dependency; groups may be jointly required.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: dependent_claim
+  target_role: premise_claim
+  required_scope_or_review: complete premise group if jointly necessary
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V12
+  forward: EXPLAINS
+  inverse: EXPLAINED_BY
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Explanation supported by sources or reviewed reasoning.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: explaining_claim
+  target_role: explained_claim
+  required_scope_or_review: explanation type, evidence, and uncertainty
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V13
+  forward: SUPPORTS_ARGUMENT
+  inverse: ARGUED_FROM
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Offered premise in argument, not automatic entailment.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: premise_claim
+  target_role: conclusion_claim
+  required_scope_or_review: argument attribution and non-entailment caveat
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V14
+  forward: CHALLENGES
+  inverse: CHALLENGED_BY
+  symmetric: false
+  grouping_role: contrast
+  endpoint_kind: atom_to_atom
+  meaning: Criticism/challenge that may not logically contradict.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: challenger_claim
+  target_role: challenged_claim
+  required_scope_or_review: speaker, grounds and target of criticism
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V15
+  forward: CONTRADICTS
+  inverse: CONTRADICTS
+  symmetric: true
+  grouping_role: contrast
+  endpoint_kind: atom_to_atom
+  meaning: Incompatibility under matching scope, not disagreement alone.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: claim_a
+  target_role: claim_b
+  required_scope_or_review: same relevant referents, modality and temporal scope
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V16
+  forward: DERIVED_FROM
+  inverse: DERIVATION_INPUT_TO
+  symmetric: false
+  grouping_role: mandatory
+  endpoint_kind: atom_to_atom
+  meaning: Explicit derivation provenance and complete premise set.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: derived_output
+  target_role: derivation_input
+  required_scope_or_review: method, version and full input group
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V17
+  forward: CORRECTS
+  inverse: CORRECTED_BY
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Correction of earlier interpretation, not world state change.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: new_interpretation
+  target_role: old_interpretation
+  required_scope_or_review: correction rationale and history
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V18
+  forward: SOURCE_VERSION_REVISES
+  inverse: REVISED_BY_SOURCE_VERSION
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Change in source version statement, not automatically in world.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: later_source_version_claim
+  target_role: earlier_source_version_claim
+  required_scope_or_review: source version lineage and claim scope
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V19
+  forward: ALTERNATIVE_VIEW_OF
+  inverse: ALTERNATIVE_VIEW_OF
+  symmetric: true
+  grouping_role: contrast
+  endpoint_kind: atom_to_atom
+  meaning: Different attributed perspectives on same subject.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: perspective_a_claim
+  target_role: perspective_b_claim
+  required_scope_or_review: perspective identity and attribution
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V20
+  forward: NARROWER_THAN
+  inverse: BROADER_THAN
+  symmetric: false
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Reviewed semantic subsumption.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: more_specific_claim
+  target_role: more_general_claim
+  required_scope_or_review: reviewed quantifier and domain scope
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V21
+  forward: SAME_MEANING_AS
+  inverse: SAME_MEANING_AS
+  symmetric: true
+  grouping_role: structural
+  endpoint_kind: atom_to_atom
+  meaning: Reviewed equivalence under comparison policy.
+  acceptance_requires_review: true
+  status: PROPOSED
+  source_role: claim_a
+  target_role: claim_b
+  required_scope_or_review: comparison policy and all relevant qualifiers
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V22
+  forward: POSSIBLE_EQUIVALENT_TO
+  inverse: POSSIBLE_EQUIVALENT_TO
+  symmetric: true
+  grouping_role: none
+  endpoint_kind: atom_to_atom
+  meaning: Search candidate only; not accepted semantic equality.
+  acceptance_requires_review: false
+  status: PROPOSED
+  source_role: candidate_claim_a
+  target_role: candidate_claim_b
+  required_scope_or_review: unverified candidate search scope
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false
+- candidate_id: V23
+  forward: TOPICALLY_RELATED_TO
+  inverse: TOPICALLY_RELATED_TO
+  symmetric: true
+  grouping_role: weak
+  endpoint_kind: atom_to_atom
+  meaning: Weak topic proximity; does not trigger transitive grouping.
+  acceptance_requires_review: false
+  status: PROPOSED
+  source_role: topic_related_a
+  target_role: topic_related_b
+  required_scope_or_review: retrieval or topical context only
+  default_status: candidate
+  transitive: false
+  self_link_allowed: false

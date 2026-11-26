@@ -1,46 +1,26 @@
-# Noopedia
+# About Noopedia
 
-**Noopedia is a concept and an evolving research project proposing a new approach to the organization of human knowledge.**
+**Noopedia is a research project about how human knowledge can be organized to support further inquiry.** It draws on **Vladimir I. Vernadsky's** ideas about the noosphere and scientific thought as a planetary phenomenon. Its principles, methods, and possible implementations remain open to revision.
 
-Inspired by Vladimir I. Vernadsky's ideas about scientific thought as a planetary phenomenon and the noosphere, Noopedia explores how humanity might organize knowledge as a shared, interconnected, continuously developing structure that helps advance further inquiry.
+The aim is broader than building an encyclopedia or a particular piece of software. Noopedia asks how a shared body of knowledge can keep claims connected to their sources, evidence, competing interpretations, and later corrections, so that readers can see how understanding changed and where questions remain.
 
-Its guiding principles are **unity, continuity, and commonality of knowledge**. Noopedia is not limited to an encyclopedia, a particular data model, or a technical system. The concept exists independently of the present state of its implementation; its future forms, methods, and consequences remain open to investigation.
+### The guiding question
 
-> **Guiding question:** How can humanity organize the accumulation, preservation, interconnection, and continuous development of knowledge so that the resulting knowledge structure itself helps advance further understanding?
+> **How can humanity organize the accumulation, preservation, interconnection, and continuous development of knowledge so that the resulting knowledge structure itself helps advance further understanding?**
 
-## Documentation
+### Intellectual roots and an open future
 
-**Start here:** [About Noopedia](docs/ABOUT.md) · [Project Description and Philosophy](docs/PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) · [Documentation Guide](docs/README.md) · [Complete File Index](docs/FILE_INDEX.md)
+Noopedia seeks to develop the possibility of a **common human scientific apparatus**, in the spirit of Vernadsky's thought. It is not the noosphere itself; it may become one of the factors in the noosphere's further evolution, but that role is neither established nor inevitable.
 
-### Concept and philosophy
+**Unity, continuity, and commonality of knowledge** are its present foundational principles. Atomization, molecular assembly, MPOV, Noo-View, Noo Atlas, and AI-assisted work are research directions—not a fixed definition of Noopedia. The project may also prove fruitful through other implementations and independent research inspired by the concept.
 
-- [Project Description and Philosophy](docs/PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) — the purpose of Noopedia, its principles, and its open research direction.
-- [Vernadsky, the Noosphere, and the Scientific Apparatus](docs/VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) — intellectual foundations and the possible future relationship with the noosphere.
-- [MPOV — Multiple Perspectives](docs/MPOV_MULTIPLE_PERSPECTIVES.md) — distinct historical, cultural, and institutional views of the same subject.
-- [Evolution of Understanding](docs/EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md) — the history of how human understanding of a subject changes.
-
-### Knowledge and its representation
-
-- [Knowledge Atoms and Structural Model](docs/KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) — the initial logical atom model, including SAS / CIN / SPP.
-- [Semantic and Epistemic Principles](docs/SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) — meaning, context, uncertainty, evidence, and epistemic limits.
-- [Original Sources, Atomization, and Narrative Assembly](docs/SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md) — preservation of originals, traceable citations, and building texts from knowledge atoms.
-- [Contextual Ranking and Molecular Assembly](docs/TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md) — selecting, grouping, and presenting knowledge for different purposes.
-
-### Architecture and research
-
-- [Knowledge Lifecycle and Architecture](docs/KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) — the proposed path from original sources to reusable knowledge and its representations.
-- [Technical Foundations](docs/TECHNICAL_FOUNDATIONS.md) — initial technical concepts and constraints.
-- [Noopedia@home — Distributed Volunteer Processing](docs/DISTRIBUTED_VOLUNTEER_PROCESSING.md) — proposed distributed processing and independent checking.
-- [Research Tests and Recorded Results](docs/RESEARCH_TESTS_AND_RESULTS.md) — the TS001 program, ten subtests, and evidence status.
-- [Documentation Scope](docs/DOCUMENTATION_SCOPE.md) — how to distinguish a research concept, a technical proposal, and demonstrated results.
-
-### Current research: TS001
-
-**TS001 — Cross-Source Knowledge-to-Narrative Assembly** investigates whether coherent, source-traceable texts can be composed from unordered knowledge atoms drawn from different sources. Its ten subtests, evaluation criteria, and future findings are tracked in [Research Tests and Recorded Results](docs/RESEARCH_TESTS_AND_RESULTS.md).
-
-**Status: `NOT_RUN`.** A defined test plan is not evidence of successful execution.
+The project proposes a way to study that question; it does not present a completed system.
 
 ## Authors
 
 **Philosophical foundation:** Vernadsky V. I.  
 **Idea:** Koriakin A. N.
+
+---
+
+Start with the [Documentation Guide](docs/README.md), read the [Project Description and Philosophy](docs/PROJECT_DESCRIPTION_AND_PHILOSOPHY.md), or check [Project Status](docs/PROJECT_STATUS.md) for what has and has not been tested.

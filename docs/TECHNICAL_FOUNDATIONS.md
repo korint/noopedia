@@ -2,6 +2,8 @@
 
 The technical work explores possible mechanisms for a wider philosophical aim: making the accumulated knowledge of humanity more interconnected, revisable, inspectable, and useful for further inquiry. This document describes **research and design foundations**, not a declaration that a complete end-to-end system is operating.
 
+**Storage proposal:** An object would hold a compressed JSON BLOB containing its properties and local atoms. Atoms would be addressed by `(object_id, local_atom_id)`, not by standalone SQL rows. An explicit link between two atoms would record reciprocal typed references (for example `CAUSE_TO` / `CAUSED_BY`), with history-backed integrity checks and reconciliation. These are design constraints, not confirmation of a running protocol.
+
 ## Sources, interpretations, and propositions
 
 A source can be a publication, observation record, archival document, or other material lawfully available for processing. The system must preserve the identity and specific revision of the source, the relevant evidence, and the circumstances needed to interpret its statements.
@@ -41,13 +43,13 @@ Each stage is conceptual. A historical experiment or accepted local component do
 
 Atomization aims to preserve reusable units of meaning without erasing the original source wording or its semantic conditions. These units should be useful across many topics and presentations, not extracted solely to reproduce the section structure of one article.
 
-**Molecules** are task-dependent compositions of related atoms. Their grouping, selection, and priority depend on the research or presentation goal; there is no required permanent global rank for each atom. Both the inclusion and exclusion of important material should be explainable. See [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) and [Template-Driven Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md).
+**Molecules** are task-dependent compositions of related atoms. Their grouping, selection, and priority depend on the research or presentation goal; there is no required permanent global rank for each atom. Both the inclusion and exclusion of important material should be explainable. See [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) and [Template-Driven Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md). The proposed molecule layer is a derived, purpose-specific organization of existing knowledge, not a separately admitted fact store.
 
 An **entity template** describes applicable fields or questions for a class of objects. An **output template** describes how knowledge is selected, grouped, and presented. They must not be conflated.
 
 **Knowledge has no mandatory source-derived exposition order.** Source sequence should remain attached to the original; material event order, causal structure, argumentative dependencies, attribution, and narrative disclosure should be retained when meaningful. A generated description is a **new, evidence-grounded presentation**, not a verbatim restoration of its source. Its claims should resolve back to original source versions and exact evidence, with appropriate source links and rights controls. See [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md).
 
-The experimental feasibility of cross-source, order-independent recomposition is not established by a pipeline diagram. [TS001](RESEARCH_TESTS_AND_RESULTS.md) defines ten tests and requires measured results, including negative findings and evidence links, to be published in `/docs/`. **Current TS001 status: `NOT_RUN`.**
+The experimental feasibility of cross-source, order-independent recomposition is not established by a pipeline diagram. [TS001](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly) defines ten tests and requires measured results, including negative findings and evidence links, to be published in `/docs/`. **Current TS001 status: `NOT_RUN`.**
 
 ## Views and historical context
 

@@ -1,0 +1,191 @@
+# Noopedia — Source Registry and Compact Text-Span References
+
+**Status:** Initial design candidate for review and testing; not an implemented canonical object-JSON field. This proposal reuses, rather than replaces, the existing SAS (`ASS` in runtime) / CIN / SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
+
+## 1. Purpose
+
+Every source-derived atom should be able to point precisely to the textual evidence from which it was extracted. The ordinary, compact locator in an object's compressed JSON is:
+
+`[source_id: INT, start: INT, end: INT]`
+
+The compact locator is the **atom-to-source side** of bidirectional source navigation. The **document-to-object side** is a stored reverse vector from a logical document to each related Noopedia object (not to each atom). These sides operate at **different granularity**: a passage address is not an atom-to-atom vector, and the reverse document vector does not identify a particular atom or certify the claim. A link to a passage does **not** prove that the passage entails the entire claim; contextual interpretation and support assessment remain necessary.
+
+Example, illustrative only (not a production schema or validated Eiffel Tower measurement):
+
+```json
+{
+  "atoms": {
+    "7": {
+      "form": "ATTRIBUTE",
+      "predicate": "height",
+      "value": {"number": 330, "unit": "m"},
+      "evidence": [[501, 120, 158], [827, 340, 391]]
+    }
+  }
+}
+```
+
+Both triples refer to independently stored source texts; neither duplicates the source inside the atom. The number of evidence entries is not necessarily the number of **independent origins**.
+
+## 2. What exactly is `source_id`?
+
+**Decision candidate: make `source_id` identify one *immutable, addressable, canonical text representation*.** A new editorial version or a change to canonical extraction produces a different `source_id`; IDs must never be reused. Thus an atom needs only three integers, not an extra version field, to resolve a stable span.
+
+A source registry maps `source_id` to metadata, for example:
+
+| Field | Purpose |
+| --- | --- |
+| `source_id INT` | Globally unique positive ID for this *immutable text representation* |
+| `document_id INT` | Stable logical document identity that owns the reverse object links; groups immutable `source_id` representations and versions |
+| `version_label` | Publisher edition or retrieval timestamp where available; never a substitute for immutable content identity |
+| `content_encoding` | Canonical `UTF-8` for the text against which offsets are measured |
+| `text_profile` | Versioned extraction/normalization policy (for example `TEXT_V1`), including Unicode and line-ending rules |
+| `byte_length` | Size of the stored canonical uncompressed UTF-8 text in bytes |
+| `content_digest` | Hash of canonical full text, stored **once in the registry**, not repeated inside every atom or vector |
+| `original_locator` | Publisher URL, bibliographic identifier, file reference or archive handle, with retrieval details |
+| `original_format` / `original_digest` | PDF, HTML, plain text, scan, etc., and original-file integrity evidence when legally available |
+| `origin_mapping` | Optional map from canonical text offsets to PDF page, HTML section, paragraph, timestamp or original byte location |
+| `rights` / `access_policy` | Whether the original can be archived, quoted or served to this user |
+| `lifecycle` | Active, withdrawn, superseded, inaccessible, etc., without ID reassignment |
+| `document.objects` (proposed) | Stored reverse document-to-object vectors, one entry per distinct `object_id`; optional relation role (`MENTIONS`, `PROVIDES_EVIDENCE`) and contributing `source_id` references |
+
+**Why two identifiers?** `document_id` identifies a logical work that may evolve; `source_id` identifies exactly the immutable text that an atom actually cites. A new version of a web article must not alter earlier anchors. If source storage already uses distinct `DOC`, `VER` and `representation` IDs, the adapter may map a single compact `source_id` to the pinned representation rather than invent another unrelated canonical truth layer.
+
+The registry may be implemented as existing source/document records, a file-backed index or another durable store. It does **not** require one SQL row per atom, and is separate from object BLOBs. The text bytes associated with `source_id` remain immutable; reverse object links are **mutable metadata of the logical document**, maintained separately from the frozen source representation and its digest.
+
+## 3. Offset semantics: one normative convention
+
+For textual sources, proposed rules:
+
+1. Use **zero-based offsets** over the **uncompressed bytes** of the immutable canonical UTF-8 text selected by `source_id`, regardless of how the text is physically compressed or archived.
+2. `start` is **inclusive**, `end` is **exclusive**: cited bytes are `text_bytes[start:end]`.
+3. Require `0 <= start < end <= byte_length`. Each value fits a signed 32-bit positive integer. If a text exceeds that address space, segment it with independently numbered source texts or explicitly adopt wider offsets only for that case.
+4. Compute the positions **after** the recorded text-extraction/normalization policy, not in an upstream HTML/PDF container. That policy and exact canonical bytes must be versioned and recoverable.
+5. Never mix UTF-8 byte offsets, Unicode code-point offsets, Python string indices and UTF-16 browser offsets under the same locator type. Convert for display at the client boundary.
+
+**Compatibility boundary.** The inspected historical SAS adapter and span checker used indices into decoded text (Unicode code points); the triple above is a candidate UTF-8 **byte** locator, not a drop-in replacement. Record the source and target units in any adapter and convert against the exact same immutable representation, with no intervening normalization. In `Café — prêt.`, the exact quote `prêt` is `[7,11)` in code points but `[10,15)` in UTF-8 bytes. The ranges reproduce the same quote only in their own units; this illustration does not validate a runtime migration.
+6. Validate that the bytes at the locator yield the expected intended passage. Repeated identical quotations must be disambiguated by their actual positions and, when needed, surrounding context.
+7. A quotation that cannot yet be anchored must remain `UNRESOLVED_ANCHOR` or otherwise held; do not fabricate `(start,end)` or use arbitrary `0,0` as a verified anchor.
+
+For PDF/scanned or audiovisual works, do not apply this triple directly to raw binary. First establish a canonical text representation with a documented mapping back to the original; non-text regions/time ranges require separate **typed locators** in future work. Never reinterpret a millisecond range as text byte offsets.
+
+## 4. Multiple passages and evidence roles
+
+One atom may depend on several passages in one source, on passages from different sources, or on context outside the shortest quoted span. Accordingly, `evidence` is an array of triples; preserve the original order of the anchors only for reproducible capture, not as the order in which the knowledge must be narrated.
+
+The three-integer locator answers **where the text is**. It does not encode whether a source `SUPPORTS`, `CONTRADICTS`, or merely `REPORTS` an assertion, whether several sources are independent, or whether the claim is currently admitted. These belong in attestation and interpretation metadata (the existing SAS/CIN/SPP support/decision chain), optionally referenced compactly from the atom. Do not treat source count as corroboration count.
+
+When a claim requires more context, preserve additional context spans/segment IDs as evidence metadata. A short quote can be exact yet fail to entail the claim; comparison with sufficient source context remains necessary.
+
+## 5. Bidirectional links: exact atom spans and reverse document-to-object vectors
+
+The object BLOB stores its atoms by local ID. An atom has the stable address `(object_id, atom_id)`; a source anchor has `(source_id, start, end)`; and a logical document has `document_id`. These are **different address spaces and levels of granularity**.
+
+**Forward direction (fine-grained):** an atom inside object `100` contains `evidence: [[501,120,158], ...]`. The immutable `source_id = 501` resolves to a text representation and its owning logical `document_id = 77`. The triple identifies the actual passage, not an object-level approximation.
+
+**Reverse direction (coarse-grained):** the record of document `77` contains a **stored document-to-object reverse vector** to `object_id = 100` (and any other related objects). It does **not** enumerate `100:7`, `100:8` or every cited span. A document can refer to many objects; an object can have evidence from many documents.
+
+Illustrative **document metadata**, not an implemented schema:
+
+```json
+{
+  "document_id": 77,
+  "source_ids": [501, 502],
+  "objects": [
+    {
+      "object_id": 100,
+      "relations": ["MENTIONS", "PROVIDES_EVIDENCE"],
+      "contributing_source_ids": [501]
+    },
+    {
+      "object_id": 200,
+      "relations": ["MENTIONS"],
+      "contributing_source_ids": [502]
+    }
+  ]
+}
+```
+
+For the smallest storage representation, a document may keep a unique sorted `objects: [100, 200]` list, with role and version details in separate compact metadata. The example intentionally shows how the **same `object_id` is listed once**, regardless of how many atoms or spans it supports. `contributing_source_ids` are optional audit hints, not a requirement to copy the complete atom evidence list into the document.
+
+### 5.1 Distinguish the roles of document-to-object links
+
+| Role | Meaning | How it can be established | When it may be withdrawn |
+| --- | --- | --- | --- |
+| `MENTIONS` | An identified text/representation refers to the object, whether or not any atom was admitted | Entity recognition and referent-resolution evidence; can precede atomization | When the mention is corrected/invalidated, or the document relationship is withdrawn under review |
+| `PROVIDES_EVIDENCE` | At least one atom belonging to this object cites a verified span of a version belonging to the document | Resolve its atom anchors through `source_id → document_id`, checking support status | Only after verifying that **no remaining eligible atom** of this object relies on the document for that role |
+
+`PROVIDES_EVIDENCE` means that the document **provides cited material**, not that the corresponding claims are true. `MENTIONS` and `PROVIDES_EVIDENCE` may coexist but must not be conflated. A mere mention does not necessarily support a proposition; a quoted claim may be disputed or false. An object can be marked `MENTIONS` even if no atom has yet been extracted.
+
+### 5.2 Relation to other vectors and semantic evidence
+
+- A source anchor is **not copied into a second object** and does not create a new atom.
+- This **document → object** reverse vector is a real navigational cross-link. It is **not** an atom-to-atom `CAUSE_TO`/`CAUSED_BY` vector, so it does not require a mirrored per-atom half-link in the document.
+- An object-to-document route is resolved through its atoms' source spans (and through any explicit object-level document association, if supported). The reverse endpoint is only `object_id`; atom-level inspection happens **after** loading that object's compressed JSON.
+- Existing S1 records have `ASS(rep, start, end, quote_digest, ...)`, documented in R1. A proposed adapter resolves S1 `rep` to immutable `source_id` and then `document_id`, retaining SAS/CIN/SPP support/decision semantics and avoiding redundant SHA-256 digests in every atom.
+- Source/document reverse links form a **different relation family** from atom-to-atom semantic vectors. A reverse object link never counts as a second independent witness or as evidence for `CAUSE_TO`.
+
+### 5.3 Maintaining and repairing the reverse vectors
+
+1. **On ingestion:** register the document and its immutable source representations; resolved object mentions can add `MENTIONS` even before atomization.
+2. **On accepted source anchoring:** when an atom in object `O` cites source `S`, resolve `S → document D` and ensure that `D.objects` includes `O` with `PROVIDES_EVIDENCE` if the cited span meets the chosen eligibility policy. Maintain one pair `D–O`, not one link per atom.
+3. **On removal or correction:** examine the object's remaining atoms and evidence decisions before removing `PROVIDES_EVIDENCE`. Do not remove a surviving `MENTIONS` relation because an atom was deleted. Historical versions remain linked to their original `document_id`.
+4. **On document/representation update:** create a fresh `source_id` for changed text, preserve earlier anchors, and update the document's relation metadata without rewriting previous source bytes.
+5. **On a mismatch or partial write:** compare object BLOB revisions, source registry records and durable operation history; rebuild the document-to-object entry when the surviving evidence establishes it. If meaning or authority is uncertain, mark it `UNRESOLVED`, not silently accepted.
+6. **On deletion, restrictions or merges:** retain an authorized tombstone/redirect or safe unavailable status for links where appropriate; do not expose private object identities through public document navigation.
+
+A batch reconciler may scan object BLOBs and group their eligible source anchors as `(document_id, object_id)`, compare the result to the document `objects` vectors, and propose repair operations. Separately established `MENTIONS` links must be checked against mention evidence/history, **not** removed merely because there are no atom anchors. A derived reverse index can accelerate searches, but it must not replace the document's stored reverse object relationships in this design.
+
+**Design status:** these reverse links, update operations and integrity checks are proposals requiring code-level implementation and tests. The existing SAS/CIN/SPP source-span mechanism does not by itself demonstrate that they already exist in runtime.
+
+## 6. Source ingestion, revisions and correction
+
+1. **Register** the logical work and its metadata when a new source arrives. Deduplicate identical ingested bytes only under an explicit identity policy; different websites may still share one original origin.
+2. **Preserve** the original file, a legally valid archival pointer, or a clear `UNAVAILABLE` status. Do not silently promise access to content you do not retain or have permission to serve.
+3. **Extract** canonical text deterministically with a recorded versioned extraction profile.
+4. **Freeze and number** the text representation (`source_id`) and store its byte length and integrity digest.
+5. **Atomize and anchor** the reported passages by deterministic matching; the model proposes quotations/meanings, but does not get to invent offsets or verification statuses.
+6. **Interpret and assess** context and support via the SAS/CIN/SPP lineage. Store accepted source locators in the object's atoms alongside source support references or through a resolved mapping.
+7. **Maintain reverse object vectors** in the logical document record: add or preserve the distinct `object_id` and its justified `MENTIONS`/`PROVIDES_EVIDENCE` roles, without copying per-atom citations.
+8. **Update** a changed work by minting a new `source_id` for the new text; never shift old spans in place. Record version relationships and recheck affected atoms as a separate operation.
+9. **Repair** missing source pointers and document-to-object reverse links through the immutable registry, object state and history when possible; if source text is genuinely lost, mark evidence unavailable rather than manufacturing a matching excerpt.
+
+A correction to an atom's interpretation does not mutate past source bytes. Withdrawing an atom from an object does not remove the source registry entry on which other atoms or audit records depend, and **does not automatically remove** the document-to-object reverse vector. Privacy and removal obligations may require restriction or deletion of original content, with explicit tombstone/impact handling.
+
+## 7. Minimal validators and AM001 coverage
+
+A proposed `SourceSpan` validator should require valid integer values and non-reused IDs, an existing and accessible source representation, the selected extraction profile, correct byte bounds, and a successfully decoded UTF-8 span. Where a stored quote or SAS `quote_digest` is available, compare it with the retrieved bytes. This verifies **anchoring**, not world truth. A **separate document–object link validator** should resolve eligible spans to `document_id`, check distinct reverse `object_id` entries and their roles, and verify repairs against available history.
+
+The next AM001 experiments should add the following **not-yet-executed** checks:
+
+| Control | Expected behavior |
+| --- | --- |
+| `SRC01` | A UTF-8 text with Cyrillic or accented characters is anchored by byte position, not mistakenly by character index |
+| `SRC02` | Repeating identical sentences at two places yields distinguishable valid spans |
+| `SRC03` | A document update mints a new `source_id`; old atoms keep resolving to the original text |
+| `SRC04` | An atom with two evidence spans retrieves both and retains independent support assessments |
+| `SRC05` | An out-of-range, reversed, missing or fabricated span is held, not accepted |
+| `SRC06` | An exact quote that does not entail the wider claim is rejected or held for contextual support review |
+| `SRC07` | An atom-to-atom reciprocal vector does not masquerade as a source reference and vice versa |
+| `SRC08` | Loss or restricted availability of a source is reflected in provenance status, without redirecting to a different version |
+| `SRC09` | Two different source IDs derived from the same original are not counted as independent confirmations |
+| `SRC10` | Normalized text, original document page/section and rendering offsets can be mapped or limitations made explicit |
+| `SRC11` | Two atoms in one object citing a document create **one** document-to-object reverse entry, not two |
+| `SRC12` | One document citing several objects retains one object-level entry per object and no atom IDs |
+| `SRC13` | A verified mention before atomization creates `MENTIONS` but does not fabricate `PROVIDES_EVIDENCE` |
+| `SRC14` | Removing one cited atom preserves `PROVIDES_EVIDENCE` when another eligible atom remains |
+| `SRC15` | Removing the last eligible cited atom removes/reviews `PROVIDES_EVIDENCE` without erasing an independently valid `MENTIONS` link |
+| `SRC16` | Interrupted reverse-link write is detected and repaired from sufficient source/object history, otherwise held `UNRESOLVED` |
+| `SRC17` | Multiple `source_id` versions of the same `document_id` do not create duplicate document-to-object links or independent confirmations |
+| `SRC18` | Private or redacted object relations are not leaked via document-to-object navigation |
+
+These are proposals for test fixtures, **not existing PASS claims**. AM001.00/.01/.02/.08/.10/.11 should consume the result of source registration and anchoring before their respective success gates.
+
+## 8. Open questions requiring measurement
+
+- Can repeated source IDs in the compressed object JSON be represented most economically as plain triples, or is an object-local source dictionary worthwhile? Start with the simpler triples and measure compressed size.
+- Measure the cost of maintaining stored **document → object** reverse vectors under large numbers of atoms and multiple `source_id` versions. A `(source_id → object_id, atom_id)` lookup, if later justified, remains an optional **derived** index, not the primary reverse document link or a second canonical atom store.
+- Should the default address ceiling remain signed 32-bit for every canonical text, or will any legitimate source require larger ranges? Measure the corpus before widening everything.
+- How much text normalization should precede anchoring without obscuring page, paragraph, layout or quotation context? Freeze the policy and compare recovery rates.
+
+**Design principle:** fine-grained atom → source-span citations and coarse-grained stored document → object reverse vectors jointly support bidirectional navigation. Neither the link pair nor its successful reconciliation establishes semantic fidelity, independent corroboration or world truth.

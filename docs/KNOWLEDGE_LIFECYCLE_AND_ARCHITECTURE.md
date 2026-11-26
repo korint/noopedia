@@ -1,12 +1,15 @@
 # Noopedia — Knowledge Lifecycle and Architecture
 
-**Document role:** current conceptual architecture map, consolidating concepts from the supplied sources. This is **not** a tested inventory of running services or a replacement for frozen machine contracts.
+**Document role:** current conceptual architecture map, summarizing the proposed flow from sources to evidence-linked views. This is **not** a tested inventory of running services or a replacement for frozen machine contracts.
 
-**Project-wide identity:** Noopedia investigates a different organization of human knowledge, not merely an alternative encyclopedia or a fixed atomization technology. Its architecture is experimental; the guiding question and the principles of unity, continuity, and commonality come first. See [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) and [About](ABOUT.md).
+**Project-wide identity:** Noopedia investigates a different organization of human knowledge, not merely an alternative encyclopedia or a fixed atomization technology. Its architecture is experimental; the guiding question and the principles of unity, continuity, and commonality come first. See [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md).
+
+
+**Object and link storage:** In the proposed storage model, an object has a compressed JSON payload with its own properties, atoms, and typed vectors. The pair `(object_id, local_atom_id)` identifies an atom. Reciprocal links between objects would support traversal and candidate molecule discovery without duplicating atom payloads. The design calls for checking links against stored history and marking unresolved edges explicitly. See [Technical Foundations](TECHNICAL_FOUNDATIONS.md) for the implementation boundary.
 
 ## 1. A reusable knowledge substrate
 
-This is a **current technical architecture in service of a wider philosophical mission**, not the definition of Noopedia. The project aims to develop a common human scientific apparatus, inspired by Vernadsky's account of scientific thought and the noosphere. **Unity, continuity, and commonality of knowledge** are the foundational principles; SAS/CIN/SPP and later mechanisms can evolve. See [Vernadsky and the Noosphere](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md).
+This is a **proposed architecture in service of a wider philosophical mission**, not the definition of Noopedia. The project aims to develop a common human scientific apparatus, inspired by Vernadsky's account of scientific thought and the noosphere. **Unity, continuity, and commonality of knowledge** are the foundational principles; SAS/CIN/SPP and later mechanisms can evolve. See [Vernadsky and the Noosphere](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md).
 
 Noopedia's intended unit of reuse is evidence-grounded meaning, not the document page. A source may mention many subjects and may establish different claims with different time, scope, modality, and attribution. The same accepted knowledge may contribute to an article, timeline, comparative review, Noo-View graph, or Noo Atlas display without reclassifying that claim as a new independent source.
 
@@ -37,7 +40,7 @@ PRESENTATION PLANE
 
 These are **conceptual separations**, not necessarily process, microservice, table, or queue boundaries. The exact implementation must be checked against source code and authoritative frozen contracts.
 
-The source-grounded reusable meaning in the semantic plane is described in the [initial logical atom model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md). Research into whether that model can support unsequenced multi-source narrative composition is registered as [TS001](RESEARCH_TESTS_AND_RESULTS.md), currently **not run**. Nothing in this conceptual separation introduces mandatory storage tables.
+The source-grounded reusable meaning in the semantic plane is described in the [initial logical atom model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md). Research into whether that model can support unsequenced multi-source narrative composition is registered as [TS001](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly), which has **not run**. Nothing in this conceptual separation introduces mandatory storage tables.
 
 ## 2. Information that must not be collapsed
 

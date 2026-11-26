@@ -24,15 +24,11 @@ Noopedia explores the possibility of **a shared, interconnected, and continuousl
 
 The early technical directions—knowledge atomization and molecular assembly, MPOV, Noo-View, Noo Atlas, and human/AI collaboration—are **exploratory instruments**, not permanent limits of Noopedia's identity. Initial processing may be manual, automated, or mixed. What matters is the development of a common, inspectable space of knowledge that remains open to future methods and contributions.
 
-**Its future forms, methods, and consequences remain open.** For a concise public statement and credits, see [About Noopedia](ABOUT.md).
+**Its future forms, methods, and consequences remain open.** For a concise public statement and credits, see [About Noopedia](../README.md).
 
 ## 2. Vernadsky and the noosphere: the intellectual foundation
 
-In §61 of *Scientific Thought as a Planetary Phenomenon*, Vernadsky describes scientific facts and observations, regardless of where or by whom they originate, entering a **unified scientific apparatus**, being classified and brought into common form, and becoming available for criticism, reflection, and further scientific work.
-
-> Every scientific fact and every scientific observation, wherever and by whomever it has been made, enters a unified scientific apparatus. There it is classified and brought into a common form, and immediately becomes a shared resource for criticism, reflection, and scientific work.
-
-*Project translation of the Russian passage drawn from the Russian passage; not an official published English translation. The original appears in Vernadsky, [*Научная мысль как планетное явление*, §61](https://infoliolib.ru/philos/vernadsky/nmysl3.html). “Shared resource” refers to scientific accessibility, not an automatic waiver of source rights.*
+In [§61 of *Scientific Thought as a Planetary Phenomenon*](https://infoliolib.ru/philos/vernadsky/nmysl3.html), Vernadsky describes a **unified scientific apparatus** that brings observations from different places and investigators into a common form. Making them available to others enables criticism, reflection, and further scientific work. This is a description of scientific accessibility, not a waiver of source rights.
 
 **Noopedia seeks to become a contemporary form of such an apparatus**, not merely an auxiliary tool that makes isolated pieces of it machine-processable. This is a continuity of intellectual **purpose**, not a claim that Vernadsky prescribed today's databases, knowledge graphs, AI models, or interfaces.
 
@@ -206,7 +202,15 @@ Public explanation is part of the work. Short accessible demonstrations can make
 
 An illustrative passage about the Eiffel Tower can yield separate source-supported relationships to Paris, a world's fair, a year, and a namesake. The exact split depends on the semantic and evidential contract. Missing builder identities or dates remain explicit questions; they are not supplied by a template or a language model's general knowledge.
 
-An early, bounded empirical question is whether independently sourced, unordered knowledge atoms can support multiple coherent and traceable narratives. [TS001](RESEARCH_TESTS_AND_RESULTS.md) formalizes this question as ten subtests with an explicit obligation to record all conclusions—positive, negative, or inconclusive—in the main project documentation. **It has not yet been run.** This test concerns one proposed mechanism, not the definition or validity of Noopedia's wider philosophical concept.
+An early, bounded empirical question is whether independently sourced, unordered knowledge atoms can support multiple coherent and traceable narratives. [TS001](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly) formalizes this question as ten subtests with an explicit obligation to record all conclusions—positive, negative, or inconclusive—in the main project documentation. **It has not yet been run.** This test concerns one proposed mechanism, not the definition or validity of Noopedia's wider philosophical concept.
+
+The project studies existing research on atomic claim extraction, contextual interpretation, document-level semantic graphs and formal knowledge representation as comparative approaches, including LegalRuleML for normative knowledge. These approaches provide hypotheses and test material rather than a predetermined architecture. Noopedia's unit of knowledge need not coincide with a sentence or clause in a source; context may determine its meaning, and explicit dependencies must survive new presentations of knowledge. For examples, see [Claimify](https://aclanthology.org/2025.acl-long.348/), [Uniform Meaning Representation](https://aclanthology.org/2024.lrec-main.229/), and the [LegalRuleML standard](https://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/os/legalruleml-core-spec-v1.0-os.html).
+
+### Continuous engagement with existing scientific research
+
+The study of external scientific work is a permanent part of Noopedia's research process, not a one-off literature survey. For each substantial semantic problem, the research cycle is: **identify the semantic problem → study existing approaches → compare them with Noopedia's architecture → conduct a minimal comparative experiment where needed → record a scientific conclusion → develop the model if justified.** Existing evidence should be reused when it answers the question. Negative and inconclusive findings are preserved as scientific results. Literature alone neither proves a gap nor authorizes implementation; changes require evidence and the appropriate decision. See [Project Status](PROJECT_STATUS.md) for examples of what this process has and has not established.
+
+Uniform Meaning Representation (UMR) is a priority comparative direction for the study of atom vectorization and semantic links between atoms, particularly dependencies across sentence boundaries. The project studies it as a related formalism, not as an adopted storage format or as a numerical embedding method.
 
 ## 16. The project’s engineering ethic
 
@@ -251,7 +255,6 @@ Evidence of progress would include:
 
 ## Reading next
 
-- [About Noopedia](ABOUT.md) — short public explanation and credits.
 - [Vernadsky, the Noosphere, and a Common Human Scientific Apparatus](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) — philosophical foundations, the three principles, and the open future of the noosphere.
 - [MPOV — Multiple Perspectives on Shared Knowledge](MPOV_MULTIPLE_PERSPECTIVES.md) — USSR/US-style projections, comparative framing, and safeguards.
 - [Evolution of Understanding in Encyclopedic Articles](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md) — how descriptions of a subject incorporate changes in human understanding.
@@ -260,4 +263,4 @@ Evidence of progress would include:
 - [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md) — source originals, evidence links, narrative dependencies, templates, and the limits of generated text.
 - [Knowledge Lifecycle and Architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) — a technical-conceptual map.
 - [Noopedia@home](DISTRIBUTED_VOLUNTEER_PROCESSING.md) — proposed voluntary distributed processing and source-grounded verification.
-- [File Index](FILE_INDEX.md) — complete guide to the published documents.
+- [Documentation Guide](README.md) — reading paths through the project documentation.
