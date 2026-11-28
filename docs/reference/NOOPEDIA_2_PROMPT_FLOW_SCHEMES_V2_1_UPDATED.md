@@ -11,7 +11,7 @@
 
 ---
 
-**Reading the single-template arrows:** “ONE document-level strategy” and “template-specific strict schema” describe orchestration/envelope constraints, not a restriction to knowledge about the article's main subject. Secondary-referent assertions must retain evidence and an explicit route or hold; the arrows do not imply multi-template durable admission is already implemented. See [Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#31-независимая-от-темы-атомизация--нормативный-принцип) and [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing).
+**Reading the single-template arrows:** “ONE document-level strategy” and “template-specific strict schema” describe orchestration/envelope constraints, not a restriction to knowledge about the article's main subject. Secondary-referent assertions must retain evidence and an explicit route or hold; the arrows do not imply multi-template durable admission is already implemented. See [Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#topic-independent-atomization) and [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing).
 
 ## SCHEME 1 — The 7 stages at a glance (who is code, who is a prompt)
 

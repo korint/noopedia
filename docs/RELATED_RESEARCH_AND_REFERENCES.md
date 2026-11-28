@@ -444,9 +444,9 @@ For each admitted source, record the fields above, selected sections, external r
 
 The following source cards carry forward the passages inspected, specific contribution, Noopedia comparison, limit and remaining reading. V61 is an existing historical-source label. LR63–LR91 continue the earlier LR sequence. Historical LR01–LR62 annotations and subsequent reading corrections above remain part of this register.
 
-#### V61 · Научная мысль как планетное явление
+#### V61 · Scientific Thought as a Planetary Phenomenon
 
-В. И. Вернадский, издание 1991, Москва, Наука (АН СССР). [Primary source or identified edition](https://infoliolib.ru/philos/vernadsky/nmysl3.html).
+V. I. Vernadsky, 1991 edition, Moscow, Nauka (USSR Academy of Sciences). [Russian source text](https://infoliolib.ru/philos/vernadsky/nmysl3.html).
 
 **Access — SECTIONS.** Chapter 3, §61, including the paragraph after the description of a common scientific apparatus. Edition separately checked in the Russian State Library catalogue.
 

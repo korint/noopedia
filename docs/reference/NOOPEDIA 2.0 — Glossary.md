@@ -12,13 +12,13 @@
 
 **Knowledge gap / expected property** — a goal- and context-relative applicable question not answered by sufficient admitted evidence in a specified source or processed cohort. “Not stated here”, “not established in the processed cohort”, “contested”, “not applicable” and “not assessed” are not equivalent; none is automatically a negative assertion or a new persistent status. See *Workflow §3.2*.
 
-**Epistemic triad / «сохраняем — вычисляем — показываем»** — a rule distinguishing (1) source-supported assertions and their evidence, (2) applicable questions derived from type/relation/context, and (3) scoped unanswered, contested, inapplicable or unassessed questions. *Expected* never means *true*; *absent in a version* never means *non-existent*. Authority: Workflow §3.3; analogy note: `MENDELEEV_ANALOGY_AND_KNOWLEDGE_GAPS.md`.
+**Epistemic triad / “Preserve what is supported, compute what to ask, show what is missing”** — a rule distinguishing (1) source-supported assertions and their evidence, (2) applicable questions derived from type/relation/context, and (3) scoped unanswered, contested, inapplicable or unassessed questions. *Expected* never means *true*; *absent in a version* never means *non-existent*. Authority: Workflow §3.3; analogy note: `MENDELEEV_ANALOGY_AND_KNOWLEDGE_GAPS.md`.
 
-**Mendeleev-table analogy / аналогия с таблицей Менделеева** — when a structure is known, it becomes possible to see **which further pieces of information are worth seeking**. The analogy suggests questions, not their answers or new stored facts.
+**Mendeleev-table analogy** — when a structure is known, it becomes possible to see **which further pieces of information are worth seeking**. The analogy suggests questions, not their answers or new stored facts.
 
-**Two research directions / два направления Noopedia** — **disassemble/assemble** (semantic decomposition and recomposition with provenance) and **new visualization mechanisms** (relations, events, geography, time and semantic space). Public experiments and demonstrations have value even if a complete encyclopedia is not built. See `NOOPEDIA_DISASSEMBLE_ASSEMBLE_AND_VISUALIZATION.md`.
+**Two Noopedia research directions** — **disassemble/assemble** (semantic decomposition and recomposition with provenance) and **new visualization mechanisms** (relations, events, geography, time and semantic space). Public experiments and demonstrations have value even if a complete encyclopedia is not built. See `NOOPEDIA_DISASSEMBLE_ASSEMBLE_AND_VISUALIZATION.md`.
 
-**Noo-View vectors / векторы Noo-View** — in the public illustration, directed, labeled semantic relations. They are not automatically geometric embedding coordinates or proof of claim validity. Geo-View and the time axis remain separate linked projections.
+**Noo-View vectors** — in the public illustration, directed, labeled semantic relations. They are not automatically geometric embedding coordinates or proof of claim validity. Geo-View and the time axis remain separate linked projections.
 
 **Layer** — a named dimension of knowledge that can be independently indexed, filtered, or rendered; exists in five non-peer classes (AXIS, VIEW, ASPECT, DERIVED, ATTACHMENT). Canonical: *Layer Model v2*.
 
@@ -78,6 +78,6 @@ The coexistence of perspectives does not imply equal evidentiary weight. A persp
 
 **BDFL** — Benevolent Dictator For Life; one of the governance precedents (Python's BDFL→Steering Council) for staged sovereignty (Threat Model & Governance §5).
 
-**SHAG** — Russian шаг, "step"; used as the step keyword inside pipeline prompts (Content Pipeline v2).
+**SHAG** — transliteration of the Russian word for “step”; used as the step keyword inside pipeline prompts (Content Pipeline v2).
 
 **Grokipedia** — xAI's AI-generated encyclopedia; maintained in the project as the "what we refuse to do" benchmark (Threat Model & Governance V8).

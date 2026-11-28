@@ -1,142 +1,146 @@
 # NOOPEDIA 2.0 — Articles ⇄ Atomic Facts Workflow
 
-**Версия документа:** V4.7 · 2026-10-22
+**Document version:** V4.7 · 2026-10-22
 
-## 1. Главный принцип
+> English edition of the historical reference, including its dated clarifications. The original filename is retained for link compatibility. Status statements describe the period covered by the source document.
 
-NOOPEDIA не должна использовать готовую статью как основную единицу знания. Между входными документами и выходными текстами существует долговечный атомарный слой:
+## 1. Main principle
+
+NOOPEDIA should not use the finished article as the primary unit of knowledge. A durable atomic layer sits between input documents and output texts:
 
 `SOURCE DOCUMENTS → evidence → SAS → CIN → SPP → reconciled/support/dependency graph → DURABLE KNOWLEDGE → selection/plan → OUTPUT`
 
-Вход и выход намеренно несимметричны: исходный текст разбирается до атомарных утверждений с точной трассировкой к байтам источника; новый текст компилируется из уже отобранных propositions без повторного extraction исходных документов.
+Input and output are intentionally asymmetric: the source text is decomposed into atomic assertions traceable to the exact source bytes; new text is compiled from selected propositions without extracting the source documents again.
 
 ## 2. Source plane
 
-`DOC → VER → CAPTURE → BLOB → evidence spans` фиксирует логический документ, конкретную версию, событие получения, сохранённые байты и точные координаты доказательства. `SOURCE_REFERENCE` хранит известный, но ещё не полученный оригинал; `DOCUMENT_LINK` — цитирование/перепечатку/связь документов. URL сам по себе не является сохранённым доказательством.
+`DOC → VER → CAPTURE → BLOB → evidence spans` records the logical document, specific version, capture event, retained bytes and exact evidence coordinates. `SOURCE_REFERENCE` records a known original that has not yet been obtained; `DOCUMENT_LINK` records a citation, republication or other relationship between documents. A URL is not, on its own, retained evidence.
 
 ## 3. Knowledge plane
 
-- **SAS** — что именно утверждает источник.
-- **CIN** — контекстуальная интерпретация этого assertion.
-- **SPP** — нормализованная proposition, пригодная для сопоставления между документами.
-- Отдельные рёбра/статусы фиксируют equivalence, contradiction, supersession, support, source dependence, independent origin и entailment.
-- Нельзя превращать source attribution в безусловный факт: «компания заявила X» и «X истинно» — разные propositions.
-- Нельзя усреднять противоречивые значения только ради гладкого текста. Неустранённое расхождение само является знанием.
+- **SAS** — what exactly the source asserts.
+- **CIN** — the contextual interpretation of that assertion.
+- **SPP** — a normalized proposition that can be compared across documents.
+- Separate edges or statuses represent equivalence, contradiction, supersession, support, source dependence, independent origin and entailment.
+- Do not turn source attribution into an unconditional fact: “the company stated X” and “X is true” are different propositions.
+- Do not average conflicting values merely to produce smoother text. An unresolved discrepancy is itself knowledge.
 
-Для новостей атомы должны сохранять временные координаты как минимум там, где они различаются: event/effective time, publication time, observation/capture time. Новая текущая величина не уничтожает историческую.
+For news, atoms must preserve the relevant temporal coordinates at least where they differ: event or effective time, publication time, and observation or capture time. A new current value does not erase the historical value.
 
-### 3.1. Независимая от темы атомизация — нормативный принцип
+<a name="topic-independent-atomization"></a>
 
-Атомизация должна выявлять **все семантически самостоятельные утверждения, обоснованные обрабатываемым источником**, а не только утверждения о главном объекте статьи или утверждения, помещающиеся в выбранный основной шаблон. Границы знаний не совпадают с границами документов, предложений и тем. Один фрагмент может обосновывать несколько атомов; один документ — знания о нескольких сущностях и событиях, их свойствах, отношениях, временных и пространственных характеристиках. Одна лишь встречаемость имени не обосновывает дополнительных свойств сущности.
+### 3.1. Topic-independent atomization — normative principle
 
-Основной шаблон Strategist организует обработку главного объекта, но **не задаёт границу допустимого знания**. Сопутствующее утверждение должно получить собственный корректный референт и доказательную связь. Если действующий формат или идентификация не позволяют провести его дальше, требуется явное сохранение кандидата/причины ограничения в предусмотренном staging/review-контуре, а не молчаливое отбрасывание или приписывание главному объекту. Связь с существующей сущностью и кандидат на новую сущность проходят действующие Resolver, validation и admission/publication gates; извлечение не разрешает создавать production-сущность.
+Atomization must identify **all semantically independent assertions supported by the source being processed**, not just assertions about the article's main subject or those that fit the chosen primary template. The boundaries of knowledge do not coincide with the boundaries of documents, sentences or topics. A passage may support several atoms; a document may support knowledge about several entities and events, their properties, relations and temporal or spatial characteristics. The mere mention of a name does not support additional properties of the entity.
 
-Разложение обязано сохранять контекст, область действия времени и места, модальность, отрицание, атрибуцию и точную связь с исходным свидетельством через существующие SAS/CIN/SPP и evidence-контракты. Оно не разрешает достраивать знание из внешней памяти или делать неустановленный вывод. Например, «построена к выставке 1889 года» может обосновывать временную привязку выставки, но само по себе не устанавливает ни её место проведения, ни точный год окончания строительства башни.
+The Strategist's primary template organizes processing for the main subject but **does not set the boundary of admissible knowledge**. An incidental assertion must receive its own correct referent and evidence link. If the current format or identification does not permit it to proceed, explicitly retain the candidate or the reason for the limitation in the designated staging or review path, rather than silently dropping it or assigning it to the main subject. Links to existing entities and candidates for new entities go through the existing Resolver, validation, admission and publication gates. Extraction does not authorize creation of a production entity.
 
-**Несколько атомов ≠ несколько независимых свидетельств.** Атомы из одного фрагмента сохраняют общую source/version/origin lineage; отдельные SAS, spans, сущности, молекулы и пересказы не добавляют независимого подтверждения. Не требуется фиксированное число записей на предложение: семантическое разложение и физическая гранулярность хранения — разные вопросы. Правила source dependence и нулевого нового кредита для derived outputs (§7) сохраняются.
+Decomposition must preserve context, the scope of time and place, modality, negation, attribution and the exact link to source evidence through the existing SAS/CIN/SPP and evidence contracts. It does not authorize filling gaps from external memory or drawing an unsupported inference. For example, “built by the time of the 1889 exhibition” may support a temporal link to the exhibition but does not on its own establish the venue or the exact year in which the tower was completed.
 
-**Полнота извлечения и обоснованность утверждения проверяются раздельно.** Полноту оценивают относительно явно заявленного обработанного исходного материала, включая сопутствующие утверждения, а не только заполненных полей основного шаблона или будущей статьи. Source inventory/omission review должны позволять заметить знание вне этого шаблона; неразобранные фрагменты и удержанные кандидаты остаются видимыми ограничениями. Наличие точной цитаты не доказывает семантическую поддержку, а успешная проверка извлечённых атомов не доказывает отсутствие пропусков. Отбор для конкретного output (§4) — отдельная операция: нерелевантность будущей статье не является основанием не извлекать знание из источника.
+**Several atoms do not imply several independent pieces of evidence.** Atoms from the same passage retain common source, version and origin lineage. Separate SAS records, spans, entities, molecules and retellings do not add independent confirmation. There is no required number of records per sentence: semantic decomposition and physical storage granularity are separate questions. The rules on source dependence and zero new independence credit for derived outputs (§7) still apply.
 
-Один принятый атом может участвовать в разных молекулах/представлениях, в том числе на тему, отличную от темы исходного документа, без повторной атомизации оригинала. При этом сохраняются его identity/version, evidence и admission/selection lineage. Это требование к смысловой полноте, **не заявление о полной реализации всех маршрутов** и не изменение замороженных схем или prompt-контрактов. Требования к маршрутизации раскрыты в [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing); человекочитаемый пример — в [Start Here](../../docs_work/legacy_entrypoints/NOOPEDIA%202.0%20%E2%80%94%20Start%20Here.md#one-paragraph--several-atoms--different-views).
+**Extraction completeness and assertion support are assessed separately.** Assess completeness against the explicitly declared source material processed, including incidental assertions, not just the populated fields of the primary template or the planned article. Source inventory and omission review must make knowledge outside the template visible. Unprocessed passages and held candidates remain visible limitations. An exact quotation does not establish semantic support, and successful verification of extracted atoms does not establish the absence of omissions. Selection for a particular output (§4) is a separate operation: irrelevance to the planned article does not justify failing to extract source knowledge.
 
-### 3.2. Глубинная семантическая атомизация и семантическая полнота (уточнение принципа, 2026-11-08)
+An admitted atom can participate in different molecules and presentations, including on topics other than that of its source document, without re-atomizing the original. Its identity, version, evidence and admission and selection lineage are preserved. This is a requirement for semantic completeness, **not a claim that all routes are fully implemented** or a change to frozen schemas or prompt contracts. See [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing) for routing requirements. The worked example “One paragraph, several atoms, different views” is in the archived reference `docs_work/legacy_entrypoints/NOOPEDIA 2.0 — Start Here.md`, which is not included in this repository.
 
-**Deep Semantic Atomization** — рабочее исследовательское название уже установленного в §3.1 принципа, а не новая подсистема. Требование к смыслу: извлекать доказуемые самостоятельные утверждения, выраженные не только именами и предложениями, но и предикатами, действиями, состояниями, отношениями, условиями, отрицанием, модальностью, причинными и временными связями. Семантические роли должны учитываться при интерпретации; **не каждую роль и не каждый глагол необходимо материализовать отдельным атомом или CHRONOS-сущностью**. Граница отдельного утверждения определяется самостоятельной проверяемостью/переиспользуемостью и отсутствием избыточного дубля; физические записи остаются под действующими контрактами SAS/CIN/SPP, шаблонов и реестра.
+### 3.2. Deep semantic atomization and semantic completeness (clarification, 2026-11-08)
 
-Для любого кандидата необходимо различать: (а) что именно сообщает источник (SAS); (б) допустимую контекстную интерпретацию, включая снятие анафоры и семантические роли (CIN); (в) нормализованную сопоставимую proposition, когда соответствующее преобразование обосновано (SPP). E0 (прямое высказывание) и строго обоснованное E1 (следствие при зафиксированном контексте) — **аналитические категории**, а не новые состояния БД. E2 (вероятная гипотеза) не допускается в подтверждённое знание без самостоятельного основания; E3 (знание вне обрабатываемого источника) — только кандидат для последующего поиска по другим источникам. Нормализация не вправе усиливать «мог», менять отрицание, подменять «после» на «вследствие», терять говорящего или расширять период применимости.
+**Deep Semantic Atomization** is the working research name for the principle already established in §3.1, not a new subsystem. The semantic requirement is to extract independently supportable assertions expressed not only by names and sentences but also by predicates, actions, states, relations, conditions, negation, modality, and causal and temporal links. Semantic roles must inform interpretation; **not every role and not every verb need be materialized as a separate atom or CHRONOS entity**. A distinct assertion must be independently verifiable or reusable and not a redundant duplicate. Physical records remain governed by existing SAS/CIN/SPP, template and registry contracts.
 
-**Knowledge Gap Discovery** — исследовательская задача выявления *осмысленных, применимых и незаполненных вопросов*, а не способ создавать нулевые факты. Например, из «башню построили» извлекается свидетельство о строительстве, но не выдумываются исполнитель, дата начала, материалы или длительность. Возможные роли события (участники, сроки, способ, материалы), свойства результата (материал самого объекта, местоположение) и свойства текста источника — разные предметы запроса. Применимость вопроса задают тип референта, контекст, действующий template/registry и конкретный output/research profile; отсутствие значения не всегда считается ошибкой.
+For each candidate, distinguish (a) what the source actually says (SAS), (b) a licensed contextual interpretation, including anaphora resolution and semantic roles (CIN), and (c) a normalized, comparable proposition when the transformation is warranted (SPP). E0 (direct statement) and strictly warranted E1 (entailment under fixed context) are **analytical categories**, not new database states. E2 (plausible hypothesis) cannot enter confirmed knowledge without its own warrant. E3 (knowledge outside the source being processed) is only a candidate for subsequent lookup in other sources. Normalization must not strengthen “might,” change negation, replace “after” with “because of,” lose the speaker or extend the period of applicability.
 
-**Эпистемические различия** не образуют новую обязательную классификацию записей: *есть поддержанное значение в данном источнике*; *в данном источнике значение не указано*; *в обработанном системном срезе ответ ещё не установлен*; *имеются конкурирующие утверждения*; *характеристика неприменима*. Отсутствие упоминания **не равно отрицательному утверждению** и не даёт права заключать, что знание отсутствует в мире. Если источник/корпус не анализировался с нужной целью, корректнее «не оценено», а не «отсутствует». Незаполненная роль может оставаться элементом обзорного source inventory, проверочного перечня или исследовательского вопроса; **не вводятся новые таблицы, enum, фиктивные атомы или обязательные пустые поля**. Для системного статуса требуется явно ограничить состав источников, время среза и критерий достаточного ответа.
+**Knowledge Gap Discovery** is research into *meaningful, applicable and unanswered questions*, not a way to create null facts. For example, “the tower was built” supplies evidence of construction; it does not license inventing a builder, start date, materials or duration. The event's possible roles (participants, dates, method, materials), properties of the result (the object's own material or location), and properties of the source text are different subjects of inquiry. Applicability depends on the referent type, context, current template or registry, and the particular output or research profile. A missing value is not always an error.
 
-**Полнота — два разных знаменателя:** (1) доля действительно содержащихся в объявленном корпусе/фрагменте самостоятельных исходных утверждений, сохранённых без искажений, включая побочные референты; (2) цель-относительная полнота знаний/молекулы по применимым вопросам. Ни одна из них не измеряется количеством сгенерированных атомов. Непокрытые утверждения, unresolved/held кандидаты и необоснованные выводы учитываются отдельно. Углублённый разбор выполняется в рамках уже существующих Cheap / Standard / Deep и review-путей; нет обязательного рекурсивного размножения фактов или новых вызовов модели.
+**Epistemic distinctions** do not create a new mandatory classification of records: *the source supports a value*; *the source does not specify a value*; *an answer has not been established in the processed system slice*; *there are competing assertions*; *the characteristic does not apply*. Absence of mention **is not a negative assertion** and does not establish that the knowledge is absent in the world. If the source or corpus was not analyzed for the purpose in question, “not assessed” is more accurate than “absent.” An unfilled role may remain an inventory item, a checklist item or a research question. **No new tables, enums, fictitious atoms or mandatory empty fields are introduced.** To state a system-level status, explicitly bound the source set, snapshot time and sufficient-answer criterion.
 
-Поздние источники могут добавить проверенные даты и материалы к ранее известному событию/объекту через обычные identity, evidence, comparison, admission и versioned-dependency правила. Вычисленная длительность из подтверждённых дат — **производный результат с формулой и зависимостями**, не новая независимая attestation. Ни вторичные молекулы, ни пустые ожидаемые роли не получают самостоятельного source-independence credit. Исследовательские объяснения и примеры: `SEMANTIC_ATOMIZATION_PRINCIPLES.md` и `SEMANTIC_EXTRACTION_CANONICAL_CASES.md`; они не заменяют этот контракт.
+**Completeness has two different denominators:** (1) the share of independent source assertions actually present in the declared corpus or passage that are preserved without distortion, including incidental referents; (2) the goal-relative completeness of knowledge or a molecule against applicable questions. Neither is measured by the number of generated atoms. Uncovered assertions, unresolved or held candidates, and unsupported inferences are counted separately. Deeper analysis uses the existing Cheap, Standard, Deep and review routes; there is no mandatory recursive multiplication of facts or requirement for extra model calls.
 
-### 3.3. Сохраняем доказанное, вычисляем ожидаемое, показываем отсутствующее — не смешивая (уточнение 2026-11-08)
+Later sources can add verified dates and materials to an already known event or object through the ordinary identity, evidence, comparison, admission and versioned-dependency rules. A duration computed from supported dates is a **derived result with a formula and dependencies**, not a new independent attestation. Neither secondary molecules nor empty expected roles receive independent-source credit. `SEMANTIC_ATOMIZATION_PRINCIPLES.md` and `SEMANTIC_EXTRACTION_CANONICAL_CASES.md` provide research commentary and examples; they do not replace this contract.
 
-**Нормативная формула исследовательского принципа:** **«Сохраняем доказанное. Вычисляем ожидаемое. Показываем отсутствующее. Но не смешиваем эти три вещи».** Здесь *доказанное* означает доказательно поддержанное **как сообщение конкретного источника** и сохранённое с областью действия/атрибуцией, а не утверждение об окончательной объективной истине. Обычные identity, semantic validation, origin, rights, review/admission и publication gates остаются обязательными; `SAS`, `CIN` и `SPP` не подменяют друг друга.
+### 3.3. Preserve what is supported, compute what to ask, show what is missing (clarification, 2026-11-08)
 
-1. **Сохраняем обоснованное:** содержащиеся в источнике самостоятельные утверждения, включая побочные референты, отрицания, модальность, отношение и временную применимость; сохраняем источник/версию/точное доказательство и не считаем одно свидетельство многими независимыми подтверждениями.
-2. **Вычисляем ожидаемое:** применимые *вопросы*, допускаемые типом сущности/события, предикатом, семантическими ролями, текущим контекстом и выбранным research/output profile. Это **read-side исследовательское представление**, а не вставка предположительных значений или автоматическое создание пустых Entity/FACT/CHRONOS/SPP. Ожидаемый вопрос не обязан становиться постоянной задачей, не обязан иметь ответ и не требует новой схемы.
-3. **Показываем отсутствующее:** только с явным охватом проверки — «не указано в данном фрагменте/версии», «не установлено в проверенном корпусе/срезе», «оспаривается», «неприменимо при известном правиле» или «не проверялось». Отсутствие значения не означает ни отрицания, ни глобального незнания, ни нулевого значения. Если не выполнена полнота просмотра, статус не может становиться «неизвестно в системе» без оговорки.
+**Normative statement of the research principle:** **“Preserve what is supported. Compute what to ask. Show what is missing. Do not conflate the three.”** Here, *supported* means warranted **as an assertion by a particular source** and retained with its scope and attribution. It does not mean final objective truth. The usual identity, semantic validation, origin, rights, review, admission and publication gates remain mandatory; `SAS`, `CIN` and `SPP` are not interchangeable.
 
-**Аналогия с таблицей Менделеева** означает только следующее: зная тип действия или объекта, мы можем понять, **какие дополнительные сведения о нём осмысленно спросить**, и заметить, где ответы ещё не представлены. Например, строительство подразумевает вопросы об участниках, сроках и способе, но не сообщает конкретных значений. Аналогия не является самостоятельным источником фактов; не требует новых атомов, обязательных пустых полей или особого механизма хранения. Подробное пояснение — `MENDELEEV_ANALOGY_AND_KNOWLEDGE_GAPS.md` (не второй контракт).
+1. **Preserve what is supported:** the source's independent assertions, including incidental referents, negations, modality, relations and temporal applicability. Preserve source, version and exact evidence; do not count one piece of evidence as multiple independent confirmations.
+2. **Compute what to ask:** applicable *questions* licensed by the entity or event type, predicate, semantic roles, current context and selected research or output profile. This is a **read-side research view**, not insertion of speculative values or automatic creation of empty Entity, FACT, CHRONOS or SPP records. An expected question does not have to become a permanent task, have an answer or require a new schema.
+3. **Show what is missing:** state exactly what was checked: “not specified in this passage or version,” “not established in the reviewed corpus or snapshot,” “contested,” “not applicable under a known rule,” or “not assessed.” A missing value implies neither negation, global ignorance nor zero. Without complete review it cannot be reported as “unknown in the system” without qualification.
 
-**Пример.** Из «башню построили к выставке 1889 года» сохраняются поддержанные отношения строительства, башни и выставки и привязка года к выставке. Предикат строительства позволяет *задать* вопросы об участниках, периоде, материалах и способе работ, но не позволяет *ответить*. Пустой ответ нельзя записывать как отрицательное утверждение. Характеристики события строительства не тождественны характеристикам готовой башни. При появлении новых источников обычные SAS/CIN/SPP и Resolver добавляют доказательства, а existing reverse dependency closure **плюс bounded forward candidate discovery** обновляют затронутые выборки без потери старого provenance. Длительность, вычисленная из двух подтверждённых дат, остаётся derived результатом с формулой, входными версиями и зависимостями, а не новым независимым источником.
+**The periodic-table analogy** means only this: knowing the type of an action or object helps identify **what further information it makes sense to ask for** and where answers have yet to be presented. Construction, for example, suggests questions about participants, dates and method but supplies no values for them. The analogy is not an independent source of facts and requires no new atoms, mandatory empty fields or special storage. See `MENDELEEV_ANALOGY_AND_KNOWLEDGE_GAPS.md` for an explanation, not a second contract.
 
-**Граница materialization:** действие не требует самостоятельной CHRONOS-сущности, пока отдельная event identity не оправдана собственными свидетельствами, различимостью от иных событий и полезными независимыми связями. Само применимое место для ответа не является ни событием, ни атомом. Не инициировать новую схему, вторую БД ожиданий, фоновый поиск или рекурсивные LLM вызовы без отдельно утверждённой технической задачи.
+**Example.** From “the tower was built by the time of the 1889 exhibition,” preserve the supported relations between the construction, the tower and the exhibition, and attach the year to the exhibition. The construction predicate licenses *asking* about the participants, period, materials and method, not answering those questions. An empty answer must not be stored as a negative assertion. The properties of the construction event are not identical to the properties of the finished tower. When new sources arrive, the usual SAS/CIN/SPP and Resolver steps add evidence; existing reverse dependency closure **plus bounded forward candidate discovery** update affected selections without losing earlier provenance. A duration computed from two supported dates remains a derived result with its formula, input versions and dependencies, not a new independent source.
 
-**Границы исследования Noopedia:** (1) **disassemble/assemble** — возможность разобрать источники на проверяемые знания и снова собрать их в разные структуры; (2) **новые механизмы визуализации знаний** — смысловые связи, события, время, география, в том числе концепт сферы с направленными подписанными стрелками. Публичный запуск и проверяемые примеры ценны независимо от будущей Encyclopedia Beta. Подробнее: `NOOPEDIA_DISASSEMBLE_ASSEMBLE_AND_VISUALIZATION.md`. Эта формулировка не вводит новые технические контракты и не свидетельствует о проведённом end-to-end испытании.
+**Materialization boundary:** an action does not require a separate CHRONOS entity unless the event's separate identity is warranted by evidence specific to it, its distinction from other events, and useful independent relations. An applicable slot for an answer is neither an event nor an atom. Do not initiate a new schema, a second database of expected questions, background search or recursive LLM calls without a separately approved engineering task.
+
+**Scope of Noopedia research:** (1) **disassemble/assemble** — whether sources can be decomposed into verifiable knowledge and reassembled into different structures; (2) **new ways of visualizing knowledge** — semantic relations, events, time and geography, including the concept of a sphere with directed, labeled arrows. A public launch and verifiable examples are valuable independently of a future Encyclopedia Beta. See `NOOPEDIA_DISASSEMBLE_ASSEMBLE_AND_VISUALIZATION.md`. This statement introduces no new technical contracts and does not establish that an end-to-end test has taken place.
 
 ## 4. Synthesis plane
 
-Выход не строится напрямую как `SPP → LLM → article`. Перед текстом фиксируются:
+Output does not go directly from `SPP → LLM → article`. The following are recorded before prose is generated:
 
 `ARTICLE_REQUEST → OUTPUT_PROFILE → KNOWLEDGE_SELECTION → ARTICLE_OBLIGATIONS → FACT_BUNDLE → ARTICLE_PLAN`
 
-**KNOWLEDGE_SELECTION** обязан хранить выбранные и отклонённые propositions, temporal/freshness cutoff, evidence threshold, contradiction policy, source-independence требования и причины disposition. Omitted knowledge не должно исчезать из coverage denominator.
+**KNOWLEDGE_SELECTION** must record selected and rejected propositions, temporal or freshness cutoff, evidence threshold, contradiction policy, source-independence requirements and reasons for disposition. Omitted knowledge must not disappear from the coverage denominator.
 
-**FACT_BUNDLE** — тематический набор propositions для будущего блока текста: core fact, context, attribution, counterpoint/uncertainty. **ARTICLE_PLAN** связывает конкретные obligations и propositions с lead/sections/paragraph blocks до генерации prose.
+**FACT_BUNDLE** is a topical set of propositions for a planned text block: core fact, context, attribution, and counterpoint or uncertainty. **ARTICLE_PLAN** binds specific obligations and propositions to the lead, sections or paragraph blocks before prose generation.
 
 ## 5. Output profile ≠ editorial style ≠ view
 
-Три уровня нельзя смешивать.
+The three levels must remain distinct.
 
-- **OUTPUT_PROFILE** задаёт смысловой контракт: что требуется выбрать, freshness, evidence threshold, обязательную атрибуцию, допустимость provisional claims, порядок разделов.
-- **EDITORIAL_STYLE** задаёт язык и форму: плотность, длину, тон, размер абзаца, степень компрессии.
-- **VIEW** рендерит один уже собранный semantic plan как full article, short summary, bullets, timeline, mobile card, FAQ или push.
+- **OUTPUT_PROFILE** defines the semantic contract: what must be selected, freshness, evidence threshold, required attribution, whether provisional claims are admissible, and section order.
+- **EDITORIAL_STYLE** defines language and form: density, length, tone, paragraph size and degree of compression.
+- **VIEW** renders one assembled semantic plan as a full article, short summary, bullets, timeline, mobile card, FAQ or push notification.
 
-Минимальный набор профилей:
+Minimum set of profiles:
 
-| Profile | Главный вопрос | Характер отбора |
+| Profile | Main question | Selection criteria |
 |---|---|---|
-| `BREAKING_NEWS` | Что произошло сейчас? | novelty/recency, provisional только с attribution |
-| `NEWS_UPDATE` | Что изменилось относительно предыдущей версии? | added/corrected/retracted facts + unchanged context |
-| `DAILY_BRIEF` | Какие изменения важнее всего за окно? | ranking clusters, dedup, delta since prior brief |
-| `ANALYTICAL_NEWS` | Что произошло, почему важно, что может объяснять? | facts отдельно от attributed causes/inference |
-| `ENCYCLOPEDIA_ARTICLE` | Что является устойчивым знанием об объекте? | stable/significant/support-rich, transient noise suppressed |
-| `ACADEMIC_SYNTHESIS` | Что показывает доказательная база? | method/population/outcome/effect/limitations preserved |
-| `FACT_SHEET` | Какие типизированные значения актуальны? | minimal prose, typed facts + time + source |
-| `TIMELINE` | Что происходило по времени? | event-time ordering |
+| `BREAKING_NEWS` | What just happened? | Novelty and recency; provisional claims only with attribution |
+| `NEWS_UPDATE` | What changed since the previous version? | Added, corrected or retracted facts and unchanged context |
+| `DAILY_BRIEF` | Which changes matter most over the window? | Rank clusters, deduplicate and identify changes since the prior brief |
+| `ANALYTICAL_NEWS` | What happened, why does it matter, and what may explain it? | Separate facts from attributed causes and inferences |
+| `ENCYCLOPEDIA_ARTICLE` | What is stable knowledge about the subject? | Prefer stable, significant, well-supported knowledge; suppress transient noise |
+| `ACADEMIC_SYNTHESIS` | What does the body of evidence show? | Retain method, population, outcome, effect and limitations |
+| `FACT_SHEET` | Which typed values are current? | Minimal prose: typed facts with time and source |
+| `TIMELINE` | What happened, and in what order? | Order by event time |
 
-Один knowledge cohort может без повторной атомизации давать несколько таких outputs.
+A single knowledge cohort can supply several such outputs without re-atomization.
 
 ## 6. Citation rendering
 
-Citation graph един, rendering различается. Academic profile может выводить formal references; news — textual attribution + hyperlink; encyclopedia — inline citations. Во всех случаях предложение/claim должно оставаться трассируемым назад через proposition/SAS/evidence span/VER.
+The citation graph is shared; rendering varies. An academic profile may show formal references, news may use textual attribution and a hyperlink, and an encyclopedia may use inline citations. In all cases, the sentence or claim must remain traceable through proposition, SAS, evidence span and VER.
 
 ## 7. Derived-output non-independence invariant
 
-Сгенерированный NOOPEDIA output может регистрироваться как DOC/VER для provenance и revisions, но не становится новым независимым подтверждением собственных исходных propositions:
+A generated NOOPEDIA output may be registered as DOC/VER for provenance and revisions, but it does not become new independent confirmation of its input propositions:
 
 `DERIVED_DOCUMENT = true`
 
 `origin_dependencies = [source/proposition lineage]`
 
-`independence_credit = 0` для тех же assertions/propositions.
+`independence_credit = 0` for the same assertions or propositions.
 
-Это предотвращает E1-подобное круговое самоподтверждение.
+This prevents E1-like circular self-confirmation.
 
-## 8. Update loop — INT-04 (активный следующий milestone)
+## 8. Update loop — INT-04 (active next milestone in the historical reference)
 
-После независимого принятия INT-03 рабочая дуга разблокирована:
+Following independent acceptance of INT-03, the workflow was unblocked:
 
 `new source VER → semantic delta → reverse dependency impact + bounded forward discovery → affected selections/fact bundles/article plans → selective recompilation → factual/coverage verification → human review → new output VER`
 
-INT-04 не создаёт второй knowledge graph или новый master store. Он использует уже принятые `invalidation`, native reverse dependencies и `selection_lineage`. Reverse closure точен для существующих dependency edges, но сам по себе не обнаруживает новую relevance, поэтому для новых/изменённых propositions требуется bounded candidate rediscovery либо явный `REVIEW_REQUIRED`.
+INT-04 does not create a second knowledge graph or a new master store. It uses the already accepted `invalidation`, native reverse dependencies and `selection_lineage`. Reverse closure is exact for existing dependency edges but cannot discover newly relevant knowledge on its own. New or changed propositions therefore require bounded candidate rediscovery or an explicit `REVIEW_REQUIRED`.
 
-Для S1 не нужна сложная output-state taxonomy. Достаточно versioned output + append-only review disposition и явного признака current/stale/held в существующем output/run ledger. Если позже продукту реально понадобятся `STALE_NONCRITICAL`/`STALE_MATERIAL`/`RETRACTED`, их следует вводить из конкретных use cases, а не заранее.
+S1 does not need a complex output-state taxonomy. A versioned output, append-only review disposition and an explicit current, stale or held indicator in the existing output or run ledger suffice. If the product later needs `STALE_NONCRITICAL`, `STALE_MATERIAL` or `RETRACTED`, introduce them for concrete use cases, not in advance.
 
-Старая версия статьи и её exact evidence/selection dependencies остаются воспроизводимыми. Selective recompilation означает прежде всего правильный выбор **затронутых outputs**; если текущий compiler пересобирает статью целиком, это допустимо для affected article и не требует преждевременного paragraph-level incremental compiler.
+The previous article version and its exact evidence and selection dependencies remain reproducible. Selective recompilation first requires correctly selecting the **affected outputs**. If the current compiler rebuilds an entire affected article, that is acceptable and does not require a premature paragraph-level incremental compiler.
 
 ## 9. Product proof after INT-04
 
-Полный цикл считается доказанным только тогда, когда один реальный multi-source knowledge cohort без повторной extraction компилируется минимум в:
+The full loop is demonstrated only when one real multi-source knowledge cohort is compiled, without re-extraction, into at least:
 
-1. короткую новость;
-2. аналитическую новость;
-3. энциклопедическое представление;
-4. fact/timeline view;
+1. a short news item;
+2. an analytical news item;
+3. an encyclopedic presentation;
+4. a fact or timeline view;
 
-а затем изменение одного источника вызывает только адресную invalidation/recompilation затронутых semantic blocks с сохранением старой версии.
+and then a change in one source triggers only targeted invalidation and recompilation of affected semantic blocks while preserving the previous version.

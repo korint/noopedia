@@ -4,7 +4,7 @@ For current terms, use the [Research Glossary](GLOSSARY.md). The historical file
 
 This directory preserves original project specifications and conceptual contracts from the project archive. They document earlier designs and do not establish what is implemented or approved today.
 
-The references include the v2 target architecture, source-to-knowledge pipeline, entity-template and layer models, source and citation concepts, the article/atomic workflow, licensing, governance, and terminology. Their original languages and dated status statements have intentionally been retained.
+The references include the v2 target architecture, source-to-knowledge pipeline, entity-template and layer models, source and citation concepts, the article/atomic workflow, licensing, governance, and terminology. The public edition uses English translations where needed, while retaining the dated status statements. The [article/atomic workflow](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md) retains its original filename for link compatibility.
 
 Important reading cautions:
 
@@ -15,4 +15,4 @@ Important reading cautions:
 
 For a readable current conceptual account, start with [`../PROJECT_DESCRIPTION_AND_PHILOSOPHY.md`](../PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) and [`../KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md`](../KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md).
 
-**2026-11-16 editorial note:** Source-assertion abbreviations and illustrative identifiers in these retained reference documents use **SAS** in this edition. This does not prove that an existing database schema or codebase uses the same identifiers. For byte-level provenance consult `../SOURCE_FILE_MAP.csv`.
+**2026-11-16 editorial note:** Source-assertion abbreviations and illustrative identifiers in these retained reference documents use **SAS** in this edition. This does not prove that an existing database schema or codebase uses the same identifiers. For the checksums of the earlier documentation package, consult `../SOURCE_FILE_MAP.csv`; hashes there identify the packaged files, not later public translations.
