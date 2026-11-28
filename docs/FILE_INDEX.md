@@ -353,5 +353,5 @@ Source document: [OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md](OBJECT_CONTAINED
 | Publication status, transfer limits and reading order | [Literature register](RELATED_RESEARCH_AND_REFERENCES.md#living-register) and [reading queue](RELATED_RESEARCH_AND_REFERENCES.md#reading-queue) |
 | Definitions and minimum tests for meaning preservation | [CR-02 and CR-08 methodology](research/meaning-preservation.md) |
 | Independent research chat briefs | [Five tasks and their project routes](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#five-unexecuted-preparation-tasks-suitable-for-independent-research-chats) |
-| Offline calculations and recorded counts | [Finite scope witness](../research/scientific-program/methods/finite_scope_witness.py), [archival calculation](../research/scientific-program/methods/archival_checks.py) and [reference output](../research/scientific-program/methods/archival_checks.json) |
+| Offline calculations and recorded counts | In the `NOOPEDIA_ASTRA_DOCS_02_UPDATED.zip` delivery archive under `research/scientific-program/methods/`: `finite_scope_witness.py`, `archival_checks.py` and `archival_checks.json` (not included in the public repository). |
 | Authority for changes to shared contracts | [Open choices and decision conditions](DOCUMENTATION_STATUS_AND_DECISIONS.md#research-decisions) |

@@ -617,12 +617,14 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 
 These five are recommended because each tests a distinction left open by the closest available study and can yield a usable control offline. Start with claim-specific origins. Its account of dependence supports collective verification and scientific inquiry. Multimodal evidence and the two-period perspective dossier can proceed independently. Run the inquiry protocol after the origin and historical cut-off rules are explicit. These are bounded residuals in the dossiers above. Each brief can be read with the standalone docs, public sources and local calculation. No brief starts a registered experiment. Priority of a direction and readiness of a small task answer different questions. Formal foundations are already under separate study in ASTRA-R1/R2; H-N/H-P belong to R12. These five target additional gaps without commissioning competing studies.
 
-| Brief | Tracked under | Boundary relative to previous work |
+The full briefs are kept in `research/scientific-program/briefs/` inside the `NOOPEDIA_ASTRA_DOCS_02_UPDATED.zip` delivery archive; they are not included in the public repository.
+
+| Brief (archive filename) | Tracked under | Boundary relative to previous work |
 |---|---|---|
-| [Claim-specific source origins](../research/scientific-program/briefs/source-origins.md) | CR-07, P0 | Dependence differs by claim within a partly copied source; extends the nine-document UNKNOWN finding. |
-| [Multimodal evidence](../research/scientific-program/briefs/multimodal-evidence.md) | CR-07, with CR-02/13, P1 multimodal residual | Joint table/legend/footnote binding; neither a text-span replay nor a test of R12 quantitative inference. |
-| [Compatible perspectives across time](../research/scientific-program/briefs/perspectives-through-time.md) | TS001.07, P1 | Prepare a dated historical dossier; no TS001 generation or acceptance. |
-| [Correlated collective judgments](../research/scientific-program/briefs/collective-verification.md) | Volunteer §11, P2 | Two dependence models with the same marginal errors. No repetition of AUTOQA or deployment. |
-| [Discovery and disconfirmation control](../research/scientific-program/briefs/scientific-inquiry.md) | CR-12 with CR-10, P3 | Build a time-split baseline with a plausible false bridge. No claim of a new discovery or measured human benefit. |
+| Claim-specific source origins (`source-origins.md`) | CR-07, P0 | Dependence differs by claim within a partly copied source; extends the nine-document UNKNOWN finding. |
+| Multimodal evidence (`multimodal-evidence.md`) | CR-07, with CR-02/13, P1 multimodal residual | Joint table/legend/footnote binding; neither a text-span replay nor a test of R12 quantitative inference. |
+| Compatible perspectives across time (`perspectives-through-time.md`) | TS001.07, P1 | Prepare a dated historical dossier; no TS001 generation or acceptance. |
+| Correlated collective judgments (`collective-verification.md`) | Volunteer §11, P2 | Two dependence models with the same marginal errors. No repetition of AUTOQA or deployment. |
+| Discovery and disconfirmation control (`scientific-inquiry.md`) | CR-12 with CR-10, P3 | Build a time-split baseline with a plausible false bridge. No claim of a new discovery or measured human benefit. |
 
 For new tasks check the current results and full-repository register first. If a later study already settles the exact distinction, link that result and stop. If a residual remains, attach it to the existing route and identify precisely what its future run would add.
