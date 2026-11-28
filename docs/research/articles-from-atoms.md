@@ -2,8 +2,8 @@
 
 **Study IDs:** A4 line — roundtrip harness v0 (2026-10-09), semantic-integrity and compiler repair, fidelity final-validation patch (2026-10-10)
 **Execution status:** COMPLETED
-**Result:** PASS_SCOPED (fidelity, excerpt-level); two reference articles fully round-tripped; 50/50 blinded FAITHFUL judgments on the reviewed sample
-**Scope:** 3 documents: 2 fully round-tripped reference articles (biography, technical) + 1 bounded 45-claim sample; excerpt-level reference inventory, not full-document coverage
+**Result:** PASS_SCOPED (fidelity, excerpt-level); selected claim inventories from two reference articles round-tripped; 50/50 blinded FAITHFUL judgments on the reviewed sample
+**Scope:** 3 documents: selected inventories from 2 reference articles (biography, technical) + 1 bounded 45-claim sample; excerpt-level reference inventory, not full-document coverage
 
 ## Question
 

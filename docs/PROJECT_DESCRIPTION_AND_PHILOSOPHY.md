@@ -24,7 +24,7 @@ Noopedia explores the possibility of **a shared, interconnected, and continuousl
 
 The early technical directions—knowledge atomization and molecular assembly, MPOV, Noo-View, Noo Atlas, and human/AI collaboration—are **exploratory instruments**, not permanent limits of Noopedia's identity. Initial processing may be manual, automated, or mixed. What matters is the development of a common, inspectable space of knowledge that remains open to future methods and contributions.
 
-**Its future forms, methods, and consequences remain open.** For a concise public statement and credits, see [About Noopedia](../README.md).
+**Its future forms, methods, and consequences remain open.** For a concise public statement and credits, see [About Noopedia](ABOUT.md).
 
 ## 2. Vernadsky and the noosphere: the intellectual foundation
 

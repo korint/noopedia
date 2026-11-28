@@ -98,3 +98,6 @@ Distinguishing today's Noopedia project from the noosphere is not an attempt to 
 
 For the concise single-file project statement, return to [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md).
 
+## Source note on §61
+
+In the same passage as the common scientific apparatus, Vernadsky also discusses the freedom of inquiry and the social conditions in which people can participate. Noopedia’s proposed reader task is therefore stronger than giving a common identifier to an observation. A second investigator should be able to locate its source, inspect a qualified interpretation and register a reasoned challenge subject to legitimate access conditions. This is a project-level operational interpretation. The wording and historical argument are available in [chapter 3, §61](https://infoliolib.ru/philos/vernadsky/nmysl3.html).

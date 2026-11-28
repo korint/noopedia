@@ -34,3 +34,7 @@ This glossary explains terms used in the current concept, research, and design d
 - **`NOT_RUN`:** no execution of the stated experiment or protocol. Preparation, literature comparison, and a structurally similar pilot are not execution.
 - **Scoped result:** an observation limited to the named inputs, methods, and denominators. A result may report a failure, a null observation, or a blocked comparison.
 - **Replay:** re-execution with retained inputs or recorded model decisions. It is not fresh inference or independent scientific replication. See the [results registry](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) for what the repository provides.
+
+## Identity in comparisons
+
+A **record address** selects a stored item. **Proposition identity** depends on the named contract and normalization policy. **Equivalence for a question set** is a research comparison between supported readings within an explicit scope. Two records can answer a limited set of questions identically while differing in the referent, attribution or uncertainty needed by another question. See [CR-08](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md).

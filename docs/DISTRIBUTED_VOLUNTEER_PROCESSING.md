@@ -206,3 +206,7 @@ An initial experiment could pair a standalone Python worker with a small **non-p
 - [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md)
 - [Knowledge Lifecycle and Architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md)
 - [Documentation Scope](DOCUMENTATION_SCOPE.md)
+
+## Research comparison for §11
+
+BOINC's replication design supplies an engineering precedent for repeating work and qualifying executors. A semantic comparison also needs independent evidence about interpretation. Two contributors may fund the same failing model family. The proposed §11 study crosses execution route with shared model family and reports repeated wrong answers, abstentions and review cost on the same source obligations. This is a study design; participation and live processing require their own contracts. [Anderson, BOINC](https://doi.org/10.1007/s10723-019-09497-9) · [Programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda).

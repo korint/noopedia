@@ -200,6 +200,12 @@ The quality of automatic molecular assembly should be evaluated on these indepen
 
 A more detailed, **unimplemented** design explores contextual versus reusable molecules, member roles, link classes, dependency closure, explanation and historical-perspective profiles, optional persistent identifiers, reproducible builds, source binding and negative controls. It does **not** convert this ranking policy into a new fact type or mandate a durable molecule table.
 
+## Scoped DEV retrieval evidence
+
+Keep four interventions distinct: ordering candidates, mandatory closure over typed dependencies, expanding by historical membership, and packing whole groups under the budget. [R4 P7 REF](RESEARCH_TESTS_AND_RESULTS.md#am002-autonomous-r1r7) used one curated graph and matched byte caps; ranked prefix, typed closure and membership+closure completed 15, 18 and 19 of 30 cells. The last gain was one deliberately unranked endpoint. R5's authored controls distinguish bridge recovery from budget crowd-out. Neither tests natural ranking, latency, automatic molecule discovery, production retrieval, or semantic efficacy of grouping on a general corpus.
+
+[R9](RESEARCH_TESTS_AND_RESULTS.md#am002-autonomous-r8r9) compared four frozen policies on three focused DEV graphs and three byte caps. Typed closure made B/C/D structurally usable in all 27 cells; A was usable in none of nine. Membership expansion (C) increased pooled required-reference availability versus B (46 vs 35 of 114) but retained less requested context (10 vs 11 of 24). Per-candidate recheck (D) produced the same measured reference/context counts as B, and all three preregistered B/D payload pairs were byte-identical at 5,500 bytes. Targeted generation was not admitted. These are offline availability observations, not measured effects on narratives or a general molecule ranking result.
+
 ## Cross-source narrative feasibility research
 
 Context-dependent grouping and ranking are design principles rather than proven narrative-generation quality. The [TS001 experiment](PROJECT_STATUS.md#ts001-cross-source-knowledge-to-narrative-assembly) tests whether an unordered cross-source atom pool can be assembled into distinct, faithful texts under different output templates, with independent review and negative controls. **Current evidence status: `NOT_RUN`.**

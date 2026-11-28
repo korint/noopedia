@@ -91,3 +91,7 @@ A text may admit multiple interpretations before any contextual perspective is s
 ## S07 research observation — competing readings and rule applicability (non-normative)
 
 The LegalRuleML standard, §4.2.4 and Annex F examples 11–12, represent competing formal interpretations and their source associations. Two readings of one passage need not be two attributed perspectives. Keep source occurrence, CIN reading and SPP content distinct; do not invent an interpreter, merge incompatible readings, or use a generic context link as evidence of equivalence. A qualified exception or a priority between applicable rules is not inherently a disagreement between perspectives. The MPOV presentation should expose the scope and provenance of each grounded interpretation, not arbitrate legal validity. This is a comparison with a formalism, not a change to the MPOV contract.
+
+## A comparison for TS001.07
+
+PerSphere associates each query with two opposing claims and evaluates coverage of the perspectives represented in the retrieved sources. It supplies a candidate retrieval baseline. Add a separate Noopedia control with two institutions that agree about the event but emphasize different evidence. For each view, assess the shared facts, attributed differences, omitted relevant evidence and source versions. The history-of-understanding arm additionally needs period-specific sources. [PerSphere](https://aclanthology.org/2025.acl-long.1057/) · [Registered protocol](research/ts001-planned-study.md).

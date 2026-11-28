@@ -45,3 +45,7 @@ These documents specify options and testable invariants. None of the candidate s
 - [Knowledge Molecules and the Composition Model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) — alternative membership and composition rules with proposed tests.
 - [English as Semantic Syntax for Atoms](ENGLISH_AS_SEMANTIC_SYNTAX_FOR_ATOMS.md) — a linguistic analogy and worked examples of context, negation, attribution, and scope.
 - [Research Glossary](reference/GLOSSARY.md) — terminology used in these documents, not historical operational policy.
+
+## Scientific research
+
+Start with the [standing research programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda) to find a question, its evidence and the next discriminating test. The [literature register](RELATED_RESEARCH_AND_REFERENCES.md#living-register) records what was read and which results can be reused. The [meaning-preservation note](research/meaning-preservation.md) gives a worked example of the distinction between a recoverable fact and a lost binding. Check the [project status](PROJECT_STATUS.md) and [results registry](RESEARCH_TESTS_AND_RESULTS.md) for actual mandates, completed runs and limits on the evidence.

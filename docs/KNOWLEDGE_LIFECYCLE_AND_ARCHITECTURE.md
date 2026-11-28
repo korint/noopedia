@@ -101,6 +101,8 @@ LLMs can propose extraction, interpretation, grouping, ranking, or prose. Existi
 
 This document does not propose a new durable atom rank, new `record_kind`, separate article engine, source-specific atomization platform, or a second graph store. Any such change requires evidence of the deficiency in the current architecture and independent tests of both quality and future maintenance cost.
 
+The [AM002 DEV evidence](RESEARCH_TESTS_AND_RESULTS.md#am002-autonomous-r1r7) illustrates why structural admission and semantic assessment must remain independent. A compiler may translate transport to native fields exactly; selecting a modal reading or supplying a holder is not such a translation. Keep the original proposal ledger and a distinct derived graph after edge admission; evaluate the latter both against source meaning and as the input to assembly. The scoped R4–R7 research profiles do not supersede this proposed architecture or authorize production.
+
 ## 8. Technical foundations and source material
 
 - [Technical Foundations](TECHNICAL_FOUNDATIONS.md) — the proposed processing contracts and their evidence boundaries, without historical milestone labels.

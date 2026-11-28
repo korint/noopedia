@@ -59,13 +59,14 @@ For textual sources, proposed rules:
 
 1. Use **zero-based offsets** over the **uncompressed bytes** of the immutable canonical UTF-8 text selected by `source_id`, regardless of how the text is physically compressed or archived.
 2. `start` is **inclusive**, `end` is **exclusive**: cited bytes are `text_bytes[start:end]`.
-3. Require `0 <= start < end <= byte_length`. Each value fits a signed 32-bit positive integer. If a text exceeds that address space, segment it with independently numbered source texts or explicitly adopt wider offsets only for that case.
+3. Require `0 <= start < end <= byte_length`. Offsets are non-negative signed 32-bit integers; zero is valid for the start of the text. Both endpoints must be UTF-8 code-point boundaries for a text span. If a text exceeds that address space, segment it with independently numbered source texts or explicitly adopt wider offsets only for that case.
 4. Compute the positions **after** the recorded text-extraction/normalization policy, not in an upstream HTML/PDF container. That policy and exact canonical bytes must be versioned and recoverable.
 5. Never mix UTF-8 byte offsets, Unicode code-point offsets, Python string indices and UTF-16 browser offsets under the same locator type. Convert for display at the client boundary.
 
-**Compatibility boundary.** The inspected historical SAS adapter and span checker used indices into decoded text (Unicode code points); the triple above is a candidate UTF-8 **byte** locator, not a drop-in replacement. Record the source and target units in any adapter and convert against the exact same immutable representation, with no intervening normalization. In `Café — prêt.`, the exact quote `prêt` is `[7,11)` in code points but `[10,15)` in UTF-8 bytes. The ranges reproduce the same quote only in their own units; this illustration does not validate a runtime migration.
 6. Validate that the bytes at the locator yield the expected intended passage. Repeated identical quotations must be disambiguated by their actual positions and, when needed, surrounding context.
 7. A quotation that cannot yet be anchored must remain `UNRESOLVED_ANCHOR` or otherwise held; do not fabricate `(start,end)` or use arbitrary `0,0` as a verified anchor.
+
+**Compatibility boundary.** The inspected historical SAS adapter and span checker used indices into decoded text (Unicode code points); the triple above is a candidate UTF-8 **byte** locator, not a drop-in replacement. Record the source and target units in any adapter and convert against the exact same immutable representation, with no intervening normalization. In `Café — prêt.`, the exact quote `prêt` is `[7,11)` in code points but `[10,15)` in UTF-8 bytes. The ranges reproduce the same quote only in their own units; this illustration does not validate a runtime migration. In external annotation exchange, W3C TextPositionSelector counts normalized text characters. Conversion requires the pinned representation and its units ([Web Annotation Data Model, selectors](https://www.w3.org/TR/annotation-model/#selectors)).
 
 For PDF/scanned or audiovisual works, do not apply this triple directly to raw binary. First establish a canonical text representation with a documented mapping back to the original; non-text regions/time ranges require separate **typed locators** in future work. Never reinterpret a millisecond range as text byte offsets.
 
@@ -189,3 +190,5 @@ These are proposals for test fixtures, **not existing PASS claims**. AM001.00/.0
 - How much text normalization should precede anchoring without obscuring page, paragraph, layout or quotation context? Freeze the policy and compare recovery rates.
 
 **Design principle:** fine-grained atom → source-span citations and coarse-grained stored document → object reverse vectors jointly support bidirectional navigation. Neither the link pair nor its successful reconciliation establishes semantic fidelity, independent corroboration or world truth.
+
+For tables, images and timed media the [CR-07 research dossier](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#route-cr-07) asks whether a versioned locator retains the unit, legend or attribution needed to support the assertion. LR68, LR92 and LR93 in the [literature register](RELATED_RESEARCH_AND_REFERENCES.md#living-register) supply comparison formats. The existing text-span proposal above retains its stated scope.
