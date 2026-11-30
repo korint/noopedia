@@ -17,6 +17,16 @@ An atom is a unit of knowledge representation, not necessarily a unit of source 
 
 An event's occurrence, a state, its validity interval, an observation and a report are different semantic roles for time. A date attached to one does not automatically apply to the others. A state described in a year need not persist throughout that year. Changes inferred from successive states need explicit premises and must not acquire unsupported dates. Normative force, exceptions and applicability belong to rules; they are not claims that the regulated events occurred. A revisable inference is distinct from a correction of its underlying source assertion. For comparison, see the [LegalRuleML standard](https://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/os/legalruleml-core-spec-v1.0-os.html), [MATRES](https://aclanthology.org/P18-1122/), and [OWL-Time](https://www.w3.org/TR/owl-time/).
 
+### Preservation is relative to declared observations
+
+**In plain language:** separating a piece of knowledge is safe only while its required answers remain recoverable from the resulting components and their bindings, under the intended contexts and updates. Preserving every individual word, value or object is not sufficient if their meaningful relationships disappear.
+
+For example, “Ivan bought an apple for EUR 5; Peter bought a pear for EUR 3” and “Ivan bought a pear for EUR 3; Peter bought an apple for EUR 5” have the same buyers, items, amounts and total. If atomization keeps only those separate lists, it cannot determine who bought the apple or how much Ivan paid. Keeping the roles associated with each purchase instance repairs that loss for these questions. The same information could be held in one joint expression or in explicitly linked components; a particular physical storage format does not follow from the example.
+
+In mathematical notation, `D(x) = D(y) ⇒ F(x) = F(y)`: if two admissible source interpretations have the same available decomposition `D`, then their required answer families `F` must coincide. See the [worked example and intuitive explanation](research/meaning-preservation.md#plain-language-determinacy) and the [formal statement and proof](research/meaning-preservation.md#astra-r2-determinacy).
+
+A decomposition preserves knowledge for a declared class of questions, contexts and updates precisely when equal available representations entail equal required answers (query determinacy). The observation contract may include source attribution, the set of joint readings, event counts after support withdrawal, or exact source locators, not only truth values. A mathematical factorization alone does not establish a usable decoder or a complete question family. It is possible to preserve every local value and still lose the permissible combinations. In that case preserve the joint dependency, or do not split the expression. See [observation determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy). This is the general mathematical foundation adopted for research evaluation, not a claim that arbitrary human knowledge has already been encoded.
+
 ## 2. A universal semantic engine
 
 Noopedia uses a shared semantic core based on the existing **SAS/CIN/SPP** representations.
@@ -47,6 +57,8 @@ A source can demonstrably contain a false statement. Complete source traceabilit
 
 No local source-admission decision may automatically become world verification.
 
+Separate an expression, an assertion of that expression, its acceptance under a named policy, sufficient possible grounds, and the historical activity that actually used particular grounds. Equal propositions or multiple source records do not establish independent origins. Retain jointly required inputs and alternative sufficient grounds separately. A derivable conclusion need not have been stated or derived by the source; a source report need not be true. Withdrawal of an attestation changes support; it does not retroactively erase an event. [ASTRA-R2 integration](research/astra-r2-review.md) (H3).
+
 ## 5. Preservation of history and uncertainty
 
 Noopedia preserves provenance, argumentation, contradictions, changes, and the boundaries of what is known.
@@ -62,6 +74,8 @@ Every representation of knowledge—whether an encyclopedic article, Noo-View, N
 Reverse assembly must not silently strengthen modality, change referents, drop conditions, remove attribution, or conceal material uncertainty.
 
 **Reverse assembly is not the verbatim recovery of an original work.** Source expression, authorship, original order, and version-specific evidence must remain independently inspectable where permitted. An output may choose a different narrative sequence, but only while respecting meaningful temporal, logical, argumentative, or narrative dependencies. See [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md).
+
+This does not forbid selectively reproducing an exact expression when it is itself knowledge, a necessary representation, or a permitted source quotation. For selected content, [verify exact insertion programmatically](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md), while checking meaning, support and truth separately. Exact bytes of a malformed extraction certify only that retained rendition: not the output of a speculation or an inaccessible original.
 
 ## 7. Engineering principle
 

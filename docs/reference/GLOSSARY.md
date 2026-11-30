@@ -16,6 +16,10 @@ This glossary explains terms used in the current concept, research, and design d
 | **Scoped knowledge gap** | An applicable question not answered by sufficient evidence in a stated source or corpus. Not stated, not established, contested, inapplicable, and not evaluated are different states. A missing answer is not a negative assertion. |
 | **Admission** | A decision to allow a representation for a specified use or store under stated rules. A candidate that passes anchoring, a model judge, or structural validation is not necessarily admitted. |
 
+- **Exact source expression.** Literally preserved value in a named original, retained representation or slice; may be content, representation or evidence. Exactness is scoped to that version and bytes, not semantic equivalence or origin independence.
+- **Materialized literal.** Permitted direct bytes in the consumer's atom view, checked against an authoritative representation or exact retained copy; not necessarily physically inline in durable storage.
+- **HASH32/HASH64.** Optional first 4/8 SHA‑256 bytes as a compact local guard or non-unique prefilter, not a source or evidence identity. Full evidence hashes remain pinned. See [exact expressions and checksums](../EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums).
+
 ## Composition and perspectives
 
 | Term | Meaning and boundary |
@@ -38,3 +42,31 @@ This glossary explains terms used in the current concept, research, and design d
 ## Identity in comparisons
 
 A **record address** selects a stored item. **Proposition identity** depends on the named contract and normalization policy. **Equivalence for a question set** is a research comparison between supported readings within an explicit scope. Two records can answer a limited set of questions identically while differing in the referent, attribution or uncertainty needed by another question. See [CR-08](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md).
+
+## ASTRA-R2 research terminology
+
+| Term | Meaning and boundary |
+|---|---|
+| **Observation determinacy** | Equal available decompositions must determine equal typed required answers under the predeclared contexts and updates; see [formal criterion](../research/meaning-preservation.md#astra-r2-determinacy). |
+| **Collision witness** | Two admissible interpreted states with the same available representation and different required observations. |
+| **Joint reading** | A permitted combination of interpretations; independent local alternatives need not be freely combinable. |
+| **Occurrence and environment** | A rooted, version-specific expression use and applicable bindings/context; record identity alone is not an evaluation key. |
+| **Grouped application** | An identified or equivalently represented rule/method application with jointly required inputs, output and scope; alternative applications are distinct from joint inputs. |
+| **Actual derivation activity** | Recorded performed method, run and inputs, not merely a possible proof or a supported conclusion. |
+| **Snapshot / recipe** | Pinned membership vs versioned selection policy; a historical recipe requires a pinned data slice, whereas live recomputation can incorporate changes. |
+| **Composite selector** | Multiple version-specific loci with their roles and interpretation dependencies (e.g. chart value and scale/legend); does not establish source truth. |
+
+These are explanatory research terms, not new runtime enums or mandatory fields.
+
+## A few terms for reading test reports
+
+| Term | Plain-language meaning |
+|---|---|
+| **Observation contract** | The questions, contexts, permitted changes and answer types agreed before evaluating outputs. |
+| **First-loss boundary** | The earliest observed stage at which a required distinction is lost or made wrong; unknown if earlier evidence is missing. |
+| **Carrier availability** | The information and typed addresses actually exposed to the reader/consumer, not what the upstream schema might theoretically contain. |
+| **Source-relative vs input-relative assessment** | Check what an output says against the original evidence versus against its actual supplied representation; neither assessment can substitute for the other. |
+| **Correct refusal vs failed measurement** | A supported UNKNOWN or refusal can be the right semantic answer; a test that could not execute or inspect required evidence is a measurement limitation. |
+| **Selection dependency** | A query may change when a newly qualifying record is inserted, not just when one of its previous members changes. |
+
+See [follow-up test plan](../research/astra-r2-followup-tests.md). These terms do not add fields or enums.

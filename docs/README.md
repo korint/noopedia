@@ -2,6 +2,18 @@
 
 Noopedia asks how knowledge can be accumulated, connected, corrected, and reused so that the resulting structure helps people discover and investigate new questions. The project is a research concept with experimental implementations, not a finished encyclopedia or a claim about what a live service can do.
 
+## Start here: choose a reading path
+
+New to Noopedia? Read [Noopedia in plain language](START_HERE.md), then the [worked source-to-knowledge example](WORKED_KNOWLEDGE_EXAMPLE.md).
+
+| Reader | Suggested path |
+|---|---|
+| Curious reader | [Start here](START_HERE.md) → [example](WORKED_KNOWLEDGE_EXAMPLE.md) → [philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) |
+| Developer | [Example](WORKED_KNOWLEDGE_EXAMPLE.md) → [lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) → [design](ATOM_MODEL_COMPREHENSIVE_DESIGN.md) → [authority](DOCUMENTATION_STATUS_AND_DECISIONS.md) |
+| Researcher/reviewer | [Formal criterion](research/meaning-preservation.md#astra-r2-determinacy) → [results](RESEARCH_TESTS_AND_RESULTS.md) → [follow-up tests](research/astra-r2-followup-tests.md) → [programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) |
+
+The full directory index is [here](FILE_INDEX.md). The delivery is documentation plus ASTRA-R2 evidence, not a complete working repository; consult [evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) before following historical research links.
+
 ## Purpose and intellectual foundations
 
 - [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) — the guiding question, the project's objectives, and the principles of unity, continuity, and commonality of knowledge.
@@ -46,6 +58,8 @@ These documents specify options and testable invariants. None of the candidate s
 - [English as Semantic Syntax for Atoms](ENGLISH_AS_SEMANTIC_SYNTAX_FOR_ATOMS.md) — a linguistic analogy and worked examples of context, negation, attribution, and scope.
 - [Research Glossary](reference/GLOSSARY.md) — terminology used in these documents, not historical operational policy.
 
-## Scientific research
+## ASTRA-R2: where to start
+
+**ASTRA-R2 (integrated 30 November 2026):** start with the [review integration and evidence boundary](research/astra-r2-review.md), the [plain-language example](research/meaning-preservation.md#plain-language-determinacy) and [formal determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy), the [recorded results](RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results) and the [routed follow-up research](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up). The original research package accompanies the private documentation delivery, not a public release or implementation mandate.
 
 Start with the [standing research programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda) to find a question, its evidence and the next discriminating test. The [literature register](RELATED_RESEARCH_AND_REFERENCES.md#living-register) records what was read and which results can be reused. The [meaning-preservation note](research/meaning-preservation.md) gives a worked example of the distinction between a recoverable fact and a lost binding. Check the [project status](PROJECT_STATUS.md) and [results registry](RESEARCH_TESTS_AND_RESULTS.md) for actual mandates, completed runs and limits on the evidence.

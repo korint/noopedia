@@ -2,6 +2,8 @@
 
 ## 1. An open research concept
 
+**First-time reader:** [Noopedia in plain language](START_HERE.md) and [one complete illustrative workflow](WORKED_KNOWLEDGE_EXAMPLE.md) show how the scientific idea translates to a practical knowledge organization without making it dependent on one technical mechanism.
+
 **Noopedia is a concept and an evolving research project proposing a new approach to the organization of human knowledge.**
 
 Influenced by **Vladimir I. Vernadsky's** ideas of scientific thought as a planetary phenomenon and the noosphere, Noopedia seeks to rethink how humanity **accumulates, preserves, interconnects, investigates, criticizes, and develops knowledge**.

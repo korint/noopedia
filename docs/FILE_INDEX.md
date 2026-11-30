@@ -4,6 +4,8 @@ This is the full workspace index, including design candidates, research plans, a
 
 Paths are relative to their location in the full project. A documentation-only distribution may omit the linked research evidence or working files. Check the named version in the project before drawing a conclusion from a missing local target.
 
+**New reader guides:** [Start here](START_HERE.md), [worked knowledge example](WORKED_KNOWLEDGE_EXAMPLE.md), [ASTRA-R2 follow-up test proposals](research/astra-r2-followup-tests.md).
+
 | File | Contents |
 | --- | --- |
 | [README.md](README.md) | Documentation entry point and recommended reading order. |
@@ -240,6 +242,18 @@ Source document: [COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md](COMPARATIVE_SEMANTIC
 
 ### Research Tests And Results
 
+[AM002‑EXP‑05 native DEV experiment](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-05-native) · review delivery (workspace: `research/AM002-EXP-05/DELIVERY_RU.md`).
+
+[AM002 RC3 MODEL R1 — exact M/W and diagnostics](RESEARCH_TESTS_AND_RESULTS.md#am002-rc3-model-r1) · six-review reconciliation and disclosed ZIP (workspace: `research/AM002-EXP-05/rc3/runs/20261130-owner-usd1-r1/reconciliation/DELIVERY_RU.md`) · original blind inputs and operator transport review (workspace: `research/AM002-EXP-05/rc3/runs/20261130-owner-usd1-r1/DELIVERY_RU.md`) · earlier gate STOP (workspace: `research/AM002-EXP-05/rc3/ADMISSION_RU.md`).
+
+[AM002‑EXP‑04 addressed bridge](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-04-bridge) · RU/EN and review ZIP (workspace: `research/AM002-EXP-04/DELIVERY_RU.md`) · RC3 locked protocol, not dispatched (workspace: `research/AM002-EXP-04/RC3_MODEL_PROTOCOL_RU.md`).
+
+[AM002‑EXP‑03 semantic carrier LAB](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-03-carrier) · disclosed review, exact input and code replay (workspace: `research/AM002-EXP-03/DELIVERY_RU.md`) · RC3 MODEL preparation only (workspace: `research/AM002-EXP-03/RC3_MODEL_PLAN_RU.md`).
+
+[CR13‑R2 reader-trace reconciliation](RESEARCH_TESTS_AND_RESULTS.md#cr13-r2-reconciliation) · disclosed review, four original responses and verified replay (workspace: `research/AM002-REAL-TEXT-DEV/post-cr13-continuation/r2-reconciliation/DELIVERY_RU.md`). Not for future blind readers.
+
+[Post‑CR13: sealed reader packages and addressed binding](RESEARCH_TESTS_AND_RESULTS.md#post-cr13-addressed-bindings) · delivery, exact replay and reconciliation (workspace: `research/AM002-REAL-TEXT-DEV/post-cr13-continuation/DELIVERY_RU.md`). The disclosed REVIEW is not a reader packet.
+
 Source document: [RESEARCH_TESTS_AND_RESULTS.md](RESEARCH_TESTS_AND_RESULTS.md).
 
 - MINI-04 final report: [`MINI04_FINAL_REPORT_RU.md`](../docs_work/tests/AM002/results/mini04/independent_review/MINI04_FINAL_REPORT_RU.md)
@@ -291,6 +305,10 @@ Source document: [ATOM_MODEL_COMPREHENSIVE_DESIGN.md](ATOM_MODEL_COMPREHENSIVE_D
 - S07 report: [`REPORT_RU.md`](../research/AM002-LIT-01/steps/07_LEGALRULEML/REPORT_RU.md)
 - semantic crosswalk: [`LEGALRULEML_NOOPEDIA_CROSSWALK_RU.md`](../research/AM002-LIT-01/steps/07_LEGALRULEML/LEGALRULEML_NOOPEDIA_CROSSWALK_RU.md)
 - recommendations and falsifiers: [`ARCHITECTURE_RECOMMENDATIONS_RU.md`](../research/AM002-LIT-01/synthesis/ARCHITECTURE_RECOMMENDATIONS_RU.md)
+
+### Exact source expressions and assembly
+
+- [EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md) — proposal: split literal/semantic/occurrence roles, hybrid read view, 4/8-byte verification guards, versioned selectors and deterministic insertion. Audited prototype boundaries and future gates are included; no new contract or production result.
 
 ### Atom Types Properties Links And Vectors
 
@@ -347,6 +365,12 @@ Source document: [OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md](OBJECT_CONTAINED
 
 ## Permanent research materials
 
+Post-RC3 scientific and Coordinator continuity (workspace: `research/AM002-REAL-TEXT-DEV/post-rc3-handoff/START_HERE_RU.md`) — role-specific entry points, exact received originals, programme and diagnostic reconciliations in the working archive; see current research state (workspace: `docs_work/tests/AM002/RUN_STATE.md#handoff-reconciliation`).
+
+[AM002 RC2 final reconciliation and RC3 offline comparison](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) · method, preservation limits and repro entry point (workspace: `research/AM002-REAL-TEXT-DEV/rc2-final-reconciliation-rc3-offline/START_HERE.md`) in the full archive.
+
+[AM002-CR13-R1](RESEARCH_TESTS_AND_RESULTS.md#am002-cr13-r1) · source-to-consumer trace, preregistration, matrix and replay (workspace: `research/AM002-REAL-TEXT-DEV/cr13-goal-intention-r1/EVIDENCE_INDEX_RU.md`). Separate offline mandate; no new architecture or public artifact.
+
 | Material | Where it is maintained |
 |---|---|
 | Scientific directions, open questions, priorities and run boundaries | [Comparative programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda) |
@@ -355,3 +379,17 @@ Source document: [OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md](OBJECT_CONTAINED
 | Independent research chat briefs | [Five tasks and their project routes](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#five-unexecuted-preparation-tasks-suitable-for-independent-research-chats) |
 | Offline calculations and recorded counts | In the `NOOPEDIA_ASTRA_DOCS_02_UPDATED.zip` delivery archive under `research/scientific-program/methods/`: `finite_scope_witness.py`, `archival_checks.py` and `archival_checks.json` (not included in the public repository). |
 | Authority for changes to shared contracts | [Open choices and decision conditions](DOCUMENTATION_STATUS_AND_DECISIONS.md#research-decisions) |
+
+## ASTRA-R2 documentation integration (30 November 2026)
+
+| File | Contents |
+|---|---|
+| [research/astra-r2-review.md](research/astra-r2-review.md) | Scoped scientific integration, evidence and replay boundaries; canonical reading path. |
+| [research/meaning-preservation.md#astra-r2-determinacy](research/meaning-preservation.md#astra-r2-determinacy) | Formal observation determinacy and counterexamples, including updates. |
+| [RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results](RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results) | All reported experimental scopes and numerical results. |
+| [ATOM_VECTOR_RELATION_CATALOG.md#astra-r2-vector-readings](ATOM_VECTOR_RELATION_CATALOG.md#astra-r2-vector-readings) | Reassessment of all 23 relations; YAML unchanged. |
+| [COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up) | Six existing research routes and decision conditions; proposed only. |
+| Private original R2 companion (workspace: `research/ASTRA-R2/README_RU.md`) | Original Russian report, literature, data, code, results and source hashes; not generally part of a public checkout. |
+| Integration log (RU) (workspace: `ASTRA_R2_INTEGRATION_RU.md`) | Changed files, input pins, validation and disposition. |
+
+The historical `SOURCE_FILE_MAP.csv` documents earlier reorganization. The current delivery's separate change manifest and SHA-256 list identify this update.

@@ -120,6 +120,8 @@ A high rank does not mean that knowledge is true.
 
 Numerous sources do not automatically constitute independent corroboration.
 
+**Exact material after ranking (proposal).** Choose meanings and mandatory context for the task first; a selected use may require an unchanged expression, permit one, allow only a reference, or keep evidence only. A template can ask for the format but cannot grant storage, reproduction rights or exactness credentials. Bulk materialize permitted selected expressions, and insert by typed address independent of narrative prose. See [exact selection and rendering](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#5-reproduction-policy-and-deterministic-insertion).
+
 ## 6. Coverage and informational diversity
 
 Automatic assembly must account not only for the highest relevance of individual items but also for adequate coverage of the subject.
@@ -162,6 +164,8 @@ For automatic assembly, it must be possible to reconstruct:
 Complete determinism of generated language is not required, but decisions about selection and material ordering must be auditable.
 
 If LLM-based ranking is used, its decisions must remain separate from structural constraints and be tested for regressions, omissions, unjustified strengthening, and instability.
+
+**R2 policy clarification (H4).** A template defines a task-specific observation and closure contract; a persistent molecule has no demonstrated inherent accuracy advantage over a direct query or typed closure. Preserve required roles and grouped alternatives before ranking; weak adjacency does not license a conclusion. For old views pin membership or query/policy/data slice; for live views track newly eligible records as well as changed members. Evaluate complete build, update/invalidation and repeated-read costs, not just warm reads. A correct semantic selection is not evidence of faithful realized prose. [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 9. Architectural principle
 

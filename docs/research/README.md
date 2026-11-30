@@ -6,6 +6,10 @@ These notes summarize historical research runs. They are **not** a claim of prod
 
 ## Notes
 
+**New entry points:** [Worked source-to-answer example](../WORKED_KNOWLEDGE_EXAMPLE.md) (invented, not a run); [ASTRA-R2 follow-up tests](astra-r2-followup-tests.md) (proposed controls, no new execution).
+
+- [ASTRA-R2 external model review](astra-r2-review.md) — integrated formal criterion, finite experimental controls and limits; the original companion is retained privately and not included here. Distinguish from internal AM002 rounds R1/R2.
+
 | Note | Studies | What it covers |
 |---|---|---|
 | [Measuring Semantic Completeness, One Frozen Paragraph at a Time](semantic-completeness.md) | D14–D17 | How much meaning survives decomposing one frozen paragraph into atoms and rebuilding it: 5/26 full round trip at the raw layer, 13/13 held claims restored with evidence context, 0/9 final gate on negative controls. |
@@ -31,6 +35,8 @@ Related public documentation: [Research Tests and Recorded Results](../RESEARCH_
 ## Related research and planned comparisons
 
 See [Related Research and References](../RELATED_RESEARCH_AND_REFERENCES.md) for external work, and [Comparative Semantic Research Program](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) for proposed experiments in context-aware decomposition, semantic graphs, molecular grouping, reconstruction and legal rules. These are distinct from the historical results summarized above.
+
+**Exact-expression brief (architecture only).** [Evidence, literal storage and deterministic realization](../EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md): independent byte/visual/semantic observables, collision limits and the DART rendering counterexample. Routed through CR‑07/06/13; not a run and not an AM002 execution gate.
 
 ## Project-wide scientific programme
 

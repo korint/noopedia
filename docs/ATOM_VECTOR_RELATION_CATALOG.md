@@ -6,6 +6,8 @@
 
 ## 1. Why a relation catalog is necessary
 
+**Reading caution:** a typed edge can help discover a related assertion without licensing a new inference. Test a conditional formal profile with source and derivation scope, positive chains and countermodels before proposing automatic inference; the existing V01–V23 and registry flags remain unchanged. See [T6](research/astra-r2-followup-tests.md).
+
 Automatically grouping atoms into molecules requires more than a generic `related_to` link. The system must distinguish causal direction, event membership, time, contextual qualification, evidence dependencies, contradictions, changes of opinion, and merely topical similarity. A link type needs **defined semantics**, **allowed endpoints**, an **inverse type**, a **scope**, a **status**, and **rules for molecule discovery**.
 
 A vector is a **directed relationship record between addressable atoms**, not a numerical embedding. Its reciprocal representation is a navigational invariant, not another independent observation. A vector may be used to organize knowledge; it cannot by itself elevate a claim to a verified fact.
@@ -107,6 +109,40 @@ These candidate IDs are a registry proposal, not an instruction to eagerly creat
 - Original source URLs, pages, byte spans, archive links and licenses: **source references**, not atom-to-atom reciprocal vectors. **A document → object reverse cross-link does exist as a separate proposed navigation relation family** (`MENTIONS`/`PROVIDES_EVIDENCE`), outside this atom-vector catalog; see [Source Registry](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md).
 - `PRESENTED_BEFORE`, `GROUPED_ON_PAGE`, visual-neighbor relations: **template/view decisions**, not durable semantic edges.
 - Geographical vector, timeline coordinate, embedding or Noo-View layout: distinct typed numeric/projection data, not this catalog.
+
+<a id="astra-r2-vector-readings"></a>
+
+### 4.6 ASTRA-R2 conditional semantic readings (all V01–V23)
+
+The following interpretation safeguards supplement the candidate descriptions above, not the serialized registry. R2 reassessed all 23 relations without changing their forward/inverse labels, endpoint roles, symmetry, grouping flags, review flags or disabled transitivity. A logical law for a narrowly defined relation must not be copied to a more general navigation label. A derived edge requires a named semantic profile, resolved typed endpoints, complete premises, scope/interpretation and provenance; formal entailment, an asserted source claim and an actual historical derivation are distinct. The full reassessment (workspace: `research/ASTRA-R2/V01_V23_REASSESSMENT.tsv`) (private research companion) records formal analogues, conditions and counterexamples row by row.
+
+| ID | R2 interpretation safeguard |
+|---|---|
+| V01 | Distinguish attributed causal explanation from an identified intervention effect. Require model/assumptions for the latter; a chain of local effects is not a direct or total effect. |
+| V02 | Scope contribution to its causal model; no established numeric threshold separates contribution from V01. |
+| V03 | Strict interval before is transitive under a common defined order and endpoints; no automatic transitivity of the catalog label. |
+| V04 | Symmetric interval intersection is not transitive; Allen directed overlaps is only one base relation, not the entire V04 meaning. |
+| V05 | Keep world-state change of one bearer distinct from changed belief, description or estimate. |
+| V06 | Resolved event-token coreference does not authorize merging attestations, or substitution inside an opaque context. |
+| V07 | Bind the part to the identified event; part-of laws do not transfer to causes or evidence dependencies. |
+| V08 | A qualification targets the precise occurrence and its scope; a pointer without binding environment may misread it. |
+| V09 | Required context may depend on occurrence, interpretation and versioned assembly policy; generic proximity is insufficient. |
+| V10 | Bind the actual antecedent and conditional force; material implication, norm and causal requirement are not interchangeable. |
+| V11 | Dependence is relative to one application or a family of alternative proofs; not every available premise is individually necessary. |
+| V12 | Distinguish causal, methodical and discourse explanation; no general inference law follows from the label. |
+| V13 | Navigation from complete argument applications is possible; a collection of support edges cannot recover grouped premises or prove entailment. |
+| V14 | A directed attack may target a method, argument or warrant even if its conclusion is true; not equivalent to contradiction. |
+| V15 | Distinguish exact negation from scoped joint unsatisfiability; record the theory/context and justification. Neither incompatibility nor contradiction chains license a third edge. |
+| V16 | Distinguish actual derivation activity from formal derivability. Record the method/run and input group; a possible proof does not reconstruct the activity log. |
+| V17 | Retain both the act of correction and the separate verdict on its correctness. |
+| V18 | Version revision and semantic correction V17 are independent; do not infer world change from source lineage. |
+| V19 | Alternative interpretation or attributed perspective need not be mutually exclusive. |
+| V20 | Distinguish subsumption of a class or fixed-theory entailment from informal topical specificity; derived logical profile does not change catalog transitivity. |
+| V21 | Equivalence is relative to a fixed observation/context policy; substitution under a different operator requires separate permission. |
+| V22 | Similarity is a candidate retrieval signal, not verified meaning equivalence or source independence. |
+| V23 | Topic adjacency helps retrieval only; do not treat it as an obligatory semantic closure or proof. |
+
+In the finite controls, strict interval-before chains were all valid (7/7); 812 of 4,697 intersection chains had disjoint endpoints. Fixed-theory inclusion was transitive on 175/175 chains, while 194/254 incompatibility chains had compatible endpoints. A structural model with `M=X, Y=X xor M` gave nonzero local intervention effects but zero total effect of `X` on `Y`. These are conditional mathematical controls, not validations of V03/V04/V15/V20/V01 runtime behavior. The proposed YAML is intentionally unchanged. See [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 5. Properties of atoms relevant to vector semantics
 

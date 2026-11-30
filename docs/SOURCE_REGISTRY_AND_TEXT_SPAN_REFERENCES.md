@@ -53,9 +53,11 @@ A source registry maps `source_id` to metadata, for example:
 
 The registry may be implemented as existing source/document records, a file-backed index or another durable store. It does **not** require one SQL row per atom, and is separate from object BLOBs. The text bytes associated with `source_id` remain immutable; reverse object links are **mutable metadata of the logical document**, maintained separately from the frozen source representation and its digest.
 
-## 3. Offset semantics: one normative convention
+<a id="3-offset-semantics-one-normative-convention"></a>
 
-For textual sources, proposed rules:
+## 3. Offset semantics: byte-locator design versus pinned SAS/ASS profile
+
+For the proposed byte-indexed text profile, use the following rules; they do not change the executable INT‑03 S1/F1 SRC/ASS profile (zero-based Unicode code points, half-open, UTF‑8 quote digest). A non-text selector names a different typed target; an adapter must identify representation and unit, not silently reinterpret three integers.
 
 1. Use **zero-based offsets** over the **uncompressed bytes** of the immutable canonical UTF-8 text selected by `source_id`, regardless of how the text is physically compressed or archived.
 2. `start` is **inclusive**, `end` is **exclusive**: cited bytes are `text_bytes[start:end]`.
@@ -72,11 +74,19 @@ For PDF/scanned or audiovisual works, do not apply this triple directly to raw b
 
 ## 4. Multiple passages and evidence roles
 
+An original-locus selector and the interpretation of that locus are different contracts. For nontext sources retain the needed version, role, scale, unit and legend dependencies or an auditable reverse map; first test existing mechanisms on authorized original carriers. [T7 proposed comparison](research/astra-r2-followup-tests.md).
+
+An occurrence may resolve through SAS/ASS to DOC/VER, pinned encoding/representation, typed selector, holder and rights without copying URL or full hashes on each use. Materialized short bytes are verified against authority, optionally screened with a [compact 4/8-byte guard](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums). For a disjoint quote retain ordered loci and per-piece evidence; separators are editorial. Half-open START/END and START+LENGTH are equivalent only in the same representation/unit with checked bounds; do not duplicate authoritative coordinates.
+
 One atom may depend on several passages in one source, on passages from different sources, or on context outside the shortest quoted span. Accordingly, `evidence` is an array of triples; preserve the original order of the anchors only for reproducible capture, not as the order in which the knowledge must be narrated.
 
 The three-integer locator answers **where the text is**. It does not encode whether a source `SUPPORTS`, `CONTRADICTS`, or merely `REPORTS` an assertion, whether several sources are independent, or whether the claim is currently admitted. These belong in attestation and interpretation metadata (the existing SAS/CIN/SPP support/decision chain), optionally referenced compactly from the atom. Do not treat source count as corroboration count.
 
 When a claim requires more context, preserve additional context spans/segment IDs as evidence metadata. A short quote can be exact yet fail to entail the claim; comparison with sufficient source context remains necessary.
+
+**Research boundary (non-normative).** In the real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`), a shortened interpretation or nested citation can share exact bytes without sharing every obligation. Maintain independent occurrence and holder records; a retrospective report of the same result does not supply independent evidence, and an embedded citation to Thomas has an exact anchor in the inspected Naidu version, not in the unavailable Thomas original. No offset or citation contract changed.
+
+**Beyond text (R2, H5; candidate research contract).** Keep the existing versioned text-span profile unchanged. Other media may need compound selectors (a cell plus header, chart bar plus scale, map symbol plus legend, raster cell plus mapping and color table, SQL row/column and snapshot). A versioned text interpretation may be used if the mapping back to all required original loci is checkable. Source/Selector/State in W3C Web Annotation provides an analogy, not validation of the reading. Distinguish source, selector, interpretation rule, unit, reference frame/epoch and precision; identical source pixels with different legends can yield different semantic values. If a required legend, scale or transform is unknown, hold the interpretation. Do not infer independence from different media encodings of one origin. See [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 5. Bidirectional links: exact atom spans and reverse document-to-object vectors
 

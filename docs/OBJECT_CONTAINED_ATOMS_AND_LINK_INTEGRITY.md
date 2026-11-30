@@ -42,6 +42,10 @@ An Eiffel Tower object can hold an atom about its location at the Champ de Mars;
 
 The storage object does not determine the subject of an event or a relationship with several participants. When a stable event object exists, its claims can be stored there; otherwise the ingestion rule for choosing a storage object still needs review. A later change to the *preferred subject* must not readdress a published atom by moving it silently between BLOBs.
 
+**Research cross-reference (non-normative).** In the CR‑02/08 evidence audit (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`), equal local record keys in two document spaces did not identify a shared participant. A licensed join requires joint role values, a scoped identity decision and an export to the consumer; even a pinned proposition address or off-wire audit map does not substitute for those. Hiding limits external access to a role; `EXPRESSION_ONLY` limits use of an embedded proposition as a standalone assertion. Those are separate restrictions. This note adds no address, link kind or schema change.
+
+**Literal availability is not physical co-storage (proposal).** The object BLOB remains the atom storage unit in this design. A read view may expose short permitted exact bytes directly by an in-object dictionary or verified detachable materialization. Long/reused payloads keep their existing addressable representation/BLOB, fetched for selected atoms in bounded batches. Fetch/cache keys are based on pinned version/selectors and policy, never a short hash alone; no cleartext inline copy may break retention withdrawal. See [storage comparison and width calculations](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md).
+
 ## 2. Three separate link planes
 
 1. **World/domain claims:** `located_in`, `built_by`, `caused`, `has_height`, etc. are content of atoms, with semantic arguments and source evidence. They assert something *about the world*, including attributed or conditional claims.
@@ -124,6 +128,8 @@ Within one object, a link from `(100,7)` to `(100,8)` uses the same vocabulary a
 ### 3.4 Multi-premise dependencies
 
 A conclusion may require **A and B together**. Two ordinary binary `DEPENDS_ON` vectors cannot safely express that neither premise alone is sufficient. Preserve the full antecedent group inside the logical expression, a group reference, or an explicitly typed compound atom; vectors then point to the group without pretending that single edges are independent proofs. Never infer accepted entailment from a visual path alone.
+
+**R2 occurrence and group integrity.** Composite atom addresses identify records; a root/role-path in a pinned expression version can identify a nested occurrence in the tested fragment. On edit, resolve the original version or validate an explicit remapping; otherwise refuse to resolve rather than silently redirecting. Capture-free evaluation must use the applicable lexical environment and relevant world/policy/version context; a shared node is not a context-independent result. Grouped premise applications require preservation of their joint input roles and alternative applications; reciprocal pair integrity alone cannot certify them. No new durable global occurrence ID, table or V-ID is established. [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 4. Create, revise, unlink and remove
 

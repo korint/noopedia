@@ -11,7 +11,11 @@ This document **makes specific design choices** so that the unresolved parts of 
 
 Read with [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md) and the [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md), which define the **current storage assumptions** and typed reciprocal links. See also [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md), and [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md). Some earlier global-atom proposals have been **superseded** by the object-BLOB architecture; they are not current design requirements.
 
+**Empirical boundary, not a normative change.** [CR13-R1](RESEARCH_TESTS_AND_RESULTS.md#am002-cr13-r1) constructs scoped holder/action/intended-outcome, attributed or inferred aim, and separately evidenced attainment with existing forms and expression roles. The tested EXP‑02/1 exact role/target rules are narrower than this schematic design; generic CIN/SPP JSON survival and exact source locators do not establish attitudinal validation or availability through a semantic consumer. No sixth form, V-ID or specialized PURPOSE mechanism is adopted.
+
 ## 0. Executive decisions — what this proposal resolves
+
+For a compact conceptual example before reading the detailed model, see [source-to-answer walkthrough](WORKED_KNOWLEDGE_EXAMPLE.md). To assess a candidate field or encoding, use the [observation and typed-core test proposals](research/astra-r2-followup-tests.md); first distinguish source licensing, semantic-role correctness and actual consumer availability. The executive decisions in this table are choices within the design candidate, not owner adoption of the integrated contract.
 
 | ID | Question | Chosen design | Implementation status |
 |---|---|---|---|
@@ -29,6 +33,8 @@ Read with [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND
 | D12 | What to do before TS001? | Approve the *conceptual semantics* and review examples/negative controls; **do not treat this design as a passed test or force new production schemas yet**. | Review pending |
 
 ### 0.1 Evidence and scope
+
+[Post-CR13 DEV boundary](RESEARCH_TESTS_AND_RESULTS.md#post-cr13-addressed-bindings): an admitted typed SPP/ASS support path in S3 can be inspected natively; a role-shaped value in `semantic.qualifiers` is not a typed edge to an action instance. It may be carried even when dangling. Distinguish addresses for source-scoped propositions, inferred event identity, structural admissibility and availability of the joint semantic binding. No schema or canonical vocabulary change follows.
 
 The supplied *Atom Model Reconstruction R1* consists of `01_IMPLEMENTATION_MAP.md`, `02_ATOM_PROPERTIES_INVENTORY.md`, `03_V54C_COMPARISON.md`, `04_INITIAL_ATOM_TYPOLOGY.md`, `05_NEGATIVE_CONTROLS.md`, and `06_GAPS_AND_RECOMMENDATIONS.md`. R1 reports 49 passing selected offline Factory tests and reconstructs three **separate** implementation lines: Factory V5.x, S1/INT-03/INT-04, and S4 roundtrip. Those offline passes are not validation of this proposed model or its integration.
 
@@ -59,7 +65,9 @@ No statement is *true* merely because it has a local atom address, a stable hash
 
 ### 1.1 What exactly is atomic?
 
-An atom is the **smallest independently referable semantic unit needed for the current representation without losing truth conditions**; it is not necessarily one grammatical sentence, three words, a single slot value, or a claim about one subject. Splitting must stop when further splitting changes the scope of negation, modality, attribution, quantification, condition, cause, comparison, or an event-role assignment.
+An atom is a **purpose-relative, independently referable semantic unit whose required observations remain recoverable**; it is not necessarily one grammatical sentence, three words, a single slot value, or a claim about one subject. There is no established universal smallest unit or unique partition. Before splitting, declare the questions, admissible contexts and updates, then check whether the resulting representation determines their typed answers. Preserve truth conditions where required, but also assertion ownership, source warrant, joint role assignments, scope, multiplicity, uncertainty and history where relevant. Splitting must stop, or an explicit recoverable binding must be retained, when further separation makes a required distinction undecidable from the available components. See [observation determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy).
+
+**Practical stopping test.** Ask what a reader would no longer be able to distinguish if the candidate were split. In the [two-purchases example](research/meaning-preservation.md#plain-language-determinacy), the names, goods and prices can all survive as independent values while the assignment of buyer, item and price to the same event is lost. For the required joint-role questions, the decomposition is therefore inadequate. Retain the joint expression or a recoverable event/role binding; do not infer that every role must become a new atom. Atomicity is semantic granularity relative to declared obligations, not a minimum count of words, fields or records. This is a design test, not proof that existing fields implement the needed reader.
 
 For instance, “Some researchers believe the tower was originally intended to be temporary” is not faithfully converted into the unconditional world claim “the tower was originally intended to be temporary.” The belief/report relation and the attributed content must remain joined by scope. A textual conditional may be a **single source assertion** even if its logical representation references multiple component expressions.
 
@@ -115,6 +123,8 @@ Composite expressions may reference elementary *expression nodes* that have no i
 **Three elementary profiles plus two composition profiles** cover the needed *logical skeleton* while keeping distinctions that ordinary SPO triples can lose. The apparent extra kinds — classification, measurement, state, process, comparison, change, causal statement, belief, prescription, negation, question, quotation, derivation — are mostly predicate families, argument/value kinds, semantic operators, claim-about-claim structures, or evidence states. A design with 20 unrelated top-level classes would likely duplicate semantics and make interoperation harder.
 
 **This is a working reduction, not a proof of universal expressivity.** Counterexamples may demand a new expression form. Such additions must be justified by an actual content distinction that cannot be represented using the existing forms plus roles/operators.
+
+**ASTRA-R2 design evidence (scoped).** A5 (five profiles), B2 (typed `Pred` and `Op`) and C1 (typed leaves plus binary application) agree on 2,304 evaluations of 72 finite expressions in 32 valuations; both encodings lift back to A5 on 72/72. The test retains a separate occurrence table (root, role path, occurrence role, source), and resolves 336 occurrences. The conditional force, event token, operator arity, argument roles, binding and assertion/mention status are indispensable to this result. A profile tag or injective signature is needed for exact profile restoration when different profiles normalize to the same core. An equivalent representation may deliberately forget editorial profile if no observation demands it. These are comparison languages in a reconstructed fragment of project layer A, **not** project layers A/B/C or a migration choice. Keep the five forms; the whole-model interpretation, extraction quality, cost and transfer remain open. [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ### 2.7 Handling important cases without extra primitive types
 
@@ -341,6 +351,8 @@ Actual code must define `many` and the validation enums explicitly; this snippet
 
 ## 5. Typed values and literal properties
 
+**Exact source expression (design proposal).** A literal can be the atom's content, a particular representation of it, or its evidence; these roles do not add a sixth form. Use `TEXT`, a governed `STRUCTURED_VALUE`, or an existing representation/BLOB according to type. Semantic `QUANTITY`, its reported surface and a verified byte slice are separate. Preserve the source version/selector and use binding even if a permitted short value is immediately available in the atom view. Store a large or reused payload by reference and materialize selected payloads in batches. An optional short guard is not an identity or proof. See [the exact expression profile](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md).
+
 ### 5.1 Canonical value discriminated union
 
 | Kind | Required semantics | Frequent pitfalls |
@@ -416,6 +428,8 @@ For a contrast such as `Mary's blouse was getting wet` versus `Mary's blouse got
 ---
 ## 6. Identity, equivalence, multiplicity, corrections and history
 
+**Research cross-reference (non-normative).** The two scoped CR‑02/08 stages (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`) distinguish record/proposition address, a participant's identity in an explicit role, local binding, role export, and assertion status. Internal provenance or an equal address string does not license a referent join. A fixed lab operation succeeded given graph-pinned license and preserved tuples on a specific S2 view; native join remains `NOT_MEASURED`. This does not amend the canonical model below.
+
 ### 6.1 Separate at least six identities
 
 1. **`source_version_id`** identifies exact content of a source version; a URL alone is insufficient.
@@ -472,6 +486,8 @@ Examples:
 | Source asserts “was not the author” | Separate negated proposition; cannot overwrite the positive one by fingerprint |
 | A claim is false according to newer evidence | Preserve the claim's existence and historical support; update world-warrant assessment and link to counterevidence |
 
+**Multiplicity and attestation after decomposition (R2).** A normalized proposition, its event instance, an assertion act and an independent evidential origin are distinct. Roles from two event tokens may share identical local values while their valid joint tuples differ; retain a common instance key or an equivalent n-ary structure. Count event instances, assertions, distinct origins or proofs only after choosing the unit. Do not equate joined row count with event count. A source union and current event count cannot recover the distribution of support after a source is withdrawn. Retain support-to-instance bindings when that update is an admissible observation; losing all support changes evidential eligibility, not the world's past. [observation determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy).
+
 ### 6.5 Different meanings of “update”
 
 Do not overload `TEMPORAL_UPDATE` in new semantics. Distinguish:
@@ -527,6 +543,8 @@ Alternatively a supported `EVENT` can represent the researcher's publication/rep
 
 **Minimum validation:** attributed actor or explicitly unresolved actor, mode, content pointer, time and source anchoring; attribution scope must not be emptied; nested content does not automatically inherit admission or warrant from the attribution. **A source's narrator is not necessarily the speaker of every quotation.**
 
+**Context-qualified substitution (R2, H1).** Same referent, same proposition in a declared comparison, same designation available to an agent, and permission to substitute in a quotation or attitude are different judgments. For indirect reports distinguish referential (de re) from designation-sensitive (de dicto) readings when material; preserve `UNKNOWN` rather than inferring the agent's awareness from the observer's knowledge. A literal quotation is not a freely replaceable paraphrase. Multiple ambiguous CIN decisions may be correlated: store/recover their joint admissible readings or constraints, not a Cartesian product of local candidates. No new CIN field or form is authorized here. See [ASTRA-R2 integration](research/astra-r2-review.md).
+
 ### 7.4 Conditions, rules and quantifiers
 
 `CONDITIONAL` requires antecedent and consequent expression nodes, nonempty and distinguished. It must also record conditional force and scope. A rule of law, logical implication, statistical regularity and causal rule are different even when phrased “if...then”.
@@ -534,6 +552,8 @@ Alternatively a supported `EVENT` can represent the researcher's publication/rep
 `COMPOUND` and quantified claims use an explicit operator tree with bound variables, domain/restriction and scope. `SOME X` is not `ALL X`; `NOT ALL X` is not `ALL NOT X`; an unspecified quantifier must remain unspecified. Existential import must not be silently introduced for an uncertain or fictional class.
 
 **Minimum validation:** nonempty antecedent/consequent, acyclic expression graph, valid operand references and roles, quantifier binding, stable scope, no admission propagation from conditional or disjunction to child components.
+
+**Binding and occurrence interpretation (R2, H2).** The proposed semantic contract must distinguish the binder, its body and the dependent occurrences, and keep capture-free substitution. A root address plus typed role path is sufficient for an occurrence in a pinned expression version in the tested fragment; editing requires validated remapping or explicit failure. Evaluation of a reused node depends on the lexical environment, and on world, version, context and policy where they affect the answer; a node-only cache is not generally sound. Do not turn a nested proposition into an asserted root. R2's finite oracle found 296 capture errors and 584 node-only cache errors in 1,568 cases; environment-aware readings were exact on that domain. No requirement for a new global persistent occurrence ID follows. [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ### 7.5 Temporal fidelity
 
@@ -630,6 +650,8 @@ Source URI, archive URL, external identifier, entity redirect, reviewed alias an
 A candidate link requires typed endpoint kinds and IDs, `kind`, semantic direction, source or derived rationale, scope/time, status, provenance, review history and supersession policy. For n-ary derivations, store the *set of premises* separately rather than pretending one binary link contains the full proof.
 
 ---
+**Grouped grounds and activity provenance (R2, H3).** A flat set of premise edges is not a complete inference contract. Keep each application and its jointly required input roles, alternative sufficient applications, resulting expression, declared theory/scope and, if asserting historical derivation, the actual method/run and its inputs. Multiple paths through one origin are not independent witnesses. For finite positive acyclic ground rules, grouped applications, provenance-polynomial Boolean evaluation and minimal sufficient sets agree under withdrawal in the R2 experiment; the minimal sets cannot recover proof multiplicity or a particular historical method. Nonmonotonic challenges and incompatible assumptions require a separate acceptance policy. A missing log is unknown, not proof that no method was used. Reuse typed structure if independently recoverable; no V-ID or storage migration follows. [ASTRA-R2 integration](research/astra-r2-review.md).
+
 ## 9. Vectors, projections, coordinates and retrieval
 
 The word **vector** has several distinct meanings; they must not share one undifferentiated field.
@@ -659,7 +681,11 @@ Perspective changes *selection, explanation and display*. It does not mutate an 
 
 ---
 
-## 10. Factory → SAS/CIN/SPP: a lossless proposed adapter
+## 10. Factory → SAS/CIN/SPP: proposed observation-preserving adapter
+
+**Scope clarification (ASTRA-R2):** “lossless” is a design objective only relative to the declared observation contract, including source provenance and available projections. It is not a guarantee of general reversibility or of a working adapter. See [observation determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy).
+
+An exact SAS/ASS certifies the named occurrence in its pinned representation, not uninspected original markup or a CIN's meaning. Keep exact retained bytes, extraction/normalization, interpretation and formal lowering on separate lineage steps. A correction to an extraction cannot rewrite an old source version or displace its exact support pin. Multiple originals may support one SPP without merging source occurrences or author/rights. An authorized rendered literal does not replace the SAS/CIN/support graph or supply an otherwise missing formal interpretation. See [representation layers and verification](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#1-one-mechanism-three-distinct-roles).
 
 ### 10.1 Preserve the three implementation lines
 
@@ -1008,7 +1034,7 @@ These are not unanswered conceptual requests; they are **explicit implementation
 | Atom address | `(object_id INT, local_atom_id INT)` inside compressed object JSON | Create a mandatory global atom table or reuse local IDs |
 | Object-contained content | One BLOB containing properties, atoms and reciprocal vectors | Duplicate unrelated atoms into other objects |
 | Multiple claims | Explicit cardinality/scope | Treat second object/value as correction automatically |
-| Factory integration | Staged, lossless, evidence-preserving adapter | Require V5.4-C envelope in production |
+| Factory integration | Staged adapter targeting preservation of declared observations and evidence | Require V5.4-C envelope in production or assume unrestricted losslessness |
 | S1 integration | Map SAS/ASS, CIN, SPP with versioned crosswalk | Pretend current SPP can carry absent attribution/conditions |
 | Semantics | Typed role, scope, numeric/time/attribution checks | Declare JSON validity as semantic fidelity |
 | Links | Distinct graph layers and reviewed derived edges | Use `supports`, `part_of`, `causes` interchangeably |
@@ -1032,6 +1058,10 @@ The design supplies destination semantics **without requiring a simultaneous rew
 ---
 
 ### 15.2. Comparative research on scope and addressable context
+
+**EXP‑05 native witness, not normative.** Existing expression→verified native SPP/CIN/ASS join (workspace: `research/AM002-EXP-05/ARCHITECTURE_RU.md`) gives body, proof and authoritative standing in a disposable extension. Does not establish universal forms, automatic identity, release safety or a nested stock INSPECT operation. No new form or V-ID.
+
+**EXP‑04 A1 (research witness, not normative):** exact addressed-expression bridge (workspace: `research/AM002-EXP-04/ARCHITECTURE_RU.md`), with independent scope/mode/polarity, position-preserving refs, versioned basis, and typed refusal on stale or withdrawn targets. No new canonical form or vector was required for the lab cases. A valid target and type do not prove source-licensed binding or a native consumer interface.
 
 LegalRuleML's `Association`/`Context` mechanisms, UMR's document-level graphs and MinIE's semantic annotations are relevant comparisons for the current qualifiers, typed links and expression addresses. First verify that a property or link can address the intended event, condition, consequence, report or reported content without changing its meaning. A generic context edge does not establish a precise proposition binding; equal date values do not establish equal temporal roles. A validator accepting an operator field does not demonstrate identical interpretation by the renderer. Preserve the existing five forms and distinguish design proposals from frozen runtime capabilities.
 
@@ -1128,7 +1158,7 @@ This appendix records **reported existing fields**, not new approved column name
 ## Appendix B. What counts as a completed decision
 
 - **Resolved as a design proposal:** five expression profiles; initial predicate registry and roles; **object BLOBs with local `(object_id, atom_id)` addresses and reciprocal typed vectors**; stable address semantics; strict separation of support and world warrant; controlled Factory→S1 mapping; machine-checkable operator/value requirements; history-based repair of missing links.
-- **Not yet empirically established:** correctness or sufficiency of the five-form reduction; predicate coverage over real sources; safety of canonicalization; performance/concurrency of the proposed database sketch; lossless Factory→S1 conversion; sufficient negative-control coverage; successful TS001.
+- **Not yet empirically established beyond the R2 finite reconstructed fragment:** general correctness or sufficiency of the five-form reduction; predicate coverage over real sources; safety of canonicalization; performance/concurrency of the proposed database sketch; lossless Factory→S1 conversion; sufficient negative-control coverage; successful TS001.
 - **Requires explicit later authorization:** modifying frozen code, registering mandatory schema fields, migrating `ASS` runtime identifiers to SAS, replacing SPP identity policy, publishing restricted source originals, treating this candidate as a production standard.
 
 **This document intentionally makes a falsifiable, reviewable choice without claiming to have finished the research.** The useful product now is a coherent semantic target that can be inspected and changed before experiments or implementation consume it.

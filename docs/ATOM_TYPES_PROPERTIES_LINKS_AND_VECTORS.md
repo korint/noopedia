@@ -175,7 +175,11 @@ In a future implementation, `PROPOSITION_REF` in an `EVENT`, `CONDITIONAL`, or `
 
 ---
 
+**ASTRA-R2 qualification.** The five existing forms are retained as expression profiles, not an exhaustive semantic primitive basis. A typed two-constructor core and binary applicative encoding were equivalent on a limited finite fragment, conditional on signature, role, binding and occurrence preservation. No general expressivity, migration, extraction or learning advantage was demonstrated. Keep the distinction between root assertion and nested expression, instance identity and source-act identity. See [ASTRA-R2 integration](research/astra-r2-review.md).
+
 ## 3. Logical properties of an atom
+
+**Literal content and use (proposal).** `TEXT` can be exact only with a bound representation; `STRUCTURED_VALUE` is a profiled formal/normalized value, not a byte-preserving claim; `QUANTITY` keeps typed magnitude, unit and uncertainty apart from its source spelling. Bind content/representation/evidence and exactness on the use, not by allocating a new atom or vector type per format. Keep HASH32/HASH64 as optional packed byte guards under the [exact expression profile](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums), not logical atom properties that confer identity.
 
 An atom's properties are grouped, not assumed to be one flat database row. The following fields describe a **candidate logical view**. They are not asserted as production keys.
 
@@ -433,6 +437,8 @@ A safe research model distinguishes:
 Do **not** introduce a new global ID algorithm before reviewing the existing `SEPARATE_PROPOSITION_V1` rule and counterexamples. A generated text, translated text, or reused claim does not add an independent source attestation.
 
 ---
+
+**Joint meaning and context.** Where questions distinguish participant tuples, source support by event instance, or correlated readings, independently correct fields are insufficient. Preserve the joint assignment and test its recovery. V21 equivalence does not imply substitution in quotations, attributed belief or a different policy. A nested occurrence needs the applicable version, role path and binding environment; semantic caches must use the context relevant to their result. See [observation determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy) and [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 8. Mapping the design to existing software
 

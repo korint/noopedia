@@ -2,7 +2,7 @@
 
 **Status:** an evolving research program. Treat a named comparison as `NOT_RUN` unless the [results registry](RESEARCH_TESTS_AND_RESULTS.md) records execution for that exact scope. The fixed-membership MINI-06 pilot, real-text representation and reconstruction studies, and AUTONOMOUS R1–R11 are scoped evidence, not executions of the full comparison program. This program supplements the [research evidence registry](RESEARCH_TESTS_AND_RESULTS.md) and the [annotated bibliography](RELATED_RESEARCH_AND_REFERENCES.md). It does not authorize execution, a schema extension, a product release, or an autonomous verifier. The research question is whether independently addressable knowledge atoms and their dependencies preserve the meaning of sources well enough to support new presentations of knowledge.
 
-**Current navigation.** [Standing research programme](#project-wide-research-agenda) · [meaning preservation](#preservation-route) · [literature workflow](RELATED_RESEARCH_AND_REFERENCES.md#living-register).
+**Current navigation.** [Standing research programme](#project-wide-research-agenda) · [meaning preservation](#preservation-route) · [literature workflow](RELATED_RESEARCH_AND_REFERENCES.md#living-register) · [CR‑05/06 Semantic Whole result](RESEARCH_TESTS_AND_RESULTS.md#cr05-cr06-semantic-whole).
 
 The [standing project-wide programme](#project-wide-research-agenda) extends the original semantic comparisons to inquiry, sources, changing perspectives, collaboration and discovery. Use the [route table](#routing-the-19-proposed-dossiers) to locate the responsible study.
 
@@ -182,7 +182,11 @@ The owner accepted the exact R9 archive without changing historical R1–R9. R9 
 The DisSim/WebNLG comparison is `RESEARCH_DONE / COMPLETE_SCOPED` for the targeted literature scope only (report (internal), protocol input (internal)). The available integration and EXP-01 review packages support reuse of MINI-04/05 and P5/P5R/P7c-E; their earlier archived statuses are not overwritten. At this design stage the pure grouping question remained unanswered: P7c presented 0 versus 5 PRECEDES edges, changed ordering, and did not isolate group-only gain. The narrow MINI-06 draft (internal) was `NOT_RUN` at that stage; distinguish that draft from the later scoped pilot above. No separate literature campaign was required for that draft. Hold actual transmitted atoms, roles, edges, trace, question and order equal in B/C; C adds only membership, without source or answer leakage; allow null and adverse effects. Separate structural membership, semantic obligations and textual realization. Exact report-content binding, nested operand scope, joint conditions and ambiguous time boundaries remain excluded from primary as per EXP-01 readiness. Remaining LIT-C readings only for specific blockers. No experimental approval, freeze or run. AM002 and formal gates unchanged.
 
 <a id="project-wide-research-agenda"></a>
+
+**Continuity after RC3 (no new experiment).** Use the recovered history and open-question crosswalk (workspace: `research/AM002-REAL-TEXT-DEV/post-rc3-handoff/START_HERE_RU.md`), registry supplement (workspace: `docs_work/research_inventory/TEST_CATALOG.md#context-transfer-supplement`) and current gates (workspace: `docs_work/tests/AM002/RUN_STATE.md#handoff-reconciliation`). The original motivations and negative evidence constrain new priorities: a question about typed purpose, native licensed identity, warrant or LLM readout needs different controls. Do not take the latest proposed study as an owner-approved sequence or retire the other Standing dossiers.
 ## Standing project-wide research programme
+
+**Recorded stages and owner closeout.** The R10 wire witness (workspace: `docs_work/tests/AM002/RUN_STATE.md#cr02-cr08-composition`) and bounded typed stage (workspace: `docs_work/tests/AM002/RUN_STATE.md#cr02-cr08-typed-composition`) were separately accepted in scope. The documentation audit (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`) links both preregistrations, methods, controls, arguments and limits. Native join and H-S/B remain `NOT_MEASURED`. Composition is a scientific priority, not an engine or schema decision. Following `7f0fb2cc`, seek a separate proposal on what makes a set of atoms a semantic whole; compare graph connectivity, obligatory closure, thematic grouping, molecule and task-specific representation. Consult MINI‑06, REAL‑TEXT C1, R4/R9 retrieval and relevant Astra before proposing a new test. No automatic third join study, TS001, or product work.
 
 **Integration candidate, 28 November 2026.** This document owns scientific directions and their residual questions. The [bibliography](RELATED_RESEARCH_AND_REFERENCES.md#living-register) owns literature and reading decisions. The [results registry](RESEARCH_TESTS_AND_RESULTS.md) owns conclusions for exact studies and runs. Working briefs and evidence live under `research/`. Project priorities below are proposals. A dated owner mandate takes precedence for the work it names.
 
@@ -194,11 +198,11 @@ A **direction** can persist across many studies. A **task** has a bounded questi
 | --- | --- | --- | --- |
 | [CR-10](#route-cr-10) | Direction, proposed | P0 | NEW_PROPOSAL |
 | [CR-01](#route-cr-01) | Direction | P0 | EXISTING_DIRECTION / RESIDUAL_PROPOSED |
-| [CR-02](#route-cr-02) | Direction | P0 | EXISTING_DIRECTION / FORMAL_EXTENSION_PROPOSED |
+| [CR-02](#route-cr-02) | Direction | P0 | WIRE_AND_TYPED_LAB_ACCEPT_SCOPED / NATIVE_JOIN_NOT_MEASURED |
 | [CR-03](#route-cr-03) | Direction | P1 | EXISTING_PRIORITY / CONDITIONAL_RESIDUAL |
 | [CR-04](#route-cr-04) | Direction | P1 | EXISTING_DIRECTION / PARTLY_ROUTED_TO_R12 |
 | [CR-07](#route-cr-07) | Direction | P0 | EXISTING_DIRECTION / TARGETED_COMPARISON_PROPOSED |
-| [CR-08](#route-cr-08) | Direction | P0 | ACCEPT_SCOPED_R10 / EXTENSION_PROPOSED |
+| [CR-08](#route-cr-08) | Direction | P0 | ACCEPT_SCOPED_R10 / WIRE_AND_TYPED_LAB_ACCEPT_SCOPED |
 | [AM002 AUTONOMOUS R12](#route-am002-autonomous-r12) | Authorized scoped investigation | P0 | RESEARCH / AUTHORIZED_SCOPED; RESULT_NOT_SUPPLIED |
 | [CR-09](#route-cr-09) | Direction with existing LEGAL-01–04 tasks | P1 | EXISTING_LEGAL_01_TO_04 / RESIDUAL_PROPOSED |
 | [CR-11](#route-cr-11) | Direction, proposed | P0 | NEW_PROPOSAL |
@@ -214,6 +218,8 @@ A **direction** can persist across many studies. A **task** has a bounded questi
 
 P0 concerns evidence without which a substantive scientific property cannot be claimed in the relevant domain. P1 affects architecture directly. P2 develops quality or efficiency. P3 is long-horizon or interdisciplinary. These labels do not rename historical P1/P2 evaluation stages.
 
+**Dated current-status note — 28 November 2026 (after the Astra snapshot):** The R12 entry below preserves its historical `RESULT_NOT_SUPPLIED` label; its owner disposition (workspace: `research/AM002-REAL-TEXT-DEV/AM002_R12_OWNER_CLOSURE_RU.md`) is now `RESEARCH_DONE / SCOPED_MIXED_RESULT / ACCEPT_SCOPED`. The separately authorized R13 stage 1 (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-offline`) is closed as `RESEARCH_DONE / SCOPED_MIXED_RESULT / ACCEPT_SCOPED` (workspace: `research/AM002-REAL-TEXT-DEV/AM002_R13_OWNER_CLOSURE_RU.md`). It belongs to CR-02 and CR-08, with CR-07 for addresses and joint grounds and CR-01/06 as boundaries. At fixed form and source, equality of the CIN and candidate does not exclude a shared misreading; structural validity does not check answer-specific grounds. Stage 1 had no independent reading. The later separately mandated R13-B preflight (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-preflight`) stopped before closed preparation and independent review and was accepted in its delivered scope (workspace: `research/AM002-REAL-TEXT-DEV/AM002_R13_B_OWNER_CLOSURE_RU.md`). Its distinct successor R13-B-R1 (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-r1-stop`) had an isolated AI author; the returned roster failed intake before review. The owner accepted the partial scope (workspace: `research/AM002-REAL-TEXT-DEV/AM002_R13_B_R1_OWNER_CLOSURE_RU.md`), ruled out a full R13-B repeat and reopening the rejected draft. H-S/B remains `NOT_MEASURED` and is to be deferred without delaying other AM002 work if the separate review and blind-reading channels cannot be confirmed. These observations qualify the existing dossiers; no new programme, direction ID or adoption decision.
+
 ### Sequence and the standing cycle
 
 1. Frame the reader’s question and evidence conditions (CR-10, CR-01, CR-07). Record the distinction at risk, including an explicit negative or unresolved case.
@@ -226,7 +232,26 @@ P0 concerns evidence without which a substantive scientific property cannot be c
 <a id="preservation-route"></a>
 ### Conditions for preservation of meaning · CR-02 and CR-08
 
-CR-02 owns substitution and composition over explicitly bound expressions. CR-08 owns equivalence relative to a family of observable questions. CR-06 tests realization from a representation and CR-07 tests evidence witnesses. The [method note](research/meaning-preservation.md) defines what must be preserved, the assumptions and finite witnesses, the limits and the minimum residual tests. General reversibility is open. Independent ASTRA-R1/R2 results can enter this programme once published with their scope and version.
+CR-02 owns substitution and composition over explicitly bound expressions. CR-08 owns equivalence relative to a family of observable questions. CR-06 tests realization from a representation and CR-07 tests evidence witnesses. The [method note](research/meaning-preservation.md) defines what must be preserved, the assumptions and finite witnesses, the limits and the minimum residual tests. General reversibility is open. The supplied ASTRA-R2 R2.0 report (28 November 2026) is now incorporated as a scoped external research result, with its exact companion, deterministic replay and limitations recorded in [ASTRA-R2 integration](research/astra-r2-review.md). The original R1 archive is not present in this delivery; R1 reproduction remains attributed to the R2 investigator. Neither result certifies the current project runtime.
+
+<a id="astra-r2-follow-up"></a>
+
+### ASTRA-R2 follow-up: reuse first, then distinguish remaining hypotheses
+
+**Editorial refinement (30 November 2026):** the [actionable follow-up plan](research/astra-r2-followup-tests.md) expands these routes into ten local planning cases with priorities, matched controls, answer contracts, dependencies and decision gates. It does not allocate new run IDs, repeat accepted work, reopen R13-B, change any historical score or commission execution. T1–T3 address observation contracts, independent scope/ambiguity exchange and grouped provenance; T4 explicitly covers versioned role/consumer availability; T8–T10 separate semantic-whole adequacy, materialization costs and reader benefit. Existing owner mandates take precedence.
+
+These routes integrate the external recommended research (workspace: `research/ASTRA-R2/RECOMMENDED_RESEARCH.md`) into existing CR responsibilities, not six new authorized runs. First check existing AM002, CR-02/05/06/07/08, MINI and literature evidence for the exact residual. All follow-up evaluations below are **proposed / NOT_RUN as R2 follow-ups**, with no change to earlier dispositions. Preregister question/answer types, admissible updates, controls, denominators, data versions, acceptance and failure boundaries before evaluating held-out outputs.
+
+| Priority and route | Residual experiment and decision condition |
+|---|---|
+| 1 · CR-02/08; CR-06/07 | Independently encode parallel RU/EN/FR cases and pass records/documentation to separate readers without author hints. Test literal vs indirect substitution, correlated readings, ownership and count/support after withdrawal. If existing roles/CIN resolve held-out distinctions equally well, do not extend the representation. |
+| 1 · CR-02/03/08 | Freeze typed predicate/operator fragment; compare independently implemented five profiles and two-constructor core, with both translations, alpha-renaming, role-order controls, root/occurrence status and source paths. Extend to modality/time, correlated alternatives and sources. Reject opaque copies as decoder proof; no migration decision without evidence. |
+| 1 · CR-05/07/08 | Separate possible sufficient grounds from actual activity and origin. Compare flat V links vs grouped applications or equivalent positive provenance plus activity log, with shared origins, partial logs, incompatible assumptions, cyclic cases held or explicitly modeled, and support withdrawal. Score survival, number of proofs, independence and actual method separately. |
+| 2 · CR-05/06; MINI-06 | Fair composition comparison on the same admitted graph and obligations: direct, untyped negative control, typed closure, snapshot and recipe. Measure full life-cycle cost, selection-predicate invalidation and independently rated realization, not just warm reads. Equal semantics do not justify permanent membership for accuracy. |
+| 2 · CR-07/08 | Independent reading of actual versioned nontext sources (without supplied transcription); test scale, rounding, legend, epoch, unit, selector and reverse map. Compare direct compound selectors vs versioned text + map. A locator without interpretation is insufficient. |
+| 2 · CR-03/04/05/08 | Test precise derived-vector profiles with countermodels: order vs intersection, entailment vs support/attack, reported cause vs intervention, local equivalence vs contextual substitution. Require named assumptions and derivation provenance; leave unsupported profiles as candidates. |
+
+Open decisions include question-set completeness without fitting known answers, joint CIN interpretation, independent reader agreement, coverage of the full typed signature, address migration after edits, provenance under partial logs and economic benefit of materialization. No change to the five forms, V01–V23 or experimental gates is implied. See R2 open questions (workspace: `research/ASTRA-R2/OPEN_SCIENTIFIC_QUESTIONS.md`).
 
 ### Project-wide coverage and remaining gaps
 
@@ -291,7 +316,23 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 | Priority and disposition | P0 · EXISTING_DIRECTION / RESIDUAL_PROPOSED |
 
 <a id="route-cr-02"></a>
+
+**EXP‑05 native scoped witness.** [22 locked cases](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-05-native) extend experimental A1 to disposable S3. Native body and basis share one snapshot; valid modal overstatement remains a source mismatch. Current/historical availability and epistemic source warrant are different comparisons.
+
+**EXP‑04 scope and epistemic fidelity.** [A1](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-04-bridge) reuses exact source expression references; a signed witness can be modal, nested or categorical, and lack of a witness is distinct. N03 and R01 diagnose source coverage separately. No new formal benchmark or native nested resolution.
 #### CR-02 · Substitution, scope and addressability of embedded meanings
+
+**AM002‑EXP‑03 lab evidence.** The [explicit address, role and stance check](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-03-carrier) shows an isolated expression graph can resolve two same-predicate instances under joint role and source bindings. Missing and wrong-domain references refuse differently; valid mismatched attachments still need a separate source oracle. Compare future admitted expression sidecars under existing signatures; no new native result for this lab.
+
+**Post-CR13 DEV observation (30 November 2026).** [Scoped CR‑02/08 result](RESEARCH_TESTS_AND_RESULTS.md#post-cr13-addressed-bindings): direct S3 proposition/assertion lookups and typed source support are addressable; an opaque nested action-role target is not typed/resolved by the existing API, and can dangle while structural admission succeeds. Follow-up question: can an existing expression/reference signature preserve the specific joint binding, require an available typed target, and expose a missing rival without conflating proposition, event and evidence identity? Not an authorized design change.
+
+**Closeout.** Typed lab acceptance `7f0fb2cc` (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_TYPED_COMPOSITION_OWNER_CLOSURE_RU.md`) does not confer native join, role export or proof admission. Apply this distinction if a future CR‑05/06 context needs the same participant rather than just an addressable claim. No further elementary typed join is authorized by this result.
+
+**Typed follow-up.** The fixed-source DEV probe (workspace: `research/AM002-REAL-TEXT-DEV/cr02-cr08-typed-composition/RESULT_EN.md`) observed native scoped participant bindings plus pinned identity verdicts, not merely proposition addresses. Same label, local ID and a generic resolution flag were not licenses. `EXPRESSION_ONLY` remained ineligible for standalone use; legal projection after the last join made the shared role contract-inaccessible. Lab Q/OID only, not native interoperability or a new identity scheme.
+
+**Compositional boundary witness.** The offline stage (workspace: `research/AM002-REAL-TEXT-DEV/cr02-cr08-composition/RESULT_EN.md`) separates local record addresses from participant identity. Exported roles need jointly bound values plus a licensed identity mapping and assertion status; a free role cannot be hidden before a consumer joins on it. Capture-free renaming of bound variables is licensed in the finite reference fragment; the observed control is only a fresh bijection of record IDs. Compact + audit is reversible, but C1 sees neither the audit nor raw source. A typed join consumer is `NOT_MEASURED`, not implemented.
+
+**2026-11-28 — R13-B:** the independent reading preflight (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-preflight`) did not reach closed witnesses for role values, carrier, scope or assertion status. R13-B-R1 (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-r1-stop`) stopped on an incomplete author roster; no witness was admitted. The existing evidence and residual question below are unchanged.
 
 | Dossier field | Scope |
 | --- | --- |
@@ -348,7 +389,13 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 | Priority and disposition | P1 · EXISTING_DIRECTION / PARTLY_ROUTED_TO_R12 |
 
 <a id="route-cr-07"></a>
+
+[RC3 offline](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) resolved 39/39 `[E<n>]` citation handles per encoding against exact S1/F1 occurrences: source, immutable version, representation, CP/byte coordinates and digest. Wrong sidecar and nonexistent handle fail; correctness of citation support, external URL availability and rights for exact insertion are separate. No production addressing change.
 #### CR-07 · Evidence anchors, origin families and joint derivation
+
+**Exact-expression design, no new run.** The [hybrid profile](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md) makes allowed short literals available in the atom view, while retaining named representation/selector authority and exact occurrence lineage. Compare byte/code-point and disjoint anchors, repeated strings, digest collisions, unavailable/restricted originals, and damaged extraction without asserting raw identity. Name expected full proof and classify optional HASH32/HASH64 as a local check, not warrant. CR‑07 owns evidence-coordinate and literal verification; CR‑06 owns insertion; CR‑13 owns output visibility. These controls are proposals, not prerequisites for the real AM002 dossier. Owner `4e01c2f1` (workspace: `docs_work/technical_specifications/EXACT_SOURCE_EXPRESSIONS_OWNER_CLOSURE_RU.md`) accepted D as a scoped design direction, not a run. The technical roadmap (workspace: `docs_work/tests/AM002/TEST_ROADMAP.md`) records exact locator/version and rights checks, deterministic insertion and citation, batch materialization and query/size/performance measurements on representative loads as future, separately authorized work.
+
+**2026-11-28 — R13-B:** preflight (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-preflight`) checked declared locus slicing on an open stub only. The R13-B-R1 B/W subset (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-r1-stop`) also did not run. Full-source support versus declared-ground sufficiency, joint necessity and a surviving alternative branch remain unmeasured; no new provenance or independence claim. The only proposed continuation here is a minimal AND/OR B/W comparison, not authorized for execution; confirm both separate eligible channels before preparing a new corpus.
 
 | Dossier field | Scope |
 | --- | --- |
@@ -367,7 +414,25 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 | Priority and disposition | P0 · EXISTING_DIRECTION / TARGETED_COMPARISON_PROPOSED |
 
 <a id="route-cr-08"></a>
+
+**EXP‑05 boundary.** Exact native crosswalk and ordered role read (workspace: `research/AM002-EXP-05/ARCHITECTURE_RU.md`) can preserve same-predicate event distinctions and existing provenance. Cross-source licensed equivalence/merge and semantic generalization remain unmeasured; no promotion.
+
+**EXP‑04 A1 control.** A known local-ID bijection and ordering change preserved joint evidence readout; two valid swapped addresses did not. Same predicate is not instance identity. Boundary map (workspace: `research/AM002-EXP-04/evidence/FIRST_BOUNDARIES.tsv`); cross-source licensed merge remains untested.
 #### CR-08 · Equivalence relative to an explicit family of questions
+
+**AM002‑EXP‑03 controlled LAB:** [177 address/role reads](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-03-carrier) were invariant under exact record/edge order and a known technical local/source ID bijection. The address itself is not event referent identity. Test global licenses, coalescence and unavailable cross-source bindings separately.
+
+**Addressed question, DEV boundary.** [CR‑02/08](RESEARCH_TESTS_AND_RESULTS.md#post-cr13-addressed-bindings): for “which action instance has this aim/result?” swapping targets differs even when all inventory projection values and predicate spelling match. A known bijective technical readdressing and an order-only perturbation preserved authorized readouts; this does not identify semantic equivalents across sources. Require both controls and negative rival-binding/missing controls in any later equivalence test.
+
+In [one fixed real RC1 view](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1) reverse order and removal of a held hypothesis preserved all nine grounded answers; keeping all magnitudes and ± while hiding typed scope did not. This distinguishes Q-relative invariance from equality of observed marginal values, not evidence of general contextual or full equivalence.
+
+**Post-freeze scope diagnostic (owner-reported).** Completeness removal and evidence-row removal (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_TYPED_COMPOSITION_OWNER_CLOSURE_RU.md#owner-diagnostics`) distinguish the declared query population, available evidence population and determinate answers. Equality of returned rows is insufficient if the consumer silently shrinks the query domain; no-row is not equivalent to a negative or an explicit unknown verdict. This was not a frozen control or native test.
+
+**Typed follow-up.** In one pinned snapshot (workspace: `docs_work/tests/AM002/RUN_STATE.md#cr02-cr08-typed-composition`) the fixed Q/OID was invariant under changing local record addresses, not under changing proven referent identity or joint binding. Define `MATCH`, local `NO_MATCH_IN_SNAPSHOT`, `UNKNOWN_IDENTITY` and `CONTRACT_INACCESSIBLE` separately. Closed inventory limits a no-match to the declared question; it gives no world negation. Neither this lab nor the accepted wire witness measures a production query or whole-meaning equivalence.
+
+**Compositional extension, bounded result.** The fixed Q/OID (workspace: `research/AM002-REAL-TEXT-DEV/cr02-cr08-composition/PREREG_RU.md`) distinguishes equal marginals from substitution under one declared external context: joining on the exported role and then hiding it gives different reference answers. A preserved typed joint relation on the declared interface is sufficient only for the defined finite join/projection class and status discipline. Equal wire, structural resemblance and equal/absent replies are not general semantic equivalence. No native Q was executed; H-S/B remains deferred.
+
+**2026-11-28 — R13-B:** preflight (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-preflight`) documented a plan to bind Q/OID/W, not a frozen mapping or new contrast judgments. R13-B-R1 (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-b-r1-stop`) admitted no closed target and supplied no new reading. Reader agreement, retention of correct partial answers and semantic distinctions remain unmeasured.
 
 | Dossier field | Scope |
 | --- | --- |
@@ -426,6 +491,8 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 <a id="route-cr-11"></a>
 #### CR-11 · Contradiction, evidence disagreement and revision of an accepted view
 
+**Scoped precursor, not a revision test.** Cross-source preparation (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_EN.md`) verified preservation of separate attestations and a lab disagreement only under one licensed referent, comparable scope and a single-valued measure. Out-of-scope disagreement was not a conflict, consensus or revision. Neither native conflict handling nor selection of a true view nor update/retraction was measured. The real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`) now gives direct source evidence for two distinct endpoint types: NASA/Thomas revisions of estimated ΔP versus Naidu's separately qualified modeled physical phases. Keep estimate changes, event/valid time and report time distinct. Precision or nominal proximity licenses neither a contradiction nor equivalence; no admissibility, update or adjudication test was run, and CR‑11's broader comparison remains proposed. A subsequent author-side source check (workspace: `research/AM002-REAL-TEXT-DEV/REAL_CROSS_SOURCE_CANDIDATE_SOURCE_CHECK_RU.md`) confirms that the Thomas 12-hour marker attaches to observations, not publication, estimate time or physical phase; the two histories must remain different endpoint types. This author check was not independent acceptance. The [subsequent RC1 run](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1) preserves estimate and physical axes in separately supported SPP envelopes and a LAB answer. Exact native relation labels at this interface were refused; no `TEMPORAL_UPDATE` conflation. Removing the NASA/Thomas hypothesis changed no grounding; hiding a supported physical-phase link changed Q04b and Q06 even with all quantities intact. This is not a test of truth adjudication, revision of the accepted world view, or a native conflict operation.
+
 | Dossier field | Scope |
 | --- | --- |
 | Problem and question | A later account can refute a proposition, replace an earlier policy, reinterpret the same words, or simply concern a different time or group. **Question.** When can two attributed assertions jointly be true, and what may change when evidence against one appears? |
@@ -445,6 +512,14 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 <a id="route-cr-05"></a>
 #### CR-05 · Molecular membership beyond graph closure
 
+[RC2](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2) gives one constructive result for fixed membership: a quote-free semantic packet with mapped evidence is sufficient for a coherent article on this dossier. A molecule is not defined by article paragraphs, by all connected SPP, or by the resulting article. This did not compare discovery, dynamic membership or alternate corpus shapes.
+
+[RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1) recovered a source-grounded whole for one real Q with fixed membership and explicit endpoints: same roster/values without a phase relation did not suffice. This is evidence about accessible joint structure, not a discovery/retention experiment or a new molecule primitive.
+
+Cross-source prep (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_EN.md`) is a second bounded sufficiency observation: the source-role and basis records for one composite readout were available without new molecule membership. It does not generalize across real cohorts, imply a universal boundary, or test a storage/selection benefit. One real dossier was reconciled (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`): grouping multiple jointly bound roles in a record or splitting them need not change the Q obligations if their provenance and scope still travel together. This was a manual, source-grounded crosswalk, not a real member-boundary, representational sufficiency or composition test.
+
+**Scoped Semantic Whole result accepted; membership question still open.** The CR‑02/08 audit (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`) supplies a prior role-join boundary. One new R11 lab fixture (workspace: `research/AM002-REAL-TEXT-DEV/cr05-cr06-semantic-whole/RESULT_EN.md`) distinguishes the recorded `EXPLICIT` relation and an independently computable order in the same representation. Each has a sufficient basis in the declared Q; a connected topical addition supplies neither. Existing roles and closure suffice in this case, without a membership overlay. Owner acceptance `bc31de80` (workspace: `research/AM002-REAL-TEXT-DEV/CR05_CR06_SEMANTIC_WHOLE_OWNER_CLOSURE_RU.md#owner-acceptance`) separates semantic wholeness from persistent storage, a reproducible recipe, a pinned result, and a task view. The finding settles none of the broader questions about storage, membership under a retrieval budget, discovery, or a universal boundary. MINI‑06/REAL‑TEXT C1 were reused, not rerun.
+
 | Dossier field | Scope |
 | --- | --- |
 | Problem and question | The same links may already deliver all required context. A membership overlay then has no remaining room to improve coverage. **Question.** With identical input facts, budget and composer, when does membership supply information beyond justified dependency closure? |
@@ -461,8 +536,20 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 | Dependencies and difficulty | CR-03 and CR-07; R9 reuse first. Medium to high, paired experiment |
 | Priority and disposition | P2 · EXISTING_DIRECTION / NEW_CONTRAST_PROPOSED |
 
+[RC2 closeout / RC3](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) bounds this result: a complete admitted carrier and a locally decoded joint view do not prove prose realization. D03 method lost its source-specific link; moving several occurrences into repeated global labels in prose does not recover membership of the intended joint whole. Offline Named/Columns retain typed joins and explicit vs derived distinctions at fixed membership; blind consumer readout remains open.
+
 <a id="route-cr-06"></a>
 #### CR-06 · Source obligations through retrieval, planning and realization
+
+[RC2 final / RC3 offline](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline): P1 source support, P2 packet-to-prose fidelity and LLM readout must be tested separately. Named and column encodings cut wire bytes for a fixed B and are locally readable without the audit. Extra dictionary lookups may harm temporal/attribution binding; compare their prose independently of round-trip and address success. Do not restore a missing goal from the audit or treat this byte reduction as broad cost evidence.
+
+[RC2](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2) separates package fidelity, P1 and P2 across actual realization. Seven offline carrier controls and three source versions held fixed; the role of ground telescopes in the retrospective (Q03) survived B yet one P1 found it omitted. P2 no reported material mismatch does not resolve external OID coverage. Two same-model contexts per P1, one P2, not independent model; no planner, named one pair, B source-aware but longer on the wire. Accuracy and resource outcomes must not be pooled.
+
+[Verbatim slot design](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#5-reproduction-policy-and-deterministic-insertion): compare a planned output plus deterministic insertion with other allowed realization surfaces. Measure selected mandatory exact terms, provenance binding, and `BYTE_IDENTICAL` / visual / semantic claims separately; correct bytes with incorrect attribution or missing scope do not pass. No new model/composer run or readiness claim.
+
+Cross-source prep (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_RU.md`) preserved lineages and localized the additional operation to a lab readout of native fields. The scope foil retained a source claim while the joint OID became indeterminate (5 requested / 5 evidenced / 4 determinate). No composer or end-to-end transfer test. The separate real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`) defines 1 Q and 9 candidate OIDs without treating records as the output outline. Joint role/clock/lineage preservation is required even when values survive a projection. The subsequent [same-corpus RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1) ran 9/9/9 full, 9/5/5 masked and 9/7/7 with a missing relation, distinguishing query, surfaced source grounds and joint semantic success. Native lineage-only output was inaccessible despite exact evidence addresses; no end-to-end realization/composer tested.
+
+**Scoped boundary evidence; end-to-end transfer remains open.** Track the declared query population separately from relevant evidence and determinate answers: the R11 Semantic Whole fixture (workspace: `research/AM002-REAL-TEXT-DEV/cr05-cr06-semantic-whole/RESULT_EN.md`) held 7/7 query/evidence objects with 5 determinate orders; the separate narrow event view stayed 7/7/7. `NOT_CARRIED` started at controlled annotation omission, while the exact proof path ceased to be accessible at `project` even if the explicit relation survived. License a derivation separately; it does not repair a missing source-comparison claim. The prior owner-reported diagnostic (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_TYPED_COMPOSITION_OWNER_CLOSURE_RU.md#owner-diagnostics`) remains a separate lab enumeration observation. The post-freeze owner diagnostic (workspace: `research/AM002-REAL-TEXT-DEV/CR05_CR06_SEMANTIC_WHOLE_OWNER_CLOSURE_RU.md#owner-diagnostic`) distinguishes within-source consistency from cross-source disagreement: the one-source gate refusal does not discard, disprove or merge separately grounded conflicting attestations. No new retrieval, realization, H‑S/B or cross-source evidence. A separate readiness assessment may map existing evidence to TS001 prerequisites; TS001 is `PLANNED / NOT_RUN`.
 
 | Dossier field | Scope |
 | --- | --- |
@@ -483,6 +570,8 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 <a id="route-ts001-07"></a>
 #### TS001.07 · Perspectives across communities and changes in understanding
 
+**`NOT_RUN`.** Preparation evidence (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_EN.md`) keeps two reports with different values separately attributable and distinguishes a scope mismatch from an incompatibility. It does not test communities, perspective selection, temporal change, historical interpretation or MPOV transfer. The reconciled real candidate (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`) shows attributed report relations and evidence boundaries without assigning closed-community perspectives or inferring a conflict. It does not satisfy the two-community/two-period setup or measure MPOV transfer.
+
 | Dossier field | Scope |
 | --- | --- |
 | Problem and question | Opposing views, compatible emphases and later changes of interpretation can be flattened into a single ranking. **Question.** Can a reader recover who held a view, when, and on what evidence while still recognizing facts shared by different perspectives? |
@@ -501,6 +590,8 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 
 <a id="route-ts001"></a>
 #### TS001 · Unordered multi-source assembly across templates
+
+**`PLANNED / NOT_RUN`.** One separate offline preparation (workspace: `docs_work/tests/AM002/RUN_STATE.md#cross-source-prep`) exercised source, scope, citation and status availability at INT‑03 S1/F1, not any TS001 case. One real dossier has a fixed source-only reading and a reconciliation candidate (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`): three rights-cleared versions, 10↔32 meaning records, 29 relation judgments and nine Q/OID. The candidate was separately accepted and used in [one real laboratory readout](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1); no additional independent evidence, qualified cohort admission or prose transfer follows. This precursor does not replace the registered corpus, baseline, profile or blind-reader requirements.
 
 | Dossier field | Scope |
 | --- | --- |
@@ -595,7 +686,27 @@ Each dossier below carries a problem, previous internal evidence, the transferab
 | Priority and disposition | P3 · NEW_PROPOSAL |
 
 <a id="route-cr-13"></a>
+
+**Native continuation EXP‑05.** A1 read extension (workspace: `research/AM002-EXP-05/REPORT_RU.md`) addresses body+proof, authority, revision and withdrawal in disposable runtime; no alteration of CR13 or its rights/held limits. Initial RC3 gate STOP (workspace: `research/AM002-EXP-05/rc3/ADMISSION_RU.md`) is retained. [Separate RC3 MODEL R1](RESEARCH_TESTS_AND_RESULTS.md#am002-rc3-model-r1) observed the exact six replies. Readability, target selection and warrant are not interchangeable: a prompt that does not distinguish R08 from R16 allows a valid rival target, and locator addressability still does not imply support. Six P1/P2 originals are now descriptively reconciled, but prospective inventory locks and isolation are unverified. D02-K12 shows faithful composition can transmit an earlier lowering error; the D02 phase/uncertainty controls show that correct carried fields can be misbound in prose. These require separate attribution tests, not a codec ranking or a new semantic form.
+
+**New follow-up:** EXP‑03 scoped acceptance, modality probe and coverage addenda (workspace: `research/AM002-EXP-04/CONTINUITY_RU.md`) do not rescore CR13. EXP‑04 A1 and RC3 readiness (workspace: `research/AM002-EXP-04/REPORT_RU.md`) are separate, offline results. Existing forms retained. Native role contract and external model dispatch still gated.
+
+**RC2 final / RC3 extension to this dossier.** [First verified boundaries and model protocol proposal](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline): P1 can fill an article omission using source knowledge; P2 may object to even a source-supported statement not explicit in B. Source-stated purpose (D01:L4) was lost first in manual lowering and reappeared in prose by an unknown mechanism. Existing research question: can ordinary typed roles and proposition references make goal holder, intended outcome, enabling action, conditional scope and status observable without promoting an outcome to achieved or an inferred motive to an explicit assertion? Test neutral minimal pairs (reported vs inferred vs absent goal; intended vs achieved) before proposing new forms. RC3 distinguishes local machine availability from actual LLM readout and literal insertion; test both, preserving named method/attribution roles and not replacing W with citation resolution. RC2 closed scoped, no claims beyond one pair.
 #### CR-13 · Integrity of spatial, temporal and semantic projections
+
+**A/B semantic carrier continuation, not a visual/reader test.** [AM002‑EXP‑03](RESEARCH_TESTS_AND_RESULTS.md#am002-exp-03-carrier) preserves signed absence versus missing dependence and nonasserted alternative attachment under the bounded lab roles. The original exact repeated-action collision was now verified; F6c plan purpose, F2c result actor and F3b document-local self-report absence are separately recorded. Positive claims about model reading require exact admitted role paths; no proposed new form or repeat review.
+
+**R2 receipt after owner-run sessions.** [Descriptive reconciliation](RESEARCH_TESTS_AND_RESULTS.md#cr13-r2-reconciliation): the source wording of the passive paraphrase F4c leaves the audit actor/holder defeasible, while the graph correctly exposes its fixed interpretation. Separately, explicit nondependence on a forecast can collapse to silence in the representation. A future matched comparison should predeclare these distinctions and capture attestations of reader separation and the phase-1 pin before revealing pairs. That custody evidence was not available in this submission. No new implementation or reader run is authorized by this result.
+
+**R2 preparation / disclosed projection limit.** [Post-R1 evidence and readout plan](RESEARCH_TESTS_AND_RESULTS.md#post-cr13-addressed-bindings): two sealed independent 15-case views are ready but the readers have not run. Paired case judgments follow locked individual readings and separate source uncertainty, author-reference error, actual graph loss and graph-reading error. The reconstructed repeated-action collision falsifies a general sufficiency claim about `diagnostic()` while leaving the historical 24/24 intact. Future RC3 supplement (workspace: `research/AM002-REAL-TEXT-DEV/post-cr13-continuation/RC3_PROTOCOL_ADDENDUM_RU.md`) requires exact input evidence of addressed joint bindings; D01‑K09 is absent-in-B negative evidence, not a positive target.
+
+**Goal/intention branch, R1 (scoped offline evidence, not a visual or reader study).** [CR13-R1](RESEARCH_TESTS_AND_RESULTS.md#am002-cr13-r1) separates intentional attitude, achieved outcome and epistemic provenance under actor, action, scope and grounds. It gives constructive authorial witnesses with existing logical forms, a matched wrong-binding counterexample, and exact-profile/consumer limits, not a new primitive. The spatial/temporal visual dossier below remains proposed. Next-stage gate (workspace: `research/AM002-REAL-TEXT-DEV/cr13-goal-intention-r1/NEXT_RESEARCH_RU.md`): independently read minimal matched sources before testing a specific existing CR‑02/08 read-only bridge; for proposed RC3 model comparison, precheck typed availability and treat the missing D01 aim as a negative control, not an encoded positive. No new study is commissioned by this note.
+
+[RC2](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2) checks the exact readback/projection boundary separately from generated prose. It refuses lost relation grounds and damaged anchors; role/clock/attribution and lineage loss is detected without comparing magnitudes. DART observation window, physical state and time of estimate/publication are different targets. Scoped unknown origin, unresolved reference and absent data are distinct. This is one LAB profile, not a visualization/user transfer proof.
+
+[RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1) traces identity of citation addresses and loss of semantic roles separately. Physical event, estimate-time, observation and publication positions are not interchangeable. A tested mask kept values but made the joint answer inaccessible. This is a machine carrier boundary observation, not a visualization or human-user result.
+
+An [exact-expression view](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md) may be authorized, evidence-only, reference-only or withheld. Distinguish absent bytes, wrong version, renderer restriction, and loss under display conversion. A pinned crop, transcript or OCR layer is not the raw original. Test these visibility and literal fidelity borders separately if commissioned.
 
 | Dossier field | Scope |
 | --- | --- |

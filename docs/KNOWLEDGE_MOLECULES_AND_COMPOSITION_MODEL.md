@@ -27,6 +27,8 @@ A molecule may help the system to:
 
 **A molecule is not a paragraph, a source excerpt, a fact-triple, a permanent section in one encyclopedia article, or a miniature source document.** A paragraph may express several molecules, and a single molecule may need several paragraphs, a timeline, a diagram, or no prose at all.
 
+**R2 distinction.** A semantic whole requires preservation of the answer-relevant joint meaning and dependencies; a durable molecule is one way of making a composition reusable, not a necessary storage primitive or a universal partition of knowledge. Dynamic typed queries and closure may produce the same semantic answer without persistent membership. Different sufficient grounds may yield different valid minimal assemblies. [ASTRA-R2 integration](research/astra-r2-review.md).
+
 ## 2. Ontological boundaries: what a molecule is *not*
 
 | Thing | What it means | Relationship to a molecule |
@@ -47,6 +49,8 @@ A molecule may help the system to:
 **Do not replace an atomic condition with a molecule.** `If ice forms, traffic may be restricted` must preserve the scope of the implication. Storing two unconditional atoms and grouping them as a molecule would incorrectly assert that ice formed and traffic was restricted.
 
 ## 3. A minimal mathematical and operational definition
+
+**Review decision sequence:** distinguish a semantic whole (answer obligations and justified joint dependencies) from a materialized record. Compare strong dynamic and persistent strategies on equal actual inputs. If inputs are identical or coverage is at ceiling, do not attribute any narrative difference to membership alone. Test future qualifying insertions as well as removal of known members. See [T8–T9](research/astra-r2-followup-tests.md).
 
 For design purposes, represent a *built molecule snapshot* as:
 
@@ -71,6 +75,8 @@ Two is **not** a mandatory minimum number of atoms: a one-atom composition with 
 ### 3.2 Coherence is not truth
 
 A molecule can be coherently organized around a **false historical theory**, a disputed interpretation, or a question. Coherence says its parts serve a common purpose without being misrepresented. Epistemic eligibility and actual warrant are assessed separately. A coherent presentation of an attributed false belief must not silently become an asserted world fact.
+
+**Exact-expression closure (proposal).** A joint claim can require multiple typed loci (e.g. cell AND legend), or an alternative sufficient basis. Keep the logical dependencies and occurrence identities independently of the selected rendered payload. Bulk-resolve permitted short values and attachments for the selected view; no inferred membership or duplication of every quote in a molecule. [Exact expression assembly](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md) separates selection, required reproduction and rights.
 
 ## 4. Three operational modes of molecule existence
 
@@ -171,6 +177,18 @@ For each edge, record `edge_class`, `kind`, endpoint types/IDs, direction, scope
 
 ## 8. Boundary, closure and the problem of a 'complete' molecule
 
+**Scoped research result (non-normative, CR‑05/06).** On a fixed pair of R11 lab event frames (workspace: `research/AM002-REAL-TEXT-DEV/cr05-cr06-semantic-whole/RESULT_EN.md`), exact `LEFT/RIGHT/BEARER` roles preserved a joint source record without a molecule object. Comparable end/start coordinates were an alternative sufficient basis for **the order only**, not for whether the source explicitly stated it. Omit the right start without the explicit alternative and the order is underdetermined even though both events are still connected by a shared actor. An optional topical event leaves both bases and the order unchanged. Closure for a selected joint claim is not identical to closure for a separate event-entry view; the latter does not promise the relation. The graph carried the relation but not its exact source path, which remained separately in the packet.
+
+**What the result does not choose (non-normative).** The accepted scope (workspace: `research/AM002-REAL-TEXT-DEV/CR05_CR06_SEMANTIC_WHOLE_OWNER_CLOSURE_RU.md#owner-acceptance`) separates five things: a semantic whole is the jointly meaningful content and its required dependencies; physical storage concerns persistence and addresses; a composition recipe fixes inputs and rules for reproducing an assembly; a pinned snapshot fixes a result for given versions and scope; a dynamic task view selects what a particular consumer can use. Finding existing roles sufficient for one question is not evidence against persistent molecule structures in other settings.
+
+**Limit and working hypothesis.** Distinguish graph connectivity, theme, required dependencies, jointly represented meaning, derived knowledge, membership and task view. For this Q, the existing roles, source scope, status and basis were sufficient; adding membership was not needed. This does not prove that the same shape is sufficient for other tasks, that members can be discovered, or that a task-minimal support set defines the universal boundary of a molecule. The CR‑02/08 audit (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`) is a separate result about a role join. A still-open hypothesis is that some other task requires grouping beyond its available typed dependencies; that must be distinguished from a mere selection or access benefit. No normative model change follows.
+
+**Cross-source evidence (non-normative).** One S1/F1 lab fixture (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_EN.md`) exposes separate source versions, reports and basis paths for a joint answer with complementary, repeated and incompatible content. A derived report about disagreement carries both premises and its comparison scope; it neither overwrites the attestations nor becomes a world claim. No membership was needed for that pinned case; not a claim about real-source molecule discovery, persistent structures, or native composition.
+
+The real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`) separates exact source windows, two manual interpretations and nine task OIDs. An initial estimate pair and an account of subsequent modeled evolution can be split or grouped if their roles and common grounds remain bound; an estimate revision over proposition addresses is not a physical transition over state endpoints. Conceptual expressibility of that reconciliation was not a runtime test. In the [separate RC1 experiment](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1), existing S1/F1 envelopes retained typed joint endpoint references, but the INT‑04 lineage-only artifact did not expose them. The LAB grouping from the same read-only store succeeds with support links and fails without an essential link despite unchanged member quantities. Distinguish stored knowledge, an address-only recipe, and a semantic task view. No new membership, renderer, product storage or molecule discovery are inferred.
+
+In [RC2](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2) the fixed knowledge view carries one grouped set of typed units and separate grounds to a direct composer. A coherent narrative can come from a quote-free package; article prose is neither the original stored molecule nor a guarantee of closure or source entailment. The D03 telescope role is visible but not explicit in one judged realization. Exclude source windows only when typed roles and required supporting addresses remain available; do not use longer output or more unit references as a coverage proxy.
+
 A molecule is **complete relative to a question and policy**, not complete in an absolute sense. No finite cluster can contain every relevant aspect of a complex subject.
 
 A useful composition can record:
@@ -185,6 +203,10 @@ A useful composition can record:
 **Semantic dependency closure is mandatory for selected claims.** It is not legitimate to include a conclusion but omit an essential condition or counterqualification solely because of length. When closure cannot be established, the molecule must mark the claim held/partial or omit it from assertive output.
 
 Completeness may be assessed along axes such as `topic_coverage`, `dependency_closure`, `perspective_coverage`, `source_coverage`, and `uncertainty_visibility`. Do **not** collapse these axes into one unexplained confidence score, or equate number of atom members with quality.
+
+In the [RC2 final / RC3 offline record](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline), B’s fixed membership retained the requisite source roles, but some prose lost named attribution/method ends. An omitted role cannot be restored by mentioning the same entity in a different relation. Compact named and dictionary views retain typed memberships and supports after deterministic local decoding, not by hiding them in audit. The saved equal-marginals contrast remained distinct; no discovery, new molecule type, or verified model join follows.
+
+**ASTRA-R2 H3/H4.** Preserve joint inputs within each derivation and alternatives between derivations; flat “any edge” or “all edges” traversal cannot generally answer support survival. A selected composition needs its declared mandatory roles, a sufficient alternative when allowed, and appropriate attribution and provenance. Compare the whole typed observation rather than graph overlap. In 48 synthetic tasks (12 stories × four questions), direct recursive SQL, typed mandatory closure, named snapshots and versioned recipes all returned the exact required member set; budgeted untyped BFS returned 0/48. The result is not evidence that persistence has a semantic advantage, nor that human-readable narratives are equivalent. Benchmark direct and materialized variants under equal obligations and versions; compare relevance, omitted grounds, extra nodes and dependency closure. [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 9. Four different orders that must not be conflated
 
@@ -219,7 +241,9 @@ The [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md) defines cand
 
 ### 10.3 Nested molecules and updates
 
-A large molecule may reference smaller built subgraphs, but recursive membership must not introduce containment cycles. Cross-object knowledge references may be cyclic as graph navigation; that is different from containment. Cached build results become stale when referenced object revisions or evidence decisions change and should be rebuilt or marked outdated. History of deleted/changed atoms preserves resolvable addresses when permitted; automatic vector repair must not invent links where the history is ambiguous.
+A large molecule may reference smaller built subgraphs, but recursive membership must not introduce containment cycles. Cross-object knowledge references may be cyclic as graph navigation; that is different from containment. Cached build results can become stale when referenced object revisions or evidence decisions change **or when the selection predicate admits a newly eligible record**. Track both member and query dependencies; rebuild or mark outdated when the declared result changes. History of deleted/changed atoms preserves resolvable addresses when permitted; automatic vector repair must not invent links where the history is ambiguous.
+
+**Snapshot and recipe maintenance (R2, H4).** A pinned snapshot reproduces past membership; a recipe reproduces a decision only with the same query, policy and data slice. A live recipe can recompute against new data. Invalidation must track selection predicates/dependency domains as well as prior member IDs: inserting a newly eligible record can alter a query without touching any old member. R2's calibration edit invalidated 2/48 old answers; their targeted rebuild restored all answers. Warm read latency favored snapshots on the small test, but maintenance, storage and full-cycle cost must be measured before choosing persistence. [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 11. Molecular ranking and selection
 

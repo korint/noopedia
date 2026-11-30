@@ -308,6 +308,8 @@ No LR06/LR20/LR24–26 status change, no new experiment or runtime validation; n
 <a id="living-register"></a>
 ## Living literature register
 
+**2026-11-28 · Use in AM002 R13 stage 1.** R13 crosswalk in the exact delivery (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-offline`) routes LR63/64/66 to binding and supported unknowns, LR67/68/77/86 to joint grounds and exact versioned evidence, and LR91 to the boundary between repeated and independent evidence. These are uses of the recorded extracts / partial readings; no new primary-publication verification, literature rating or parallel register.
+
 A record describes a particular work, release, specification or edition and the question for which it was inspected. A source can have several questions with different outcomes. Append dated changes, identify which earlier assessment they qualify and keep the historical source notes. The following axes are independent.
 
 | Axis | Values and evidence required |
@@ -540,7 +542,7 @@ Robert Sanderson, Paolo Ciccarese and Benjamin Young (eds.), 2017, W3C Recommend
 
 **Limit.** Agreement on two integers leaves encoding and target version unspecified. The Recommendation cannot certify entailment.
 
-**Further reading and test.** Use CR-07 multibyte and repeated-quote controls. Read state and selector refinements before an adapter.
+**Further reading and test.** Use CR-07 multibyte and repeated-quote controls. Read state and selector refinements before an adapter. The [exact-expression design](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#4-versioned-addressability-and-selectors) uses this already recorded reading as a locator comparison: byte, decoded code-point, typed region and rendition remain different pinned targets. It does not import W3C selector semantics into S1 or upgrade the recorded literature access.
 
 #### LR69 · On the logic of theory change: Partial meet contraction and revision functions
 
@@ -871,3 +873,20 @@ W3C CSV on the Web Working Group, W3C Recommendation, 17 December 2015. Read the
 #### LR93 · IIIF Presentation API 3.0
 
 International Image Interoperability Framework Consortium, version 3.0, 3 June 2020 (Appendix E). Read §5.3 Canvas and the associated annotation example. A canvas can locate a spatial region or temporal segment and associate rendered content via an annotation. Reuse these targeting conventions when describing a derived view. A resolvable region does not identify the semantic role of a legend, a measurement or a speaker. Try the CR-07 joint-locus control before proposing interchange. [Official specification](https://iiif.io/api/presentation/3.0/#53-canvas).
+
+## ASTRA-R2 external comparison (28 November 2026)
+
+The external R2 study reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (workspace: `research/ASTRA-R2/LITERATURE_REVIEW.md`), bibliographic registry (workspace: `research/ASTRA-R2/BIBLIOGRAPHY.tsv`) and comparison matrix (workspace: `research/ASTRA-R2/COMPARATIVE_MODEL_MATRIX.tsv`) retain its local citation IDs, version and access scope. This is an attributed reading record, not a claim that the current editor independently reread the 34 works; the pre-existing LR IDs/statuses are not overwritten. The principal transferable distinctions are:
+
+| Research family and R2 local IDs | Transfer to Noopedia and limitation |
+|---|---|
+| [DET](https://lsv.ens-paris-saclay.fr/Publis/PAPERS/PDF/NSV-tods10.pdf), [FAG](https://www.comp.nus.edu.sg/~lingtw/papers/fagin.pdf), JOIN | Query determinacy, lossless relational decomposition and joint constraints. General mathematical results require stated classes and assumptions; no universal knowledge preservation follows. |
+| FOL, HOL, EV, W3CN, DRT, MRS, DB, FRAME, CG | Types, event-instance roles, binding, capture-free substitution, compatible readings and missing roles; require explicit signature and semantics. |
+| AMR, SMATCH, UMR, UMRP | Graph alignment and real multilingual annotations; similarity or schema-specific scores do not certify source ownership, warrant or joint meaning. |
+| QUINE, AWARE, MCC | Referential equality does not imply substitutability under attitude or quotation; context and awareness must be grounded. |
+| RDF, OWL, KG | Typed relations, graph naming and subsumption; navigation, world claims and formal consequence remain distinct. |
+| TMS, ATMS, SEM, DUNG, PROV | Grouped grounds, withdrawal, actual activity and argument attacks; positive polynomials do not establish historical proof execution or probability. |
+| RST, MOD, VIEW | Task-specific composition, preservation of obligations and invalidation on query changes; no unique universal molecule. |
+| WA, CHART, ALLEN, PEARL | Versioned selectors/scale, interval semantics, causal effects under assumptions; conditional formal relations cannot be imported as generic V-ID inference. |
+
+R2 reports a prepared-table comparison of 22 cells from UMR, UMRP and ChartQA; see [recorded results](RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results) and the tabular protocol (workspace: `research/ASTRA-R2/PUBLISHED_TABLE_EXPERIMENT.md`). The study did not repeat the publications' training or automatic PDF extraction. Use the original R2 local IDs in citations; do not confuse them with the project's LR register.

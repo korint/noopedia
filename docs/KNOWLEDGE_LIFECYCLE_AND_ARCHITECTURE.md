@@ -9,6 +9,8 @@
 
 ## 1. A reusable knowledge substrate
 
+[Worked example: measurement, interpretation, composition and withdrawal](WORKED_KNOWLEDGE_EXAMPLE.md). The example is logical, not a claim about a live implementation.
+
 This is a **proposed architecture in service of a wider philosophical mission**, not the definition of Noopedia. The project aims to develop a common human scientific apparatus, inspired by Vernadsky's account of scientific thought and the noosphere. **Unity, continuity, and commonality of knowledge** are the foundational principles; SAS/CIN/SPP and later mechanisms can evolve. See [Vernadsky and the Noosphere](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md).
 
 Noopedia's intended unit of reuse is evidence-grounded meaning, not the document page. A source may mention many subjects and may establish different claims with different time, scope, modality, and attribution. The same accepted knowledge may contribute to an article, timeline, comparative review, Noo-View graph, or Noo Atlas display without reclassifying that claim as a new independent source.
@@ -69,6 +71,12 @@ A source can reliably support that **a person made a statement** without support
 
 The **history of understanding** is distinct from source revision and canonical-record history: it represents attributed, time-situated beliefs, explanations, disagreements, and changes in interpretation. Time of a view, time of the event it concerns, publication/capture time, and Noopedia revision time can differ and must not silently be collapsed.
 
+The [exact expression lifecycle](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md) separates original/version, retained copy, extraction/OCR, normalization, interpretation and operational formalization. A corrected extraction is a new pinned derivative, not world change or evidence that the publisher revised the source. Update or withdrawal invalidates dependent views and allowed uses rather than rewriting old coordinates. Historical hashes can remain if permitted; physical purge includes copies/caches and is not an assertion that earlier exported copies have disappeared.
+
+**Addressed consumer boundary (EXP‑04, research only).** The A1 bridge (workspace: `research/AM002-EXP-04/ARCHITECTURE_RU.md`) distinguishes an exact immutable expression pin from an authoritative live-standing epoch. On revision, unavailability or withdrawal, fail closed; never retarget a stale expression to a successor based on lexical match. A future native contract should reuse S3 anchored reads, certified scope/role and INT‑04 dependency invalidation, not treat lineage as semantic proof. The lab epoch is not a native runtime gate.
+
+**Native follow-up EXP‑05 (non-normative).** Disposable PostgreSQL evidence (workspace: `research/AM002-EXP-05/REPORT_EN.md`) distinguishes a valid as-of precommit snapshot from an obsolete next read: an already-established REPEATABLE READ can complete coherently after a commit; a new transaction must pass current anchor/standing and eligibility. Native invalidation closure reaches the selected output binding but does not retract distributed bytes. Historical reads are conscious audit, do not republish, and still respect current evidence availability. Shipped INSPECT remains unchanged.
+
 ## 4. Topic-independent disassembly
 
 A source's apparent main topic is not a filter that licenses dropping other independently supported content. Atomization must find semantic roles and relations expressed by verbs, clauses, conditions, modifiers, and attribution while avoiding spurious facts. Genre profiles may change interpretation needs, but the shared semantic foundation remains the default.
@@ -86,6 +94,8 @@ A template **cannot** justify inventing evidence, erasing contradictions, or str
 **Encyclopedia-article coverage includes the evolution of human understanding of the subject** when relevant and supported: material historical interpretations, their attribution, coexistence, revision, and evidential context should be selected and assembled alongside an account of the subject itself. Do not substitute record history for intellectual history or fill evidence gaps with invented transitions. See [Evolution of Understanding in Encyclopedic Articles](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md).
 
 **Important terminology caveat:** older Noopedia 2.0 documents use “template” for *entity-type schema contracts*. The assembly principles also use “template” for *contextual output/assembly policy*. They should not be conflated. This document uses **entity template** for the former and **output/assembly template** for the latter; actual naming and APIs remain an implementation decision.
+
+**ASTRA-R2 lifecycle clarification.** Check the declared observations at each actual consumer boundary: source interpretation, representation, projected input, semantic selection and rendered answer. A valid join or a repeated atom ID is not a guarantee of preserved joint roles or evidence. Track per-instance support under withdrawal, the exact version and interpretation of nested occurrences, and selection predicates as well as cached members when invalidating a composition. A historical snapshot records membership; a historical recipe requires the query, policy and data slice. These are evaluation and candidate design safeguards, not evidence that the current implementation meets them. See [R2 review](research/astra-r2-review.md) and [observation determinacy](research/meaning-preservation.md#astra-r2-determinacy).
 
 ## 6. Visual projections
 

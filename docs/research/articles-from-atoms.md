@@ -36,6 +36,10 @@ Established, for two reference articles: the decompose → store → recompile c
 
 Not established: full-population semantic fidelity, cross-source narrative assembly, or production readiness. In particular, this is **not** the TS001 experiment — multi-source, multi-template assembly with order-independence and blind baseline comparison — which remains `NOT_RUN` (see [TS001 planned study](ts001-planned-study.md)). The two are different experiments and must not be conflated.
 
+## RC2 external readers and RC3 offline views
+
+[Scoped RC2 acceptance and RC3 comparison](../RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) concern two fixed Russian articles on one task. Independent-looking labels do not certify blind contexts; P1 may import omitted source detail and P2 must see only the actual composer packet. A preserved carrier can lose nested attribution or qualify a method more loosely in prose; a source-stated goal can reappear despite its verified omission at lowering. Do not score these as one preservation rate. The compact offline views reduce inputs, but LLM reading and article fidelity remain untested; compare full vs named vs columns at fixed semantics and citation rules, without historical rerating or new generation until authorized.
+
 ## Next experiment
 
 Run the smallest cross-source step first: take the frozen atom pool of one of these documents and test order sensitivity and template sensitivity (multiple shuffle seeds, two or three templates) with a blind evaluator — i.e., the first subtests of TS001. Pass criterion: factual content stable across seeds with only composition varying, and distinct valid outputs per template. Prerequisite: the TS001 protocol's input manifest and a frozen human-labeled gold for the sample.
