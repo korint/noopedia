@@ -1,5 +1,11 @@
 # Noopedia — Comparative research program for semantic decomposition and composition
 
+## Choosing the next distinction, not the next mechanism
+
+Start with a pair of supported readings that should give different answers in the declared context. Check where the distinction is first lost: initial interpretation, formalization, role/qualifier binding, dependency exposure, selection or prose. Test whether a smaller representation retains the required answers, evidence and behavior under withdrawal. Only then consider whether a new form, operator, typed relation or composition rule is necessary. A failed implementation profile is not evidence that the underlying model cannot express the meaning.
+
+[The results through EXP‑28](RESEARCH_TESTS_AND_RESULTS.md) separate improvements in a single case from improvements across conditions. B2 grouping and C fragment composition are different interventions; neither shows that a particular molecule materialization strategy is superior. AM002 remains open; this page is a research agenda, not authority to execute a new series.
+
 **Status:** an evolving research program. Treat a named comparison as `NOT_RUN` unless the [results registry](RESEARCH_TESTS_AND_RESULTS.md) records execution for that exact scope. The fixed-membership MINI-06 pilot, real-text representation and reconstruction studies, and AUTONOMOUS R1–R11 are scoped evidence, not executions of the full comparison program. This program supplements the [research evidence registry](RESEARCH_TESTS_AND_RESULTS.md) and the [annotated bibliography](RELATED_RESEARCH_AND_REFERENCES.md). It does not authorize execution, a schema extension, a product release, or an autonomous verifier. The research question is whether independently addressable knowledge atoms and their dependencies preserve the meaning of sources well enough to support new presentations of knowledge.
 
 **Current navigation.** [Standing research programme](#project-wide-research-agenda) · [meaning preservation](#preservation-route) · [literature workflow](RELATED_RESEARCH_AND_REFERENCES.md#living-register) · [CR‑05/06 Semantic Whole result](RESEARCH_TESTS_AND_RESULTS.md#cr05-cr06-semantic-whole).
@@ -127,13 +133,11 @@ AM002-LIT-01 S01: `RESEARCH_DONE / COMPLETE_SCOPED` for source-grounded structur
 
 S01 used summaries of the MINI studies rather than their primary records. It proposed a comparison conditional on checking the primary evidence, but did not run it or change the atom forms, vector catalog, frozen system, or acceptance rules.
 
-
 ## S02 — UMR vector comparison (CR-03/LIT-B, 2026-11-25)
 
 `RESEARCH_DONE / COMPLETE_SCOPED` for the available literature and design mapping; primary experimental and frozen-contract verification remains `PARTIAL`. The extended crosswalk (internal) maps 38 mechanisms to precise endpoint planes, direction, scope, existing forms/roles and V01–V23, inverse and molecule policy. UMR's temporal `:depends-on` is not V11; entity/event coreference is not claim equivalence; modal source/target and report-to-specific-content binding require distinct semantics. The source determines the unit of meaning, which need not fit in a single sentence or inherit the source's order. Reuse the scoped documented MINI-05 M02–M04 results and M05/M07 failure localization rather than rerunning them; raw payload and P5/P5R/P7c reconciliation remain pending. No new V-ID, schema or test execution. The S02 report, molecule design notes, and conditional test proposal are internal.
 
 The map informed the MINI-06 design but did not establish readiness to run. Exact expression, attribution, and time endpoints, grouping rules, reciprocal link integrity, and the comparison with AnCast++ still needed review at this stage. S02 ran no experiments and did not undergo independent review.
-
 
 ## S03 — AnCast++ methodological comparison (CR-03, CR-05 / LIT-B–C, 2026-11-25)
 
@@ -141,29 +145,23 @@ The map informed the MINI-06 design but did not establish readiness to run. Exac
 
 The internal S03 report includes the evaluation method, a 22-mechanism map, and MINI-06 design notes. S01–03 informed planning but did not establish readiness: the review had not examined the primary MINI-05 E/L audits, the exact endpoint, grouping, and projection rules, or the original P5/P5R/P7c evidence. Reuse those studies where they already answer the question. To isolate the effect of grouping, hold the admitted atoms and links constant between the linked-atoms and molecule conditions.
 
-
 ## S04 — Claimify: contextual atomization (CR-01, CR-02, CR-06/07; 2026-11-25)
 Report (internal) and proposed guide (internal) distinguish source-defined units from sentence segmentation, source-obligation coverage from output support, unresolved readings from missing parameters, and contextual references from independent assertions. M07 and T04B already establish the target problem in recorded scope; no duplicate test proposed. A late-context/partial-ambiguity residual is deferred until M01/T03 and earlier maps can be inspected. The literature comparison was completed within scope; appendix and primary evidence coverage were partial. S04 did not run the proposed comparisons or establish readiness for MINI-06.
-
 
 ## S05 — MinIE: logical scope and granularity (CR-02, CR-01/06/07; 2026-11-25)
 
 S05 report (internal), operator and granularity proposal (internal), crosswalk (internal), candidate routing (internal). `RESEARCH_DONE / COMPLETE_SCOPED` for LR09/LR47 and analytical design comparison; primary/frozen evidence remains PARTIAL. MinIE's local-clause criterion is narrower than full-source fidelity: keep source-defined scope, obligations and evidence rather than optimize words or independently admit nested operands. Reuse MINI-04 T02/T04B/M08 and MINI-05 M05/M07 documented findings; group scope remains unresolved. No duplicate contrasts. The modality and negation comparison was deferred until the original maps can show a distinction not covered by earlier tests. S05 did not change the admission rules or establish readiness for MINI-06.
 
-
 ## S06 — MATRES: temporal semantics (CR-04; 2026-11-25)
 
 `RESEARCH_DONE / COMPLETE_SCOPED` for LR19 and the analytical crosswalk; primary/frozen evidence remains PARTIAL. Distinguish comparison of event starts from entire interval precedence, anchorability from actuality, observation and reporting clocks from occurrence/validity, and temporal order from source sequence. Connect to CR-03 vector semantics, CR-05 evaluation, LIT-B/C document relations and grouping, and LIT-D reconstruction fidelity. V03 point-role semantics remain CONTRACT_AMBIGUITY until the exact frozen contract is inspected; no new V-ID or fields. Reuse MINI-04 T02/T04B/M08/state-transition and MINI-05 M02–M07 documented findings in their scope. Residual interval-bound, observation-target and scenario controls DEFER/NOT_RUN until primary maps establish uncovered distinctions; existing M05 gap not duplicated. S06 report (internal), 23-mechanism map (internal), temporal obligations (internal), routing (internal). S06 did not run an experiment, undergo independent review, or establish readiness for MINI-06.
-
 
 ## AM002-LIT-01 S07 — LR01 / CR-09 legal semantics (2026-11-25)
 
 `RESEARCH_DONE / COMPLETE_SCOPED` for selected literature; standalone examples and primary evidence `PARTIAL`. S07 report (internal), semantic crosswalk (internal); legal research plan (internal). LR01 selected sections and Annex F published excerpts for five examples; LR02 abstract only; LR03 not read. Preserve norm vs actual occurrence, rule/operand addresses, authority, jurisdiction, validity, exceptions, priority and competing interpretations. Reuse documented MINI scope; M05 remains the previously recorded GAP_CANDIDATE. Conditional priority-swap contrast `DEFER / NOT_RUN` pending exact frozen contract and evidence deduplication. S07 is scoped planning input to the **existing** CR-09 LEGAL-01–04 sequence; does not start or close LEGAL-01. All LEGAL tasks, MINI-06, AUTOQA-04 and formal validation remain unexecuted by S07; no changed gates or canonical schema. This stage did not assess the operational plans.
 
-
 ## S08 — final scoped literature synthesis and next research (2026-11-25)
 This dated update supersedes prior literature-progress snapshots only. AM002-LIT-01 literature: `RESEARCH_DONE / COMPLETE_SCOPED` (S01–07 and synthesis); S00 and primary-evidence/operational-plan reconciliation remain `PARTIAL`. See synthesis (internal), unified map of 57 analytical groups from 175 original mappings (internal), next research proposal (internal). CR-01/02/03/04/05/06/07/09 findings integrated; CR-08 future. CR-03/LIT-B is `READY_AS_SCOPED_PLANNING_INPUT`, not ready to freeze/run MINI-06. Priorities: (1) M05 specific report-content and operand/group binding, first audit saved projection; (2) time point roles and observation scope, clarify V03 before repeating cases; (3) controlled molecule comparison A atoms/B same atoms+links/C same B plus grouping, no original text in composer. Reuse MINI-04/05 and P5/P5R/P7c before any new case. Targeted LIT-C DisSim/WebNLG not yet read, plus other sources only as needed. Fixed atom/link/evidence sets and equivalent budgets are required for B/C; report coverage, closure, forbidden members, overlap, false merges, C/D and costs separately. The proposed sequence is not a record of tests run. S08 did not run AUTOQA-04, MINI-06, the legal studies, or TS001, and did not change the designs or acceptance rules. S07–08 did not review the working test plans or active task records.
-
 
 ## Real-text continuity through semantic planning
 

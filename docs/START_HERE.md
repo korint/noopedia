@@ -1,6 +1,6 @@
 # Noopedia in plain language
 
-**Reading guide · 30 November 2026.** This is an introduction to the research concept, not a replacement for the detailed design, a runtime API, or a new architectural decision.
+This is a guide to the research, not a software manual. Start with what Noopedia is trying to preserve, then follow a real example before reading the detailed design.
 
 ## Why organize knowledge differently?
 
@@ -16,8 +16,8 @@ Noopedia investigates a different organization: record the meanings and their ev
 | What somebody actually wrote or reported | SAS (source assertion). This is a source occurrence, not proof of truth. |
 | What the statement means in its context | CIN (contextual interpretation); keep uncertainty and alternatives when necessary. |
 | Meaning that can be compared and reused across sources | SPP (normalized proposition); equivalence is scoped and does not erase individual evidence. |
-| A meaningful unit with correctly attached roles and qualifiers | Knowledge atom / addressable expression. Five proposed expression profiles; not a sentence splitter or a single mandatory storage format. |
-| A set of meanings needed to explain a particular question | Knowledge molecule or an equivalent task-specific composition; its members and dependencies are not automatically true. |
+| A meaningful unit with correctly attached roles and qualifiers | A knowledge atom is a unit of meaning, not a sentence fragment. Five frozen reference forms are a starting hypothesis, not a ceiling or a storage format. |
+| A set of meanings needed to explain a particular question | A semantic whole (knowledge molecule) is a question-specific grouping of linked meanings and dependencies, not another atom or independent evidence. |
 
 A semantic vector is a typed relation between addressable units, not an embedding or a proof that a path is valid. An output template chooses what a reader needs. MPOV (multiple points of view) lets one inspect different attributed perspectives without treating them as equally justified. Noo-View and Noo Atlas are exploratory presentation instruments. See the [glossary](reference/GLOSSARY.md).
 
@@ -47,7 +47,7 @@ The mathematical rule is simple: if two admissible situations become indistingui
 
 ## What can I do with this?
 
-Read the [worked example](WORKED_KNOWLEDGE_EXAMPLE.md): an observation, an attributed hypothesis, a derivative report and later withdrawal. It shows what is reusable, why source count is not evidence independence, how two different outputs can be correct, and where a claim must be withheld.
+Read the [worked example](WORKED_KNOWLEDGE_EXAMPLE.md). The teaching case introduces attribution and withdrawal. Then follow real source-authored atoms into a new article and compare that path with an automatic one. The examples show what each path preserved and what it lost.
 
 | If you are interested in… | Read next |
 |---|---|
@@ -59,4 +59,4 @@ Read the [worked example](WORKED_KNOWLEDGE_EXAMPLE.md): an observation, an attri
 
 **Five different statuses matter:** idea/hypothesis; design proposal; experimental implementation; verified scoped finding; explicitly adopted decision. Even an adopted design does not establish a deployed or scientifically validated system. See [documentation scope](DOCUMENTATION_SCOPE.md).
 
-**Evidence boundary:** this repository contains the research documentation, not the ASTRA-R2 companion materials or the full set of historical run artifacts. See the [documentation scope](DOCUMENTATION_SCOPE.md). The full project is needed for runtime work and independent audits of historical runs.
+**What is established?** High preliminary coverage is possible in the studied texts, but automatic formalization can still lose meaning. Complete source-authored inputs did not guarantee complete articles, and grouped formalization showed no aggregate gain in strict retention in the two texts tested. The [research results](RESEARCH_TESTS_AND_RESULTS.md) separate these findings from proposals and unresolved questions.

@@ -18,11 +18,11 @@ Noopedia's [guiding principles](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md#
 
 Atomization, molecular assembly, MPOV, Noo-View, Noo Atlas, and AI-assisted work are research directions—not a fixed definition of Noopedia. The project may also prove fruitful through other implementations and independent research inspired by the concept.
 
-The project proposes a way to study that question; it does not present a completed system.
+Current research asks what survives when a source is interpreted, organized into linked knowledge, and used to write a new article. In bounded studies, an authored representation covered all selected meanings, but neither authored nor automatically extracted inputs yielded complete reconstructed articles. The project is not a finished encyclopedia or reconstruction system.
 
 ## Authors
 
-**Philosophical foundation:** Vernadsky V. I.  
+**Philosophical foundation:** Vernadsky V. I.\
 **Idea:** Koriakin A. N.
 
 ---

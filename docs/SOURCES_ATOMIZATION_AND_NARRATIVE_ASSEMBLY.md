@@ -1,7 +1,14 @@
 # Noopedia — Original Sources, Atomization, and Narrative Assembly
 
-**Source address convention (design candidate).** For exact textual provenance in object-contained atoms, use `[source_id INT, start INT, end INT]` with immutable numbered source texts and half-open UTF-8 byte spans. This locator identifies evidence, not what follows from it.
+**Keep the source; free the meaning from its page order.** The source remains an authored artifact with its own wording, version, sequence and rights. A new article answers a new question from evidence-linked knowledge. It does not reconstruct the source’s wording or become a source of independent corroboration. See the [worked Census example](WORKED_KNOWLEDGE_EXAMPLE.md) and the [composition model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md).
 
+In the experimental automatic route, **B1** identifies and interprets meanings in a captured source; **B2** formalizes them from B1 and the permitted source evidence as typed candidates; a deterministic projection produces the actual structured package; **C** writes from that package. B1 is not a knowledge store and is not shown to the packet-only writer. The authored reference route starts with checked source-grounded structures instead: it can test whether meaning is representable and usable without testing automatic extraction. Grouping B2 work is not the same experiment as grouping C’s article sections. Neither implies a new storage model.
+
+The independence we want is **from a particular exposition**, not from evidence. A writer may move a comparison or organize an answer across several documents, but it must retain the actual comparison roles, qualifiers, attribution and provenance. Distinct documents can supply complementary evidence for a new answer; repetition can also be one report copied twice. Only an evidenced, scoped join licenses combining their roles. Limited lab work and manually bound cross-source prose show that this is viable under those conditions, not that complete, automatic native reconstruction from natural sources has been demonstrated.
+
+**Check the first loss.** Was the source meaning identified, the required role bound and admitted, the binding exposed to the writer, and the claim faithfully expressed? A correct sentence can appear without the relevant binding in its packet; a fully available binding can still be lost in prose. EXP‑26, EXP‑27 and EXP‑28 illustrate different boundaries, not consecutive stages of one run.
+
+**Source address convention (design candidate).** For exact textual provenance in object-contained atoms, use `[source_id INT, start INT, end INT]` with immutable numbered source texts and half-open UTF-8 byte spans. This locator identifies evidence, not what follows from it.
 
 **Document role:** conceptual and architectural foundations for separating source expression, reusable knowledge, and newly composed representations. This document states principles, design boundaries, and research questions; it does not claim that the whole workflow has been implemented or validated.
 
@@ -180,25 +187,9 @@ A request identifies the topic, intended audience, relevant time frame, perspect
 
 ### 7.2. Form context-dependent molecules
 
-**Research boundary (non-normative).** Reuse the CR‑02/08 evidence (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`) when a future cross-source task joins on an exported participant role: preserve the joint binding, evidence and assertion status, and require an identity license in the relevant scope. Track the declared query population apart from retrieved evidence and determined answers. The later lab diagnostic (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_TYPED_COMPOSITION_OWNER_CLOSURE_RU.md#owner-diagnostics`) is owner-reported: disappearance from evidence enumeration is not an inferred negation or a returned `UNKNOWN`. Neither it nor the lab join establishes cross-source synthesis or changes the TS001 protocol.
+Select the roles needed to answer the question, not every nearby mention. Keep jointly required arguments together, along with their scope and evidence. A source comparison can be a semantic whole; placing that comparison beside a different finding is a presentation choice. A reusable molecule can be computed as a view; it need not be a permanent knowledge object. Distinguish purpose-dependent inclusion from strong evidence and from independent corroboration.
 
-Related atoms can be grouped around an event, mechanism, period, explanation, shared subject, argument, or disagreement. A molecule may supply introductory context, a central explanation, a caveat, or historical background. A single atom can participate in different molecules for different outputs. The molecule's weight must not be inferred only from the sum of atom scores.
-
-Molecules are **compositions for a task**, not mandatory new permanent knowledge objects. Their formation should reuse the existing knowledge selection and article-planning paths wherever possible.
-
-**Cross-source transfer limit (non-normative).** The CR‑05/06 closeout (workspace: `research/AM002-REAL-TEXT-DEV/CR05_CR06_SEMANTIC_WHOLE_OWNER_CLOSURE_RU.md`) supports distinguishing an explicit source relation from the same answer derived from bound coordinates. The reported R11 guard is for an incompatible relation and coordinates within one source scope. It cannot be used to erase separately grounded disagreements across sources. A future synthesis must distinguish repeated from complementary assertions, keep each attestation's scope and evidence, and not infer independence from source count or identity of referents. These are questions for readiness assessment, not measured cross-source transfer. TS001 remains `PLANNED / NOT_RUN`.
-
-The separate AM002 cross-source preparation (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_EN.md`) read four individual attestations from three versioned synthetic sources, preserving the exact reprint path and complementary content. Its lab operation derived incompatibility only for matching identity, measure and scope; still expose both reports, attach each basis and keep dependent/unknown origins distinct. No composer, actual perspectives, truth arbitration or TS001 run was involved.
-
-The real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`) uses three exact versions and differently segmented fixed readings (10 draft obligations and 32 units). Source coverage is not their count difference: separate newly warranted clauses (e.g. the Thomas refinements as cited) from split/grouped clauses and context. A task view must retain scope, attributed estimate-vs-state relation and exact separate grounds before any prose. This reconciliation did not itself run an assembly. In [separate RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1), a typed manual lowering survived S1/F1; the INT‑04 candidate preserved 65 citations but not time targets, holders, relation endpoints or provenance in its standalone blocks. A scoped LAB readout reached nine grounded obligations, without gold input or narrative generation. Citation-address correctness is not sufficient for a consumer to preserve joint semantic roles; as-cited Thomas estimates are not original Thomas evidence.
-
-**Prose transfer precedent, RC2.** Quote-free LAB consumer profile (workspace: `research/AM002-REAL-TEXT-DEV/real-cross-source-composition-rc2/PACKAGE_SPEC_RU.md`) retains separate SPP/support/ASS, relation ends, scopes and origin on the exact readback. Both direct Sol articles use the same question and task; B sees no accepted answer, source paragraphs or RC1 readout. P1 checks the source windows and fixed obligations. P2 checks B's exact package and can disagree about a material omission: a field present in the package is still omissible in generation. Reconstructing from manually bound knowledge is not testing automated atomization or planning. [Results and costs](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2).
-
-**What actually survived prose.** [RC2 external reconciliation](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) localizes missing Daly attribution, named Naidu/Thomas method links and D03-specific observation context in realization, not transport. Conversely a source-stated purpose missing in the manual lowering returns in the article; the mechanism is unknown. Source warrant and packet-to-answer fidelity must be read separately. A goal names intended change, not achieved outcome: verify holder, action, target and attribution before any general representation change.
-
-**Materialized consumer views.** RC3 separates authoritative B, a reconstructible audit view, visible semantic bindings, program-resolved source handles, and exact expressions inserted only when permitted. The named and tabular projections keep semantics available without audit; the full hashes and coordinates are not required in prompt text. An exact citation or inverse cannot certify LLM interpretation of a local dictionary. The model stage is not run.
-
-### 7.3. Construct an explanatory plan before prose
+### 7.3. Plan explanatory order where useful
 
 A practical conceptual flow is:
 
@@ -220,7 +211,7 @@ New prose or visual representation with citations
 Semantic, evidential, coverage, rights and publication checks
 ```
 
-In historical technical descriptions, **knowledge selection**, **article obligations**, **fact bundles**, and an **article plan** are already candidate parts of the synthesis flow. This document does not mandate a new planner or an additional synthesis engine. The existing article compiler should be evaluated first.
+This is a conceptual order of responsibilities, not a mandatory sequence of services. A direct writer can use an already selected structured package without a separate plan artifact; the same obligations still apply. Add a planner only if it demonstrably helps with selection, traceability or realization.
 
 ### 7.4. Produce new language without producing new unsupported facts
 
@@ -415,19 +406,15 @@ The ten registered subtests are `TS001.01` (corpus/input integrity), `TS001.02` 
 
 **Research boundary:** These are intended principles and evaluation directions, not a claim of implemented lossless atomization, complete source archiving, universally verified claims, or production-ready narrative generation.
 
-
 ## The knowledge unit and source structure (S02)
 
 **The unit of atomization is a unit of knowledge precisely defined by the source, not a sentence or an arbitrary text fragment.** Knowledge need not inherit the grammatical structure, sentence boundaries or exposition order of the original. One sentence may contain multiple semantic units; one unit may require context and evidence from several sentences, a table or a definition. Keep its source-grounded meaning, necessary operands, conditions, attribution, temporal binding and exact evidence traceable independently of the chosen presentation. Source-defined does not mean universally verified or necessarily unambiguous: where the source does not settle a reading, preserve or hold that uncertainty. Retain original sequence and its meaning-bearing effects as source information, but do not make that sequence an intrinsic order of the knowledge corpus. This clarifies §§4–5, without changing the existing atom model.
 
-
 ## Research note — contextual atomization (S04, proposal only)
 A processing block is not a knowledge unit. Investigate minimal sufficient context by resolving dependencies to earlier/later statements, definitions, table headers and attribution, rather than imposing a universal sentence window. The assertion and its disambiguating spans retain different roles; question framing is not evidence. Preserve source-defined meaning with inline qualifiers or mandatory resolvable references; do not discard unambiguous content merely because another component is unresolved. This is a proposed method, not a change to the extraction or storage contract.
 
-
 ## S08 research synthesis — source-defined units and faithful composition (non-normative)
 Text boundaries do not determine the boundaries of knowledge, but all source-defined semantic obligations must remain supported and interpretable. Claimify context and coverage, MinIE annotations, UMR scope, and [MATRES](https://aclanthology.org/P18-1122/) ordering motivate distinguishing the processing window, the knowledge unit, its evidence span, and its required context. Concision must not delete meaning or promote an embedded clause into an assertion. Preserve unresolved alternatives; do not assume missing time or author content. Matching final strings does not establish faithful internal representation.
-
 
 ## Real-text evidence: compilation and realization are different tests
 

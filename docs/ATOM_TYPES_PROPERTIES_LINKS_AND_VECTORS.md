@@ -1,10 +1,10 @@
 # Noopedia — Atom Types, Properties, Links, and Vectors
 
-> **More extensive follow-up:** [Comprehensive Atom Model — Design Candidate](ATOM_MODEL_COMPREHENSIVE_DESIGN.md) records concrete, still-unapproved choices for object-contained atoms with composite addresses, reciprocal typed vectors, predicate catalog, identity/cardinality, Factory→SAS/CIN/SPP mapping and semantic checks. It does not supersede the evidence boundaries of this initial audit-derived taxonomy.
+A statement form, its predicate and arguments, its evidence, and its presentation do different jobs. This audit-derived taxonomy describes what each can carry, not what the runtime already implements. Start with [the five planes](#1-five-different-planes-must-remain-separate) and [the form baseline](#2-proposed-statement-form-taxonomy).
 
 ## Comparative semantics — research boundary
 
-Context can resolve the meaning of a sentence by referring to several surrounding statements. Distinguish the date of an event, the validity of a state, the duration of its validity, and the time of observation/reporting. Distinguish modality and operator scope from field presence. External models (LegalRuleML, AMR/UMR, MinIE, OWL-Time) provide comparison material; see the [comparative program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md). No new property, vector kind or mandatory form is adopted by this note.
+Context can resolve the meaning of a sentence by referring to several surrounding statements. Distinguish the date of an event, the validity of a state, the duration of its validity, and the time of observation/reporting. Distinguish modality and operator scope from field presence. External models (LegalRuleML, AMR/UMR, MinIE, OWL-Time) provide comparison material, not governing contracts. No new property, vector kind or mandatory form is adopted by this note.
 
 ## Purpose and evidence status
 
@@ -12,9 +12,7 @@ This document proposes a **minimal, explicit logical model of knowledge atoms** 
 
 **Status: initial research specification, not an accepted runtime contract.** A structural proposal in this document is not a claim that a table, field, validator, or operation already exists. Statements about the current implementation are based on the *Atom Model Reconstruction R1* reports and their cited code paths; those source files were not independently rerun as part of preparing this document. The R1 reports state that 49 selected offline factory tests passed; they do **not** establish general correctness of atomization, integrated SAS/CIN/SPP processing, or TS001.
 
-Read alongside [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md), the [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md), and [Knowledge Atoms and Their Structural Model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md), and [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md).
-
-The model is intentionally small at its logical core. A small set of **statement forms** should not be confused with a much larger vocabulary of **predicates**, **semantic operators**, **link kinds**, **data types**, and **presentation projections**.
+Use the smallest semantically sufficient construction for the task, not the fewest records or a fixed quota. Remove duplication only when required distinctions and source dependencies remain recoverable.
 
 ### What R1 actually found
 
@@ -38,20 +36,20 @@ The V5.4 comparison is also a design constraint: its structured-envelope arm C p
 1. **Statement form:** what shape of proposition is being expressed (attribute, relation, event, rule, composition).
 2. **Predicate and argument roles:** which property or relationship is asserted, and which entity/value fills each role.
 3. **Semantic operators and scope:** negation, modality, attribution, time, conditions, quantities, comparators, and uncertainty.
-4. **Evidence and proposition links:** which source version supports what, how interpretations and propositions are connected, and how claims relate to each other.
-5. **Vectors and projections:** coordinates, axes, graph layout, optional machine-learned embeddings, or perspective-specific renderings. These aid location, retrieval, or display; they do not determine truth.
+4. **Evidence and proposition links:** which source version supports what, how interpretations and propositions are connected, and which typed semantic vectors relate scoped claims.
+5. **Coordinates, embeddings and projections:** spatial or temporal values, optional learned retrieval indexes, graph layout, and perspective-specific renderings. These are not semantic vectors; none establishes truth.
 
 A single atom can carry several operators, have multiple source attestations, participate in several link networks, and be projected into many views. None of those necessarily introduces a new statement form.
 
 ## 2. Proposed statement-form taxonomy
 
-The following is a **proposed, finite logical vocabulary**. Forms 1–2 have direct counterparts among factory containers. Form 3 has an entity-template counterpart but not a distinct factory claim type. Forms 4–5 require explicit representation work. All five are provisional.
+These five logical profiles are the frozen AM001 reference and a scientific starting hypothesis, not a closed taxonomy or a decision about runtime record types. The implementation column describes the historical R1 inspection, not the state of AM001 or production. Add or simplify a form only against a distinguishing semantic case; first try the typed predicates, qualifiers and bindings already available.
 
 | ID | Form | Essential meaning | Minimum roles | Existing implementation relation |
 | --- | --- | --- | --- | --- |
 | `ATTRIBUTE` | Basic | Property, measurement, classification, or temporally bounded state | `subject`, `property`, `value` | Approx. factory `template_data`; S1 can hold an attribute-like proposition |
 | `RELATION` | Basic | Relation between independently identified participants | `predicate`, participant roles, direction | Factory `graph_edges` is **binary**; secondary–secondary edges can be demoted; S1 can hold relational propositions |
-| `EVENT` | Basic (proposed) | Occurrence, action, change, or process with an event referent | `event_ref`, `event_type`, `participants`, optional time | `CHRONOS`/`PHENOMENON` are **entity** templates; no distinct claim-level event form was found |
+| `EVENT` | Basic (proposed) | Occurrence, action, change, or process | `event_type` and typed roles; a distinct `event_ref` when reuse or disambiguation requires it; time as warranted | `CHRONOS`/`PHENOMENON` are **entity** templates; no distinct claim-level event form was found |
 | `CONDITIONAL` | Composed (proposed) | A conditional statement without asserting either component occurred | `antecedent`, `consequent`, conditional force/scope | Not structurally implemented; V5.4-C's `modality=conditional` was only a label |
 | `COMPOUND` | Composed (proposed) | A conjunction, disjunction, or other explicit logical composition | `operator`, `component_claim_refs`, scope | No claim-level structured representation found |
 
@@ -175,11 +173,11 @@ In a future implementation, `PROPOSITION_REF` in an `EVENT`, `CONDITIONAL`, or `
 
 ---
 
-**ASTRA-R2 qualification.** The five existing forms are retained as expression profiles, not an exhaustive semantic primitive basis. A typed two-constructor core and binary applicative encoding were equivalent on a limited finite fragment, conditional on signature, role, binding and occurrence preservation. No general expressivity, migration, extraction or learning advantage was demonstrated. Keep the distinction between root assertion and nested expression, instance identity and source-act identity. See [ASTRA-R2 integration](research/astra-r2-review.md).
+**ASTRA-R2 qualification.** The five existing forms are retained as expression profiles, not an exhaustive semantic primitive basis. A typed two-constructor core and binary applicative encoding were equivalent on a limited finite fragment, conditional on signature, role, binding and occurrence preservation. No general expressivity, migration, extraction or learning advantage was demonstrated. Keep the distinction between root assertion and nested expression, instance identity and source-act identity.
 
 ## 3. Logical properties of an atom
 
-**Literal content and use (proposal).** `TEXT` can be exact only with a bound representation; `STRUCTURED_VALUE` is a profiled formal/normalized value, not a byte-preserving claim; `QUANTITY` keeps typed magnitude, unit and uncertainty apart from its source spelling. Bind content/representation/evidence and exactness on the use, not by allocating a new atom or vector type per format. Keep HASH32/HASH64 as optional packed byte guards under the [exact expression profile](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums), not logical atom properties that confer identity.
+**Literal content and use (proposal).** `TEXT` can be exact only with a bound representation; `STRUCTURED_VALUE` is a profiled formal/normalized value, not a byte-preserving claim; `QUANTITY` keeps typed magnitude, unit and uncertainty apart from its source spelling. Bind content/representation/evidence and exactness on the use, not by allocating a new atom or vector type per format. Keep HASH32/HASH64 as optional packed byte guards under the candidate exact expression profile, not logical atom properties that confer identity.
 
 An atom's properties are grouped, not assumed to be one flat database row. The following fields describe a **candidate logical view**. They are not asserted as production keys.
 
@@ -276,7 +274,7 @@ This example does **not** mean the bridge was really 340 metres long, or that `a
 | `If strong wind begins, ...` | Keep condition, intensity, beginning and prediction in scope; do not assert that the condition happened |
 | `Her blouse` following `Mary` | Resolve the possessor only where context supports it; do not invent `CAUSE_TO` from adjacent sentences |
 
-A proposed semantic intermediate representation may need to retain **surface tense/aspect** separately from **event phase**, **time reference**, and **state transition**, alongside original spans and unresolved alternatives. First test whether existing properties and roles already carry each distinction. Candidate `phase`, `tense_form` or `change_of_state` annotations are **not implemented or approved by this paragraph**. See the worked note [Natural Language as Semantic Syntax — English Example](ENGLISH_AS_SEMANTIC_SYNTAX_FOR_ATOMS.md), including how an atom about the analogy itself differs from falsely classifying English as a programming language.
+A proposed semantic intermediate representation may need to retain **surface tense/aspect** separately from **event phase**, **time reference**, and **state transition**, alongside original spans and unresolved alternatives. First test whether existing properties and roles already carry each distinction. Candidate `phase`, `tense_form` or `change_of_state` annotations are **not implemented or approved by this paragraph**. See the worked note the internal *Natural Language as Semantic Syntax — English Example* note, including how an atom about the analogy itself differs from falsely classifying English as a programming language.
 
 ---
 
@@ -378,13 +376,13 @@ A simple *arrow* is insufficient. Every link should identify its domain, endpoin
 
 **R1 does not identify an implemented general-purpose atom vector or embedding contract.** Its confirmed `lat/lon` value type and directed graph endpoints should not be described as an embedding system. Noo-View's sphere or a map does not imply every atom has a permanent three-dimensional position.
 
-The following **candidate vector/projection families** should remain distinct:
+A **semantic vector** is an oriented relation with a declared type, precise endpoints, scope and warrant. Symmetric relations can still be traversed in either direction under the declared policy. Keep semantic vectors distinct from these numerical and presentation families:
 
 | Family | Representation | Purpose | Identity / evidence rule |
 | --- | --- | --- | --- |
 | **Geographic / planetary coordinates** | Point/geometry with frame, body, units, epoch/precision | Location and Noo Atlas rendering | Position belongs to an entity/event or measurement; it must be source-grounded or explicitly computed |
 | **Temporal coordinate / interval** | Date, interval, precision, calendar, time role | History and chronology | Distinguish valid/event/utterance/publication/capture/review times; never float a date to another argument |
-| **Directed graph relation** | Typed edge `from → predicate → to` or event-role graph | Semantic network traversal | Not a numeric vector. Direction and predicate semantics are part of the claim |
+| **Semantic vector** | Typed edge between exact endpoints with named roles, orientation and scope | Semantic navigation or composition | Not a numeric vector; a reverse traversal is not a second assertion |
 | **Semantic embedding** | Numerical vector with model ID, model version, dimension, normalization, target-content digest, creation details | Similarity search, candidate discovery, clustering | **Derived index, not a fact**. Similar embeddings do not prove identical propositions, entailment, independence or truth |
 | **View/layout vector** | Derived 2D/3D coordinates for a chosen visualization/configuration | Noo-View graph, sphere, radial layout | Computed per layout/perspective; never a canonical attribute of the atom |
 | **Perspective projection** | Named viewpoint/selection policy and contextual axes, optionally encoded as coordinates for a given UI | MPOV, time/space/semantic comparisons | Viewpoint is not a world-truth score and does not change source content |
@@ -410,7 +408,7 @@ For Noo Atlas, coordinate reference systems, planetary body, longitude conventio
 
 ### 6.4 Priority research: UMR and semantic vectorization
 
-Investigate UMR's local and document-level graphs as an external reference for constructing typed directed links between Noopedia atoms. Coreference, temporal and modal dependencies should be compared at their correct addressable endpoints, independently of numeric embeddings and visual projections. If embeddings are later studied, keep candidate retrieval and semantic acceptance separate. See [CR-03](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) and the [relation catalog](ATOM_VECTOR_RELATION_CATALOG.md). No graph format or new vector family is adopted by this research priority.
+Investigate UMR's local and document-level graphs as an external reference for constructing typed directed links between Noopedia atoms. Coreference, temporal and modal dependencies should be compared at their correct addressable endpoints, independently of numeric embeddings and visual projections. If embeddings are later studied, keep candidate retrieval and semantic acceptance separate. No graph format or new vector family is adopted by this research priority.
 
 ## 7. Identity, equivalence, multiplicity and updates
 
@@ -438,7 +436,7 @@ Do **not** introduce a new global ID algorithm before reviewing the existing `SE
 
 ---
 
-**Joint meaning and context.** Where questions distinguish participant tuples, source support by event instance, or correlated readings, independently correct fields are insufficient. Preserve the joint assignment and test its recovery. V21 equivalence does not imply substitution in quotations, attributed belief or a different policy. A nested occurrence needs the applicable version, role path and binding environment; semantic caches must use the context relevant to their result. See [observation determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy) and [ASTRA-R2 integration](research/astra-r2-review.md).
+**Joint meaning and context.** Where questions distinguish participant tuples, source support by event instance, or correlated readings, independently correct fields are insufficient. Preserve the joint assignment and test its recovery. V21 equivalence does not imply substitution in quotations, attributed belief or a different policy. A nested occurrence needs the applicable version, role path and binding environment; semantic caches must use the context relevant to their result. See the internal ASTRA-R2 observation determinacy notes.
 
 ## 8. Mapping the design to existing software
 
@@ -488,7 +486,7 @@ The following **proposed design review gates** are not a request to run new LLM 
 
 | Decision | Proposed initial rule | Still needs design approval |
 | --- | --- | --- |
-| Atom forms | Adopt five logical **research categories**, retaining 3 primary + 2 composed | Whether EVENT or CONDITIONAL need their own runtime record types |
+| Atom forms | Use the five AM001 reference profiles as a testable baseline | Whether a distinguishing case warrants changing the vocabulary or choosing a different runtime encoding |
 | Unmapped claims | Preserve as candidates with evidence, do not treat as a final atom type | How and when to promote them to structured representations |
 | Properties | Explicitly inventory meaning-bearing operators, especially time/units/modality/attribution | Minimal safe contract and schema mapping |
 | Predicate registry | Add a candidate registry and declared role/direction rules; do not prematurely close extraction | Canonical identifiers and reviewed equivalences |
@@ -517,7 +515,7 @@ This proposal is grounded in the supplied *Atom Model Reconstruction R1* materia
 
 The R1 author inspected historical Factory extraction and gate definitions, S1 prototype schema and storage logic, INT-04 update logic, and frozen V5.4/V5.5 artifacts. Neither the R1 report nor this documentation includes the implementation files. Implementation assertions here are attributed to R1, not presented as a new source-code verification.
 
-The research proposal should evolve when actual counterexamples, new sources, and independent evaluation justify changes. Its categories are tools for preserving and examining meaning, not an ontological assertion that all human knowledge can be exhaustively reduced to exactly five kinds.
+An addition must preserve a contrast that the baseline and its roles, operators and dependencies cannot express. A simplification must preserve those contrasts, including source warrant, with less machinery. Neither changes the frozen AM001 reference.
 
 ## Research note — UMR graph nodes and Noopedia assertions (S01)
 
@@ -525,13 +523,11 @@ The research proposal should evolve when actual counterexamples, new sources, an
 
 This is an analytical mapping to the existing five forms, roles, qualifiers and object-contained addressing, not a new schema or verified implementation. S01 report and limitations (internal).
 
-
 ## S05 research note — semantic minimality and annotation scope (2026-11-25)
 
 LR09 MinIE distinguishes compact surface triples from semantic annotations. For Noopedia, lexical deletion and relocation of meaning are different operations: preserve the exact operand and scope of negation, modality, attribution, quantity and time/phase. A short entailed projection may omit a source obligation and cannot replace the source-defined unit. Local negative polarity and a quantifier field alone do not distinguish `NOT(ALL(...))` from `ALL(NOT(...))`. Use existing five forms and documented role/qualifier/expression carriers first; a required context link does not by itself bind an operator to its operand. MinIE does not solve general scope or nested representations; its annotation types are not new Noopedia fields. operator and granularity proposal (internal), crosswalk (internal). Research only, DOC_ONLY; frozen contract unverified; no new form, V-ID, property, gate or execution.
 
-
 ## S08 research synthesis — semantic granularity and address roles (non-normative)
 Minimality concerns semantic sufficiency, not word count. LR14/36 node/edge vs atom distinction, LR05 context sufficiency and LR09 annotation limits support treating predicates, participants, operand addresses, qualifiers and references separately. Event identity does not entail claim equivalence. Typed graph vectors are not embeddings; a numeric index can propose candidates, not truth, causal or identity evidence. Preserve scoped negation/modality and source-defined obligations even when represented through necessary dependencies. Unified crosswalk (internal). No new property, atom form or vector adopted.
 
-The [AUTONOMOUS contrasts](RESEARCH_TESTS_AND_RESULTS.md#am002-autonomous-r1r7) distinguish zero L on defective automatic R1 records from 5/6 typed links on a valid fixed R2 roster. R5 showed that source-supported text or a joint gloss is not an address for a valid endpoint. R6 rejected two original proposals from the derived RT02 graph while retaining the originally proposed joint V13. Structural filtering is not semantic grading, and the result does not speak to numerical embedding quality.
+The the AUTONOMOUS DEV contrasts distinguish zero L on defective automatic R1 records from 5/6 typed links on a valid fixed R2 roster. R5 showed that source-supported text or a joint gloss is not an address for a valid endpoint. R6 rejected two original proposals from the derived RT02 graph while retaining the originally proposed joint V13. Structural filtering is not semantic grading, and the result does not speak to numerical embedding quality.

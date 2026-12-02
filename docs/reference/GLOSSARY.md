@@ -7,9 +7,11 @@ This glossary explains terms used in the current concept, research, and design d
 | Term | Meaning and boundary |
 | --- | --- |
 | **Knowledge atom** | A unit of source-grounded meaning defined by what the source expresses, not by a sentence boundary. An embedded expression may need to be addressable without being asserted or admitted on its own. See the [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md). |
-| **SAS — source assertion** | An occurrence of a statement in a specific source and the evidence locating it. The same surface string in another context need not express the same assertion. |
+| **SAS — source assertion** | A statement as made in a specific source, linked to the evidence that locates it. The locator is not the assertion, and the same wording in another context need not express the same assertion. |
 | **CIN — contextual interpretation** | A reading of a source assertion that resolves, or explicitly leaves unresolved, referents, roles, attribution, modality, scope, and time. |
 | **SPP — normalized proposition** | A normalized, source-grounded meaning that can be compared and reused. Normalization is not independent confirmation or admission as fact. |
+| **Minimally sufficient representation** | Keep the fewest units, roles and links that preserve the required supported distinctions and dependencies. Fewer fields are not an improvement if they conflate different answers; more fields are not an improvement if they repeat one meaning. |
+| **Baseline form** | `ATTRIBUTE`, `RELATION`, `EVENT`, `CONDITIONAL`, or `COMPOUND` in the frozen AM001 reference. The set is a research hypothesis, not a limit or a required physical schema. |
 | **Evidence anchor** | A locator in an identified source representation and version. Exact quote identity checks the anchor; it does not show that the evidence entails the claim. Coordinate units are part of the locator convention. See the [source registry proposal](../SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md). |
 | **Source support** | Evidence that a source expresses a given meaning. Distinct from reliability, independent corroboration, and truth in the world. |
 | **Source independence** | Independence of origin for the claim and scope under study. Different documents, URLs or source IDs do not certify independent origins; unknown does not mean dependent. See [Source Independence](../research/source-independence.md). |
@@ -26,7 +28,7 @@ This glossary explains terms used in the current concept, research, and design d
 | --- | --- |
 | **Predicate and semantic role** | A predicate expresses the relation, state, or event being described. Roles specify what the participants or expressions contribute to that predicate. A role is not a claim about independent evidential status. |
 | **Semantic vector** | A directed, typed relation with endpoints and scope, not a numerical embedding. Reciprocal representations of one edge are not independent evidence. See the [candidate relation catalog](../ATOM_VECTOR_RELATION_CATALOG.md). |
-| **Molecule** | A purpose-dependent composition of atoms and their justified dependencies, proposed as an assembly unit. Membership is not a new asserted fact, and overlaps are possible. See the [composition model](../KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md). |
+| **Molecule (semantic whole)** | A purpose-dependent grouping of linked meanings and their required dependencies. Membership may overlap; sharing or copying a member does not make a new assertion or another evidence source. See the [composition model](../KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md). |
 | **Entity template** | A schema or set of applicable questions about an entity class. Applicability does not supply an answer. |
 | **Output template** | A policy for selecting, grouping, ordering, or rendering knowledge for a purpose. It does not change the meaning or evidential status of an atom. See [Ranking and Assembly](../TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md). |
 | **MPOV — multiple points of view** | Situated projections over shared, evidence-linked knowledge. Their coexistence does not imply equal justification. Alternative readings of one source are not automatically different attributed perspectives. See [Multiple Perspectives](../MPOV_MULTIPLE_PERSPECTIVES.md). |

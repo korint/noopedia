@@ -37,6 +37,12 @@ Established, for this one frozen paragraph: a stage-by-stage measurement of wher
 
 Not established: general semantic completeness for other text, production safety, cross-source independence, or any whole-corpus recall. The honest summary is: on one paragraph, the raw layer keeps roughly three quarters of core obligations and one fifth of full obligations, and the later stages improve gating safety, not raw recall.
 
+## Coverage is a stage-specific measure
+
+[EXP-24–28](../RESEARCH_TESTS_AND_RESULTS.md#am002-exp24-exp28) use different sources and do not rescore D14–D17. In EXP-24, B1 identified **53/54** source obligations in full. The formal B1→B2 readout was **30 preserved, 14 partial, 9 lost, 1 distorted**. With the same B1 in EXP-25, a better strict packet count (**17→20/54**) did not raise strict article retention (**15→15/54**). The authored **33/33** in EXP-26 is a separate documentary-availability measure, not automatic recall; the source basis for X and Y is the same, but the carrier was authored independently of B1.
+
+For each obligation, record source coverage, the first loss during formalization or projection, actual packet availability, and article realization separately. EXP-28 shows why: source-only `FULL` judgments rose **20→23/28** while strict packet retention stayed **20→20/28** and strict article retention stayed **18→18/28**. Correct phrasing that cannot be grounded in the packet does not repair the missing stage. Keep the per-source changes visible; equal totals are not equivalent behavior.
+
 ## Related coverage distinction (CR‑02/08; not a D14–D17 result)
 
 The post-freeze owner diagnostic (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_TYPED_COMPOSITION_OWNER_CLOSURE_RU.md#owner-diagnostics`) concerns one lab join, not semantic recall. It separates the target query population, the subset with available evidence at this interface, and the subset with determinate answers. When completeness was removed, a scoped no-match became `UNKNOWN_COVERAGE`; removing the only evidence record for one target also removed that target from enumeration. A projected positive-only table can be narrower still. Measure answer/coverage semantics against a declared domain, not only returned rows; treat missing, unknown, determinate no-match and inaccessible as distinct. These owner-reported observations neither modify the original typed controls nor change any D14–D17 denominator.

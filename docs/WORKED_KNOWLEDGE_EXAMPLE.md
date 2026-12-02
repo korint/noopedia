@@ -1,6 +1,58 @@
-# A worked Noopedia example: a reservoir, an observation and an explanation
+# A worked Noopedia example: who contributed to public pensions?
 
-**Teaching example — invented material, not a real source, experiment, schema, or test result.** It illustrates the distinctions in the [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [source registry](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md), [composition model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) and [ASTRA-R2 review](research/astra-r2-review.md). Identifiers are pedagogical labels only.
+**The question:** In the Census Bureau’s 2024 breakdown, who contributed what share of which total? This example follows one answer from a published source to a new article. It compares three scoped research runs, not three stages of one run.
+
+## 1. Read the source and identify the meaning
+
+**Published source:** U.S. Census Bureau, [*Census Bureau Releases 2024 Annual Survey of Public Pensions*](https://www.census.gov/newsroom/press-releases/2025/2024-annual-survey-public-pensions.html), tip sheet CB25-TPS.39, issued May 29, 2025; revision with footer “Page Last Revised - July 7, 2026,” captured December 2, 2026 (UTC). The locus is the contributions bullet under **Highlights**. This is the tip sheet, not the underlying survey. The live URL can change.
+
+**Paraphrase of the source:** Of the $305.79 billion invested in state and local government retirement plans in 2024, employees contributed 24.2% and the government contributed 75.8% on employees’ behalf. The bullet carries the literal note “(Updated 7.6.26)”. The reporting year, the page revision date and the local printed note are different things. The amount is not a total for all pension assets or for benefit payments.
+
+The source assertion records *where the Bureau says it*. The interpretation identifies *what is being reported*: two contributors, two shares of **one** total, a beneficiary role distinct from the payer, and a reporting scope. The structured candidates make those bindings inspectable rather than leaving the reader to infer them from adjacent numbers.
+
+<a id="actual-exp26"></a>
+
+## 2. Bind the roles in atoms — EXP‑26 authored reference (REF)
+
+| Actual record, shortened for reading | Meaning and required link |
+| --- | --- |
+| `contribution_total` · attribute | $305.79 billion of total contributions invested; state and local government retirement plans, 2024. |
+| `employee_contribution_share` · relation | Contributor = employees; share = 24.2%; `whole` → **that total**. |
+| `government_contribution_share` · relation | Contributor = government; share = 75.8%; `on_behalf_of` = employees; `whole` → **the same total**. |
+| `contribution_breakdown` · compound | `AND` of the two addressed share relations. It adds no time order or inference of additional payers. |
+| `breakdown_editorial_notation` · attribute | Printed note as a literal, attached to the breakdown. It is not a normalized event date. |
+
+A flat list of three numbers and two names cannot answer which total the shares divide or who paid on whose behalf. These links can; no new atom form or separate molecule row is needed. The authored reference was checked against the exact captured source before generation. Both ways of presenting it to the writer realized the breakdown. The endpoint-resolved article nevertheless expanded the literal note to “July 6, 2026,” which the exact packet did not warrant. Across the two source documents, 33/33 scoped meanings were available in the authored inputs; only 27/33 and 28/33 were fully realized in the respective articles. Authored coverage was not complete reconstruction.
+
+<a id="actual-exp27"></a>
+
+## 3. Use the semantic whole in a new article — EXP‑27 LOCAL
+
+EXP‑27 reused the authored basis; its global input was byte-identical to EXP‑26 DIRECT. The LOCAL **Assets and Contributions** portion (`y3`) presented the two linked share relations and their exact total, the compound and its note, alongside a **separate** asset comparison. The breakdown is meaningful because of its role links; putting it next to the asset comparison is an editorial choice, not another semantic link. The writer received the structured portion, not the tip-sheet prose. A deterministic assembly copied the local fragments under neutral headings without rewriting them.
+
+**Generated article excerpt (EXP‑27 LOCAL; not Census wording):**
+
+> This total is composed of two distinct shares: employees contributed 24.2 percent of the total, while the government contributed 75.8 percent on behalf of employees [whole__contribution_breakdown].
+
+The preceding generated sentence supplies the $305.79 billion total and the paragraph retains the literal update note. This was a real but **partial** article reconstruction: elsewhere the local article described the printed bulletin number as a generic document identifier, and did not explicitly give the 2024 observation time for the national pension headline. The Census article fully realized 16 of 19 scoped source obligations; no additional loss was detected when the local fragments were copied into the article. That is not evidence that arbitrary rewriting or deduplication would be safe.
+
+<a id="actual-exp28"></a>
+
+## 4. Contrast a separate automatic route — EXP‑28 B1/B2
+
+On the **same captured tip sheet**, EXP‑28 reused a separately obtained automatic B1 reading and varied **B2 formalization**: one whole-document task (GLOBAL) versus grouped meaning tasks (LOCAL), each with the full source and the same B1. One C writer per arm received its actual projected packet, with neither source prose nor B1. These were **not** the authored records or the local article assembly above.
+
+- **GLOBAL:** Raw B2 stated both shares with a common denominator; the two carrying records were refused during projection. The article did not deliver the breakdown.
+- **LOCAL:** The packet exposed the total and the separate shares and payer roles, but neither share had a verified link to that exact denominator. The article nevertheless put them over the source-correct total. That is correct against the source, not evidence that the binding came through the packet.
+
+Across the Census and a separate USDA case, source-correct full obligations in the articles went from 20 to 23 of 28, while strictly preserved through all stages and correctly realized stayed at **18 of 28**. The cases moved in opposite directions on that strict measure. Grouping B2 may change where a binding survives; it is not a demonstrated general improvement, a new knowledge form, or proof of end-to-end native reconstruction.
+
+For the design distinction, see [Knowledge Molecules and the Composition Model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) and [Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md).
+
+<details>
+<summary>Optional teaching example: a reservoir, an observation and an explanation</summary>
+
+**Teaching example — invented material, not a real source, experiment, schema, or test result.** The teaching example illustrates the distinctions in the [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [source registry](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md), [composition model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) and [ASTRA-R2 review](research/astra-r2-review.md). Identifiers are pedagogical labels only.
 
 ## 1. Begin with the sources, not a supposed fact
 
@@ -77,3 +129,5 @@ A historical output can be reproduced from its pinned earlier slice and policy. 
 If a generated article says “120 ± 4 cm”, locate the first stage containing that wrong pairing. If the pairing is already wrong in the input, perfect transfer is still a source-relative failure. If the input contains the correct pairing and the article changes it, it is a realization failure. If the intended role is not exposed to the consumer, mark the availability boundary separately. An absent input item guessed correctly in prose is not proof of successful reconstruction.
 
 **Try a counterexample:** replace the explicit S2 dependence with an unknown relationship, or make the date an uncertain alternative. The correct answer may become UNKNOWN rather than zero, false, or a confident date. This is not a failure of a truthful reader. [Follow-up research and test design](research/astra-r2-followup-tests.md).
+
+</details>
