@@ -33,7 +33,7 @@ External literature informs candidate mechanisms and experimental design. It doe
 
 - **The model is open to revision.** AM001's five forms are a frozen reference hypothesis. Add a form only for a demonstrated semantic distinction the existing ones cannot carry; simplify when a smaller representation retains the required answers, dependencies, and evidence. Test fixtures do not define new implemented record types.
 - **TS001 has not run.** A registered test and a result template are not outcome evidence.
-- **SAS / CIN / SPP** terminology concerns source assertion, contextual interpretation, and normalized proposition respectively. Naming in documents does not establish current code identifiers, database column names, or migrations.
+- Use **SAS** for source assertion, **CIN** for contextual interpretation, and **SPP** for normalized proposition. Refer to the native `ass` record only when explaining how a SAS is anchored in storage. Keep literal identifiers in archived evidence unchanged; documentation terminology does not rename tables or imply a migration.
 - **Source support is not world verification.** A source can faithfully contain an incorrect claim.
 - **MPOV is a contextual projection**, not a license to treat unfounded claims as established truth.
 - **A history of understanding is different from a change log.** It concerns how human beliefs, interpretations, and explanations of a subject changed, based on attributable evidence.

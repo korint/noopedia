@@ -320,7 +320,7 @@ The word *link* is ambiguous. A source citation, a world relation, a logical rel
 | `source_reference` / `document_link` / `candidate` / `resolution` / `quote_match` | S1 source registry | Citation and document relationships, including potentially dependent sources |
 | `selection → obligation → output_binding` | S1 output path | How a generated statement is bound to a selected proposition and particular attestation |
 
-The runtime table uses `ass` / historical `ASS`; public terminology uses **SAS**. This is an editorial correspondence, **not** evidence that the schema was renamed.
+**SAS** means source assertion. The existing runtime table `ass` stores its anchor; the documented term does not rename the table.
 
 ### 5.2 Links between normalized propositions
 

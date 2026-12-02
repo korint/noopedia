@@ -227,7 +227,7 @@ Permissions also apply to traversal: a public object must not disclose a hidden 
 
 ## 8. Factory and the SAS/CIN/SPP line
 
-The R1 investigation found a Factory line with `template_data`, `graph_edges` and `unmapped_claims`, and a **separate** semantic-core line with historical `ASS` (called **SAS** in public documentation), `CIN`, `SPP` and support/decision records. They must not be assumed integrated merely because this design connects them conceptually.
+The R1 investigation found a Factory line with `template_data`, `graph_edges` and `unmapped_claims`, and a **separate** semantic-core line with **SAS** anchored by native `ass` records, `CIN`, `SPP` and support/decision records. They must not be assumed integrated merely because this design connects them conceptually.
 
 A *proposed* loss-aware adapter:
 
@@ -245,7 +245,7 @@ matched reciprocal vectors and optional derived navigation indexes
 computed molecule / article / Noo-View / Noo Atlas
 ```
 
-Rules: do not discard `unmapped_claims`; do not silently convert string similarity into SPP equality; do not confuse source support with world truth; preserve old `ASS` identifiers if frozen software uses them. A candidate atom may refer to several source paths and SPP interpretations, but those mappings are **semantic/evidential crosswalks**, not required global SQL atom records. Existing SPP content-addressing is distinct from the local physical address.
+Rules: do not discard `unmapped_claims`; do not silently convert string similarity into SPP equality; do not confuse source support with world truth; preserve existing source assertion identifiers in frozen software. A candidate atom may refer to several source paths and SPP interpretations, but those mappings are **semantic/evidential crosswalks**, not required global SQL atom records. Existing SPP content-addressing is distinct from the local physical address.
 
 **Document–object reverse vectors.** In addition to its local `(object_id, atom_id)` address, an atom may hold `evidence: [[source_id, start, end], ...]` references to immutable canonical source texts. Resolving `source_id → document_id` associates the object with its source document. The **document record holds a stored reverse vector to that `object_id`**, **not** to each atom. The optional link role distinguishes `MENTIONS` from `PROVIDES_EVIDENCE`. This is a bidirectional navigation scheme with different detail on the two sides; it is **not** a duplicate atom-to-atom inverse. See [Source Registry and Text-Span References](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md).
 

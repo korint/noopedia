@@ -1,6 +1,6 @@
 # Noopedia — Source Registry and Compact Text-Span References
 
-**Status:** Initial design candidate for review and testing; not an implemented canonical object-JSON field. This proposal reuses, rather than replaces, the existing SAS (`ASS` in runtime) / CIN / SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
+**Status:** Initial design candidate for review and testing; not an implemented canonical object-JSON field. This proposal reuses, rather than replaces, the existing SAS / CIN / SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
 
 ## 1. Purpose
 
@@ -55,9 +55,11 @@ The registry may be implemented as existing source/document records, a file-back
 
 <a id="3-offset-semantics-one-normative-convention"></a>
 
-## 3. Offset semantics: byte-locator design versus pinned SAS/ASS profile
+<a id="3-offset-semantics-byte-locator-design-versus-pinned-sasass-profile"></a>
 
-For the proposed byte-indexed text profile, use the following rules; they do not change the executable INT‑03 S1/F1 SRC/ASS profile (zero-based Unicode code points, half-open, UTF‑8 quote digest). A non-text selector names a different typed target; an adapter must identify representation and unit, not silently reinterpret three integers.
+## 3. Offset semantics: byte-locator design versus pinned SAS profile
+
+For the proposed byte-indexed text profile, use the following rules; they do not change the executable INT‑03 S1/F1 profile linking SRC to a SAS anchor (zero-based Unicode code points, half-open, UTF‑8 quote digest). A non-text selector names a different typed target; an adapter must identify representation and unit, not silently reinterpret three integers.
 
 1. Use **zero-based offsets** over the **uncompressed bytes** of the immutable canonical UTF-8 text selected by `source_id`, regardless of how the text is physically compressed or archived.
 2. `start` is **inclusive**, `end` is **exclusive**: cited bytes are `text_bytes[start:end]`.
@@ -76,7 +78,7 @@ For PDF/scanned or audiovisual works, do not apply this triple directly to raw b
 
 An original-locus selector and the interpretation of that locus are different contracts. For nontext sources retain the needed version, role, scale, unit and legend dependencies or an auditable reverse map; first test existing mechanisms on authorized original carriers. [T7 proposed comparison](research/astra-r2-followup-tests.md).
 
-An occurrence may resolve through SAS/ASS to DOC/VER, pinned encoding/representation, typed selector, holder and rights without copying URL or full hashes on each use. Materialized short bytes are verified against authority, optionally screened with a [compact 4/8-byte guard](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums). For a disjoint quote retain ordered loci and per-piece evidence; separators are editorial. Half-open START/END and START+LENGTH are equivalent only in the same representation/unit with checked bounds; do not duplicate authoritative coordinates.
+An occurrence may resolve through the SAS anchor to DOC/VER, pinned encoding/representation, typed selector, holder and rights without copying URL or full hashes on each use. Materialized short bytes are verified against authority, optionally screened with a [compact 4/8-byte guard](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums). For a disjoint quote retain ordered loci and per-piece evidence; separators are editorial. Half-open START/END and START+LENGTH are equivalent only in the same representation/unit with checked bounds; do not duplicate authoritative coordinates.
 
 One atom may depend on several passages in one source, on passages from different sources, or on context outside the shortest quoted span. Accordingly, `evidence` is an array of triples; preserve the original order of the anchors only for reproducible capture, not as the order in which the knowledge must be narrated.
 
@@ -133,7 +135,7 @@ For the smallest storage representation, a document may keep a unique sorted `ob
 - A source anchor is **not copied into a second object** and does not create a new atom.
 - This **document → object** reverse vector is a real navigational cross-link. It is **not** an atom-to-atom `CAUSE_TO`/`CAUSED_BY` vector, so it does not require a mirrored per-atom half-link in the document.
 - An object-to-document route is resolved through its atoms' source spans (and through any explicit object-level document association, if supported). The reverse endpoint is only `object_id`; atom-level inspection happens **after** loading that object's compressed JSON.
-- Existing S1 records have `ASS(rep, start, end, quote_digest, ...)`, documented in R1. A proposed adapter resolves S1 `rep` to immutable `source_id` and then `document_id`, retaining SAS/CIN/SPP support/decision semantics and avoiding redundant SHA-256 digests in every atom.
+- The existing S1 `ass` record anchors a SAS and carries `rep`, `start`, `end` and `quote_digest`, as documented in R1. A proposed adapter resolves S1 `rep` to immutable `source_id` and then `document_id`, retaining SAS/CIN/SPP support/decision semantics and avoiding redundant SHA-256 digests in every atom.
 - Source/document reverse links form a **different relation family** from atom-to-atom semantic vectors. A reverse object link never counts as a second independent witness or as evidence for `CAUSE_TO`.
 
 ### 5.3 Maintaining and repairing the reverse vectors

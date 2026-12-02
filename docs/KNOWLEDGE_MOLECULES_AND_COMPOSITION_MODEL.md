@@ -11,7 +11,7 @@ A **semantic whole** is meaning that must be understood together for a stated qu
 | B2 formalization | Converts meanings and source evidence to structured candidates. EXP‑28 varied the grouping of this work, not the unit of knowledge or the article-writing procedure. |
 | C realization | Uses available structured knowledge to write a new article. EXP‑27 compared a full-packet article with local composition over the authored graph and a conservative merge; it did not vary B2 or storage. |
 
-A semantic dependency determines what must stay bound. A section boundary, preferred reading order or primary editorial owner determines what goes where. Editorial choices can change with the audience; semantic roles, scope and provenance may not change with them. A local section can reuse a needed endpoint from another section without asserting a new relationship or adding independent evidence.
+A semantic dependency determines what must stay bound. Section boundaries, reading order and the choice of a primary section determine where material appears. Editorial choices can change with the audience; semantic roles, scope and provenance may not change with them. A local section can reuse a needed endpoint from another section without asserting a new relationship or adding independent evidence.
 
 <a id="exp27-narrative-wholes"></a>
 
@@ -19,7 +19,7 @@ A semantic dependency determines what must stay bound. A section boundary, prefe
 
 **Status:** conceptual model and design candidates; scoped experimental results are evidence for the specific operations tested, not adoption or validation of a general implementation. The numbered sections below are a design reference, not a second introductory reading.\
 **Scope:** conceptual semantics; molecular assembly; atom, object, event, source, and presentation relationships; reproducibility; possible storage; validation requirements.\
-**Terminology:** `SAS` means *source assertion* in the documentation; historical code may still say `ASS`/`ass`.\
+**SAS** means *source assertion*. The native `ass` record anchors it to a particular source occurrence.\
 **Physical storage and links:** [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md) · [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md).\
 **Related documents:** [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Template-Driven Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md), [Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md).
 

@@ -1,6 +1,6 @@
 # ASTRA-R2 follow-up — actionable research and test proposals
 
-**30 November 2026 · proposal / NOT_RUN.** This is a planning supplement to the [standing comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up), not a new run, authorization, accepted schema, or replacement for any historical outcome. The identifiers T1–T10 below are local planning labels, not registered experiment IDs. Reconcile against current repository evidence and owner mandates before registering any execution. The original recommended studies (workspace: `research/ASTRA-R2/RECOMMENDED_RESEARCH.md`) and open questions (workspace: `research/ASTRA-R2/OPEN_SCIENTIFIC_QUESTIONS.md`) remain unchanged.
+**30 November 2026 · proposal / NOT_RUN.** This is a planning supplement to the [standing comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up), not a new run, authorization, accepted schema, or replacement for any historical outcome. The identifiers T1–T10 below are local planning labels, not registered experiment IDs. Reconcile against current repository evidence and documented approvals before registering a run. The original recommended studies (workspace: `research/ASTRA-R2/RECOMMENDED_RESEARCH.md`) and open questions (workspace: `research/ASTRA-R2/OPEN_SCIENTIFIC_QUESTIONS.md`) remain unchanged.
 
 ## 1. Adopt the principle; test the mechanism
 
@@ -18,12 +18,12 @@ R2 provides formal criteria and scoped experiments. The table separates immediat
 
 ## 2. Prioritized residuals, not duplicate research
 
-P0 = foundation; P1 = architecture/evidence; P2 = efficiency or expanded applicability. These are editorial priorities for owner consideration, not a scheduling mandate. Start with T1–T3; T4 may be prepared independently. T5–T10 should reuse successful existing components and explicit negative outcomes.
+P0 = foundation; P1 = architecture/evidence; P2 = efficiency or expanded applicability. These priorities are proposals, not an approved schedule. Start with T1–T3; T4 may be prepared independently. T5–T10 should reuse successful existing components and explicit negative outcomes.
 
 | Case | Route / priority | Closest recorded evidence and residual |
 |---|---|---|
 | T1 Observation contract and first-loss attribution | CR-01/02/06/07/08/10 · P0 | [M05, EXP-02 and D14–17](../RESEARCH_TESTS_AND_RESULTS.md), [RC3 model R1](../RESEARCH_TESTS_AND_RESULTS.md#am002-rc3-model-r1): distinguish source warrant, carrier/readout and realized answer; predeclare questions independently of output. |
-| T2 Independent context/ambiguity exchange | CR-02/08; CR-06/07 · P0 | H1/H2; [R10, R13](../RESEARCH_TESTS_AND_RESULTS.md), H-S/B remains NOT_MEASURED. R13-B full repeat is explicitly excluded by historical owner closeout. No reopening: propose a distinct smaller residual only if independence and intake can be demonstrated. |
+| T2 Independent context/ambiguity exchange | CR-02/08; CR-06/07 · P0 | H1/H2; [R10, R13](../RESEARCH_TESTS_AND_RESULTS.md), H-S/B remains NOT_MEASURED. R13-B full repeat is explicitly excluded by the recorded closeout decision. No reopening: propose a distinct smaller residual only if independence and intake can be demonstrated. |
 | T3 Grouped grounds, origin and withdrawal | CR-05/07/08/11 · P0 | H3; [source independence](source-independence.md), EXP-05 historical/current proof and authority observations. Residual: query-specific sufficient sets and actual-method distinction across retraction. |
 | T4 Role addressing, edits and consumer availability | CR-02/07/08/13 · P0 | [CR13-R1](../RESEARCH_TESTS_AND_RESULTS.md#am002-cr13-r1), [post-CR13](../RESEARCH_TESTS_AND_RESULTS.md#post-cr13-addressed-bindings), EXP-03/04/05. Reuse typed native/lab paths; no third typed join or broad rerun. Residual: old occurrence resolution and post-edit semantics. |
 | T5 Five profiles versus a typed core | CR-02/03/08 · P1 | A5/B2/C1 R2 bounded equivalence, AM001 frozen forms. Extend only the uncovered signature; no migration or sixth form. |
@@ -120,4 +120,4 @@ Use a matched-case DEV set to discover defects and an unseen HOLDOUT to assess t
 
 Use the smallest comparison that distinguishes alternatives. Hard deterministic controls (role swap, capture, invalid reference, explicitly unsupported inference, stale/changed version, and legitimate UNKNOWN when applicable) must have their expected outcomes recorded; any unexpected result falsifies the corresponding scoped unconditional claim or blocks that conclusion. Report all mismatches and coverage; do not use aggregate accuracy to hide a critical unsafe positive. Human/LLM studies need their own preregistered sampling and uncertainty plan; do not assign a universal pass percentage here. No new experiment executed by this editorial revision.
 
-Decision sequence: **reuse an existing result → document an unambiguous reading → implement/test a minimal consumer improvement in the allowed lab → consider a model extension only for a remaining demonstrated gap**. Preserve historical negatives and scope. The results registry receives outcomes only after actual execution with evidence; the programme records residuals and the authority document records any later decision. Owner mandates and frozen contracts take precedence.
+Decision sequence: **reuse an existing result → document an unambiguous reading → implement/test a minimal consumer improvement in the allowed lab → consider a model extension only for a remaining demonstrated gap**. Preserve historical negatives and scope. The results registry receives outcomes only after actual execution with evidence; the programme records residuals and the authority document records any later decision. Documented approvals and frozen contracts take precedence.

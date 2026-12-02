@@ -25,11 +25,11 @@ These choices are scoped to this candidate. First ask what changes the meaning o
 
 ### 0.1 Evidence and scope
 
-**Post-CR13 DEV boundary:** an admitted typed SPP/ASS support path in S3 can be inspected natively; a role-shaped value in `semantic.qualifiers` is not a typed edge to an action instance. It may be carried even when dangling. Distinguish addresses for source-scoped propositions, inferred event identity, structural admissibility and availability of the joint semantic binding. No schema or canonical vocabulary change follows.
+**Post-CR13 DEV boundary:** an admitted typed SPP/SAS support path in S3 can be inspected natively; a role-shaped value in `semantic.qualifiers` is not a typed edge to an action instance. It may be carried even when dangling. Distinguish addresses for source-scoped propositions, inferred event identity, structural admissibility and availability of the joint semantic binding. No schema or canonical vocabulary change follows.
 
 The supplied *Atom Model Reconstruction R1* consists of `01_IMPLEMENTATION_MAP.md`, `02_ATOM_PROPERTIES_INVENTORY.md`, `03_V54C_COMPARISON.md`, `04_INITIAL_ATOM_TYPOLOGY.md`, `05_NEGATIVE_CONTROLS.md`, and `06_GAPS_AND_RECOMMENDATIONS.md`. R1 reports 49 passing selected offline Factory tests and reconstructs three **separate** implementation lines: Factory V5.x, S1/INT-03/INT-04, and S4 roundtrip. Those offline passes are not validation of this proposed model or its integration.
 
-R1 finds three Factory containers (`template_data`, `graph_edges`, `unmapped_claims`); durable S1 source assertion, interpretation, and proposition records (`ASS`/SAS, CIN, SPP); and two implemented `proposition_relation` kinds (`TEMPORAL_UPDATE`, `CONTRADICTION`). It does **not** find a shared closed predicate dictionary or a lossless Factory→S1 adapter. An experimental V5.4-C semantic envelope was **not** adopted in V5.5: in the reported single-corpus, three-replicate comparison, B preserved 78.9% of inventoried propositions and C 71.6%, with other regressions for C. This argues against demanding the old envelope verbatim as a production output contract.
+R1 finds three Factory containers (`template_data`, `graph_edges`, `unmapped_claims`); durable S1 source assertion, interpretation, and proposition records (SAS, CIN, SPP); and two implemented `proposition_relation` kinds (`TEMPORAL_UPDATE`, `CONTRADICTION`). It does **not** find a shared closed predicate dictionary or a lossless Factory→S1 adapter. An experimental V5.4-C semantic envelope was **not** adopted in V5.5: in the reported single-corpus, three-replicate comparison, B preserved 78.9% of inventoried propositions and C 71.6%, with other regressions for C. This argues against demanding the old envelope verbatim as a production output contract.
 
 **Source of implementation claims:** R1's reports and the code/artifact paths cited by their author. R1 is an internal historical evidence packet, not an inventory of current production. Its reports, code snapshots, and the aggregate results above are not reproducible from this document. All SQL, type catalogs, validators, and examples below are explicitly proposed. A later scoped expression-reference prototype evaluated a subset of expression references; it did not validate the integrated atom design or change the frozen contract.
 
@@ -680,9 +680,9 @@ Perspective changes *selection, explanation and display*. It does not mutate an 
 
 ## 10. Factory → SAS/CIN/SPP: proposed observation-preserving adapter
 
-**Adapter scope:** SAS is the source assertion (`ASS`/`ass` in older implementation identifiers), CIN its contextual interpretation, and SPP a normalized proposition under a declared policy. They are distinct semantic roles, not an atom's formal identity or a universal encoding. “Lossless” here means recoverable for declared observations, including provenance and consumer-visible projections, not general reversibility or a working adapter.
+**Adapter scope:** SAS is the source assertion, anchored by the native `ass` record, CIN its contextual interpretation, and SPP a normalized proposition under a declared policy. They are distinct semantic roles, not an atom's formal identity or a universal encoding. “Lossless” here means recoverable for declared observations, including provenance and consumer-visible projections, not general reversibility or a working adapter.
 
-An exact SAS/ASS certifies the named occurrence in its pinned representation, not uninspected original markup or a CIN's meaning. Keep exact retained bytes, extraction/normalization, interpretation and formal lowering on separate lineage steps. A correction to an extraction cannot rewrite an old source version or displace its exact support pin. Multiple originals may support one SPP without merging source occurrences or author/rights. An authorized rendered literal does not replace the SAS/CIN/support graph or supply an otherwise missing formal interpretation.
+An exact SAS anchor certifies the named occurrence in its pinned representation, not uninspected original markup or a CIN's meaning. Keep exact retained bytes, extraction/normalization, interpretation and formal lowering on separate lineage steps. A correction to an extraction cannot rewrite an old source version or displace its exact support pin. Multiple originals may support one SPP without merging source occurrences or author/rights. An authorized rendered literal does not replace the SAS/CIN/support graph or supply an otherwise missing formal interpretation.
 
 ### 10.1 Preserve the three implementation lines
 
@@ -692,7 +692,7 @@ R1 distinguishes (A) Factory V5.x extraction/assembly, (B) S1/INT-03/INT-04 pers
 
 1. **Capture original:** immutable DOC/VER, exact bytes or retrieval rights/metadata, source identity/version and representation normalization policy. Keep the original independent of atomization.
 2. **Run existing Factory unchanged initially:** preserve its RAW response, locked strategy, source segment IDs, all `template_data`, `graph_edges`, `unmapped_claims`, validity, narrative, confidence and evidence. Preserve unsuccessful/quarantined claims too.
-3. **Anchor SAS (runtime `ASS`) deterministically:** map each quoted segment to verified byte spans in the selected exact VER representation. Disambiguate multiple identical quotes by prefix/suffix/segment. If offset mapping is uncertain, hold; do not mint a false `quote_digest`.
+3. **Anchor SAS deterministically:** map each quoted segment to verified byte spans in the selected exact VER representation. Disambiguate multiple identical quotes by prefix/suffix/segment. If offset mapping is uncertain, hold; do not mint a false `quote_digest`.
 4. **Build candidate CIN:** represent the source's contextualized meaning using a typed semantic interpretation *or an explicit unresolved state*. Include source actor, negation, modality, quantifier, temporal bindings, qualifiers and roles where found. Do not hardcode `asserted` or `attribution=None` when this falsifies the source.
 5. **Predicate/role resolution:** map to candidate registry, resolve entities/events conservatively, preserve original surface strings and confidence of resolution separately from world warrant.
 6. **Validate semantic fidelity:** compare candidate CIN to original SAS context, not only the quoted span. Perform structural, temporal, role, modality, negation and quantitative checks. Require an actual entailment/support decision; literal quote matching is insufficient.
@@ -720,7 +720,7 @@ The source-relative `template`/`parameter` can guide retrieval and assembly, but
 
 ### 10.4 Bridging without falsifying frozen S1 requirements
 
-The examined S1 store requires CIN semantic keys `{subject,predicate,object,time,modality,qualifiers,polarity}` and at least one SAS/ASS link. The S2.1 path reportedly hardcodes `modality='asserted'` and `attribution=None`, and the frozen SPP core lacks an attribution field. These limitations are **not** a reason to manufacture a positive, unattributed statement out of a hedged, attributed source sentence.
+The examined S1 store requires CIN semantic keys `{subject,predicate,object,time,modality,qualifiers,polarity}` and at least one link to a SAS anchor. The S2.1 path reportedly hardcodes `modality='asserted'` and `attribution=None`, and the frozen SPP core lacks an attribution field. These limitations are **not** a reason to manufacture a positive, unattributed statement out of a hedged, attributed source sentence.
 
 A valid transition design may attach an **additional versioned adjunct** describing the exact missing scope while storing a non-distorting compatible core; but only after proving that readers, identities, admission policies and roundtrip checks always consult the adjunct. If that cannot be guaranteed, hold the record at the CIN/candidate stage. An approved schema evolution should be driven by demonstrated counterexamples and regression results, **not** by a paper model alone.
 
@@ -763,7 +763,7 @@ If object-BLOB scans become too expensive, use **rebuildable** indexes of cross-
 
 ### 11.4 Distributed submission and SPP compatibility
 
-A worker may submit a temporary ID for an extracted candidate. The accepted atom receives a **local** ID in the JSON of the object that stores it. Store a versioned mapping between the submitted candidate, SAS/CIN/SPP records (as applicable), and `(object_id,local_atom_id)`. Different source runs may add attestations; their agreement is not independent world verification. Historical S1 `ASS`/SPP IDs remain readable; changing public terminology to `SAS` does not imply a runtime migration.
+A worker may submit a temporary ID for an extracted candidate. The accepted atom receives a **local** ID in the JSON of the object that stores it. Store a versioned mapping between the submitted candidate, SAS/CIN/SPP records (as applicable), and `(object_id,local_atom_id)`. Different source runs may add attestations; their agreement is not independent world verification. Historical S1 IDs for source assertions and propositions remain readable; using SAS in the documentation does not imply a runtime migration.
 
 The [composite-address model](#3-object-contained-atoms-and-globally-resolvable-composite-addresses) describes consistency and recovery; the [link policy](#87-link-record-policy) describes type and grounding.
 
@@ -1032,7 +1032,7 @@ These are not unanswered conceptual requests; they are **explicit implementation
 | Object-contained content | One BLOB containing properties, atoms and reciprocal vectors | Duplicate unrelated atoms into other objects |
 | Multiple claims | Explicit cardinality/scope | Treat second object/value as correction automatically |
 | Factory integration | Staged adapter targeting preservation of declared observations and evidence | Require V5.4-C envelope in production or assume unrestricted losslessness |
-| S1 integration | Map SAS/ASS, CIN, SPP with versioned crosswalk | Pretend current SPP can carry absent attribution/conditions |
+| S1 integration | Map SAS, CIN and SPP with versioned crosswalk | Pretend current SPP can carry absent attribution/conditions |
 | Semantics | Typed role, scope, numeric/time/attribution checks | Declare JSON validity as semantic fidelity |
 | Links | Distinct graph layers and reviewed derived edges | Use `supports`, `part_of`, `causes` interchangeably |
 | Vectors | Separate computed embeddings/layout and typed geometry | Treat embedding similarity as proof |
@@ -1056,7 +1056,7 @@ The design supplies destination semantics **without requiring a simultaneous rew
 
 ### 15.2. Comparative research on scope and addressable context
 
-**EXP‑05 native witness, not normative.** The expression-to-native SPP/CIN/ASS join gives body, proof and authoritative standing in a disposable extension. Does not establish universal forms, automatic identity, release safety or a nested stock INSPECT operation. No new form or V-ID.
+**EXP‑05 native witness, not normative.** The expression-to-native SPP/CIN/SAS join gives body, proof and authoritative standing in a disposable extension. Does not establish universal forms, automatic identity, release safety or a nested stock INSPECT operation. No new form or V-ID.
 
 **EXP‑04 A1 (research witness, not normative):** an exact addressed-expression bridge, with independent scope/mode/polarity, position-preserving refs, versioned basis, and typed refusal on stale or withdrawn targets. No new canonical form or vector was required for the lab cases. A valid target and type do not prove source-licensed binding or a native consumer interface.
 
@@ -1100,7 +1100,7 @@ A future TS001 or atom-model test must produce a reproducible result report and 
 **Object reference:** an entity argument identifying another object without copying its atoms.\
 **Predicate:** typed, directed/role-aware semantic relationship or property with a versioned canonical identifier.\
 **Expression form:** `ATTRIBUTE`, `RELATION`, `EVENT`, `CONDITIONAL`, or `COMPOUND` in this candidate.\
-**SAS / ASS:** a source assertion / existing runtime record named ASS in historical code.\
+**SAS:** source assertion. The existing native `ass` record anchors it to an exact source occurrence.\
 **CIN:** contextualized interpretation of source assertion content.\
 **SPP:** normalized proposition in the examined S1/INT core.\
 **Support:** an anchored relationship of source/interpretation to proposition with stance and decisions; not world truth.\
@@ -1139,7 +1139,7 @@ This appendix records **reported existing fields**, not new approved column name
 | V5.4-C experimental | `semantic.subject`, `semantic.predicate`, `semantic.object` | Text/entity-aware SPO, schema-only in experimental arm C |
 | V5.4-C experimental | `semantic.polarity`, `semantic.modality`, `semantic.attribution` | Structural operators; **not adopted** in V5.5 |
 | V5.4-C experimental | `semantic.temporal_bindings`, `semantic.qualifiers` | Scope/binding targets, experimental, no cross-check by production gate |
-| S1 SAS/`ASS` | `id`, `rep`, `start`, `end`, `quote_digest` | Exact source occurrence and span digest |
+| S1 SAS anchor (`ass`) | `id`, `rep`, `start`, `end`, `quote_digest` | Exact source occurrence and span digest |
 | S1 SAS segmentation | `legacy_segments`, `computed_segments`, `context` | Segment crosswalk and bounded source context |
 | S2.1 SAS extras | `original_text`, `source_evidence`, `extraction_status`, `extraction_provenance`, `speaker`, `assertion_time` | Extraction provenance and text reporting |
 | S1 CIN | `id`, `semantic`, `policy`, `cin_ass` mapping | Contextual interpretation; `semantic` includes required S1 keys, at least one source assertion |
@@ -1158,7 +1158,7 @@ This appendix records **reported existing fields**, not new approved column name
 
 - **Resolved as a design proposal:** five expression profiles; initial predicate registry and roles; **object BLOBs with local `(object_id, atom_id)` addresses and reciprocal typed vectors**; stable address semantics; strict separation of support and world warrant; controlled Factory→S1 mapping; machine-checkable operator/value requirements; history-based repair of missing links.
 - **Not yet empirically established beyond the R2 finite reconstructed fragment:** general correctness or sufficiency of the five-form reduction; predicate coverage over real sources; safety of canonicalization; performance/concurrency of the proposed database sketch; lossless Factory→S1 conversion; sufficient negative-control coverage; successful TS001.
-- **Requires explicit later authorization:** modifying frozen code, registering mandatory schema fields, migrating `ASS` runtime identifiers to SAS, replacing SPP identity policy, publishing restricted source originals, treating this candidate as a production standard.
+- **Requires explicit later authorization:** modifying frozen code, registering mandatory schema fields, renaming native table or record identifiers, replacing SPP identity policy, publishing restricted source originals, treating this candidate as a production standard.
 
 **This document intentionally makes a falsifiable, reviewable choice without claiming to have finished the research.** The useful product now is a coherent semantic target that can be inspected and changed before experiments or implementation consume it.
 
