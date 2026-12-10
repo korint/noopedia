@@ -1,10 +1,14 @@
 # Noopedia — Context-Dependent Knowledge Ranking and Molecular Assembly
 
-**Document role:** guiding requirements for contextual selection, grouping, prioritization, and ordering.  
+**Terminology clarification — 9 December 2026.** The ten broad object templates and specific object types are not the same as a task/output template. Their selected classification atoms determine applicable research questions, default editor controls and default rendering (e.g. `TECH / measurement_unit`). A task may override display and ranking without changing knowledge or classification. Neither classification nor output profile defines the storage schema or makes molecule formation a prerequisite. [Template/type decision](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles).
+
+**Document role:** guiding requirements for contextual selection, grouping, prioritization, and ordering. Here assembly means template-relative retrieval and presentation, distinct from [intrinsic molecular organization](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) through internal links and typed semantic vectors. Intrinsic organization is an owner-approved design principle with bounded experimental support; template-driven examples do not demonstrate it. [EXP-34B's frozen templates](research/am002-exp34b-integration-and-molecules.md) reuse intrinsic views without redefining them, but the tested narrower packets lost required support and underperformed DIRECT in matched composition. The later lead trace identifies one formed-view coverage gap and three selection gaps; this does not explain model behavior. Keep the original graph as fallback. [EXP-35-R1](research/am002-exp35-r1-occurrence-transport.md) is accepted for bounded addressed context under a seed-only policy, not better retrieval or composition. EXP-36's restricted comparison (internal) used the same deterministic renderers and caps in both retrieval conditions. It measured candidate pools, selected evidence and explicit fallback separately; neither the query nor the rendering defines intrinsic view membership. The lead accepted this scope and noted that both arms score the complete local roster before molecular restriction, so the exact packet tie establishes no scan or token savings. EXP-36-R1 (internal) is accepted for scoped exact-use formation effects, not retrieval or composition gains. EKE-01 (internal) and EKE-03A (internal) add accepted offline evidence within their respective limits.
 **Implementation status:** a design principle and evaluation target, not proof of a deployed end-to-end ranking mechanism.
 
 
 **Graph-driven formation:** Molecules may be discovered from typed local and reciprocal cross-object atom vectors **before** choosing an article template. Typed link semantics, scope, accepted/candidate state and grouping policy determine which edges are structural, mandatory dependencies, contrasts or weak search hints. A semantic link is not automatically a grouping rule: a required premise and an incidental association have different roles. A template then selects and orders such compositions, without making an atom's place in a source its permanent narrative order.
+
+**Experimental evidence, not a ranking contract.** [EXP-34A](research/am002-exp34a-composition-synthesis.md) retained the same authored graphs and generic template instructions for DIRECT and the tested lexical SELECT. SELECT seeds roughly 67% of documentary roots under its bounds and closes explicit references; this can miss template-required cross-root roles. One valid AI reading found no STRICT gains and 26 losses on 127 paired FULL-substrate requirements. Keep DIRECT as the practical experimental baseline. Test template-aware, identity-aware and evidential selection under future, separate mandates; do not make lexical SELECT mandatory or equate a ranking signal with sufficient knowledge.
 
 ## 1. Core principle
 
@@ -18,24 +22,11 @@ The original content, provenance, epistemic status, modality, qualifiers, and ma
 
 **Ranking is a property of contextual assembly, not a property of the atom itself.**
 
-## 2. Automatic formation of molecules
+## 2. Intrinsic formation and template-relative composition
 
-The transition from atoms to molecules should be predominantly automatic.
+[Intrinsic formation](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md#12-formation-pipeline--intrinsic-organization-and-task-use) derives meaningful, overlapping structures from exact internal references, bindings and eligible typed semantic vectors. It is independent of task relevance, question and output order.
 
-A **molecule** is a meaningful composition of interrelated atoms brought together in a particular context.
-
-Molecule formation involves:
-
-1. Identifying atoms relevant to the task.
-2. Identifying semantic and structural relationships among those atoms.
-3. Grouping atoms by events, objects, processes, time, causal relations, and other relationships.
-4. Preserving material restrictions, dependencies, conditions, and epistemic characteristics.
-5. Determining the relative importance of the resulting groups and their constituent atoms.
-6. Ordering molecules according to the requirements of the representation.
-
-Selection, grouping, and ranking can influence one another; they do not have to occur strictly once in a fixed sequence.
-
-However, semantic compatibility and the evidential validity of relationships must not be determined by relevance or importance scores alone.
+Template-relative composition selects relevant atoms and constituent uses, directly from the eligible graph or with the help of naturally arising molecular structures. It preserves dependencies and scope, then ranks and orders the selected content. Formation is optional for composition; no permanent grouping or pre-arranged article structure is required. Selection, task grouping and ranking may iterate without changing the underlying knowledge or intrinsic membership. Relevance and importance do not establish semantic compatibility or evidential validity.
 
 ## 3. The role of templates
 
@@ -57,6 +48,23 @@ A template must not contain a preselected sequence of specific atoms for every o
 Instead, it defines a general policy that can be applied automatically to different knowledge sets.
 
 The same atom may receive different ranks depending on the template, task, and context.
+
+### Different presentations of one knowledge snapshot
+
+Use the same accumulated, versioned atom pool without re-atomizing the originals for each presentation. The template governs selection, organization and display, not source identity, atom meaning or epistemic standing. Physical atom order is irrelevant; evidence-backed temporal, causal, logical, theoretical or procedural order may be required.
+
+| Template | Objective |
+| --- | --- |
+| Encyclopedic article | General account of a subject |
+| Historical chronology | Events ordered by world time, with dating uncertainty |
+| History of scientific understanding | Development, acceptance and coexistence of attributed accounts |
+| Scientific theory | Assumptions, evidence and consequences of one identified theory |
+| Comparative review | Compare competing interpretations on corresponding questions |
+| Evidence overview | Show supporting, conflicting, dependent or incomplete evidence |
+| Historical source analysis | Compare carriers, editions and corresponding or unresolved assertions |
+| Current knowledge overview | Present current warranted knowledge with its limits and uncertainty |
+
+A template may omit material out of scope, but it must not change the retained meaning, invent evidence, silently adjudicate real contradictions, or present unwarranted conclusions as fact. Make material selection boundaries legible. Keep exact source evidence and the knowledge snapshot traceable from output claims. Molecules are optional, potentially emergent aids: direct atom-and-dependency composition remains a valid route; no pre-materialization or permanent membership is required. These are design targets, not a claim that all listed templates exist. See [the four histories](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md#2-four-distinct-kinds-of-history) and the prospective comparison (internal).
 
 ## 4. Multi-level ranking
 
@@ -147,9 +155,9 @@ By default, the system should independently group, select, rank, and assemble kn
 
 People may create and modify templates, set presentation goals, select an audience, and, where needed, specify editorial constraints.
 
-These settings must not change the canonical content of the source atoms.
+These presentation settings must not change the semantic content or provenance of the underlying atoms. A separate knowledge-editing operation may correct or supplement the shared atoms themselves, with source support, standing, version history and review recorded; later templates then use the corrected knowledge version. Contributors should not have to repair a separate copy of the knowledge in every output.
 
-Editorial intervention, where allowed, must be distinguishable from automatic results and must not serve as evidence that the underlying knowledge is factually correct.
+Distinguish template editing, knowledge editing and prose editing from automatic results. None of these acts is, by itself, evidence that the underlying knowledge is factually correct. See [the correctable knowledge lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#correctable-knowledge-lifecycle).
 
 ## 8. Reproducibility and explainability
 
@@ -183,7 +191,7 @@ Any architectural extension requires demonstrated necessity, quality assessment,
 
 ## 10. Verification criteria
 
-The quality of automatic molecular assembly should be evaluated on these independent dimensions:
+The quality of template-based knowledge composition, directly from atoms or with optional grouping, should be evaluated on these independent dimensions:
 
 1. **Semantic fidelity** — whether the original atoms' meanings are preserved.
 2. **Relevance** — whether selected knowledge matches the purpose of the representation.
@@ -194,6 +202,8 @@ The quality of automatic molecular assembly should be evaluated on these indepen
 7. **Reproducibility** — whether ranking decisions can be explained and reconstructed.
 8. **Template sensitivity** — whether different templates genuinely produce different yet semantically correct results.
 
+Use the same frozen corrected knowledge version for a matched template comparison. Do not prearrange atoms by article sections: a timeline should use semantic event-time bindings; a theory explanation should use hypotheses, observations, explanatory relationships and their standing. An optional molecule must earn its use through a demonstrated contribution compared with direct access to the same knowledge.
+
 **Desired Noopedia property:** one universal corpus of atomic knowledge that automatically forms different meaningful compositions and representations without changing the original knowledge.
 
 ---
@@ -202,7 +212,7 @@ The quality of automatic molecular assembly should be evaluated on these indepen
 
 ## Detailed molecular model (design candidate)
 
-A more detailed, **unimplemented** design explores contextual versus reusable molecules, member roles, link classes, dependency closure, explanation and historical-perspective profiles, optional persistent identifiers, reproducible builds, source binding and negative controls. It does **not** convert this ranking policy into a new fact type or mandate a durable molecule table.
+The [composition model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) distinguishes intrinsic closure from task coverage, and preserves earlier contextual build proposals as historical designs. Bounded experiments do not establish a general implemented assembler, a new fact type or need for a durable molecule table.
 
 ## Scoped DEV retrieval evidence
 

@@ -1,12 +1,16 @@
 # Status (16 October 2026)
 
+**R5 clarification.** The [open object-type catalog and Knowledge Tree](../OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) distinguishes broad templates, concrete types and knowledge domains. Preserve the original 14-Domain Knowledge Tree reference; its full taxonomy is not present in the supplied documentation snapshot. Domain objects and atomic domain relations are a proposed knowledge basis for navigable domain views, not a new layer or replacement taxonomy.
+
+**Current design clarification — 9 December 2026.** Current project decisions supersede legacy claims about an immutable template, a template-specific knowledge schema, and independent semantic header fields. The ten templates retain their conceptual role as non-exhaustive modes of human perception and inquiry; they are not ten storage schemas. The fourteen layers retain their five complementary conceptual roles (AXIS, VIEW, ASPECT, DERIVED, ATTACHMENT). A common atom grammar does not flatten knowledge. See [template framework](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md) and [layer framework](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md). Both broad template and specific type are mandatory classification atoms; names are atomic. `TECH / measurement_unit` selects the default Celsius editor and display. The fourteen layers remain projections, aspects and technical mechanisms as clarified in [Layer Model](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md). See [current template specification](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles). The older overview is preserved below for historical interpretation; no production migration is implied.
+
 > The 16-October-2026 operational-integration status block formerly inlined in this document now lives in one shared file: `NOOPEDIA_2_OPERATIONAL_INTEGRATION_STATUS.md`. Current work status: `INTEGRATION_STATUS_2026-10-18.md`. The specification text below is unchanged.
 
 
 # NOOPEDIA 2.0 (NOOSPHERE) — Core Architecture Brief
 **Architecture edition: v2.0; editorial synchronization: 13 October 2026.** The architecture remains a **target specification**, not an assertion that the full system is deployed. Historical v2.0 structural contracts are preserved.
 
-**Status: canonical architecture overview.** The layer table (§4) and template table (§5) are summaries — *Layer Model v2* and *Template System v2* are canonical for their domains. The pipeline description (§7) is a summary — *Content Pipeline v2.1* (30 September 2026) is canonical for the pipeline. The Stage 6.3/Stage 7 research-handoff status is summarized in §13 and is not itself a production migration.
+**Historical status (v2.0): canonical architecture overview.** Read subject to the current clarification above. The layer table (§4) and template table (§5) are summaries — *Layer Model v2* and *Template System v2* are canonical for their domains. The pipeline description (§7) is a summary — *Content Pipeline v2.1* (30 September 2026) is canonical for the pipeline. The Stage 6.3/Stage 7 research-handoff status is summarized in §13 and is not itself a production migration.
 
 ---
 
@@ -21,7 +25,7 @@ NOOSPHERE is not an anti-Wikipedia. It makes visible what Wikipedia must hide be
 
 **Core metaphors:** Google Earth × Time Machine × Wikipedia. The Memory of the Planet.
 
-**Knowledge boundaries are not document boundaries.** Atomization covers source-supported independent assertions about both the main subject and incidental entities; the document's primary template is not a topical extraction filter. Reusable atoms, rather than article-shaped bundles, feed later views on different subjects. The normative rule and its evidence/admission limits are in [Articles ⇄ Atomic Facts Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#topic-independent-atomization); this is an architectural requirement, not a claim that every extraction route is implemented.
+**Knowledge boundaries are not document boundaries.** Atomization covers source-supported independent assertions about both the main subject and incidental entities; the document's primary template is not a topical extraction filter. Reusable atoms, rather than article-shaped bundles, feed later views on different subjects. The normative rule and its evidence/admission limits are in [Articles ⇄ Atomic Facts Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#31-topic-independent-atomization--normative-principle); this is an architectural requirement, not a claim that every extraction route is implemented.
 
 **Meaning, not mentions (research clarification, 2026-11-08).** Distinctly grounded knowledge may be carried by verbs, states, relations, conditions and subordinate constructions, not merely by named entities. An action can support a proposition without requiring a new CHRONOS row for every verb; event roles can be retained as structure rather than independently asserted facts. Expected but unattested properties are questions/coverage gaps, not invented claims. The sole normative treatment is [Workflow §§3.1–3.2](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md); the companion research note `SEMANTIC_ATOMIZATION_PRINCIPLES.md` is explanatory. No change to the 14 layers, ten templates, storage classes or authority boundaries follows from this note.
 

@@ -1,65 +1,52 @@
-# Noopedia — Documentation Guide
+# Noopedia — Where to read what
 
-Noopedia asks how knowledge can be accumulated, connected, corrected, and reused so that the resulting structure helps people discover and investigate new questions. The project is a research concept with experimental implementations, not a finished encyclopedia or a claim about what a live service can do.
+**Current English documentation.** Start here instead of reading the entire documentation. Noopedia investigates **knowledge → atomization → reconstruction of knowledge**, in an organized space of human inquiry. The ten templates and fourteen layers remain meaningful; the shared atom grammar does not flatten knowledge. This package describes a research project, not a deployed encyclopedia.
 
-## Start here: choose a reading path
+## Start with your question
 
-New to Noopedia? Read [Noopedia in plain language](START_HERE.md), then follow the teaching and real source-to-article examples in the [worked example](WORKED_KNOWLEDGE_EXAMPLE.md).
+| If you want to understand… | Read first | Read next, only as needed |
+|---|---|---|
+| Purpose and philosophy | [START_HERE](START_HERE.md) — plain-language introduction | [CORE: Project philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md); [Vernadsky and the noosphere](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) |
+| **Atoms, their boundaries and five forms** | [CORE: Structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) | [DESIGN: Comprehensive atom model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md); [Forms, properties and links](ATOM_TYPES_PROPERTIES_LINKS_AND_VECTORS.md) |
+| Atomization, compactness and reconstruction | [CORE: Knowledge, not text](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text) | [Extraction and assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md); [Worked example](WORKED_KNOWLEDGE_EXAMPLE.md); [RESEARCH: Latest atom review](research/atomic-input-and-unit-objects-review-2026-12-09.md) |
+| **Input validator, numbers, units and RAW** | [CORE: Atomic input and typed references](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-input-and-typed-references) | [RESEARCH: Input and unit prototypes, §§3–5](research/atomic-input-and-unit-objects-review-2026-12-09.md) |
+| Objects, names, classification and editor/display profiles | [CORE: Atomic identity and classification](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) | [DESIGN: Concrete types and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md); [Ten templates: current project decision](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles) |
+| **14 layers, 10 templates and knowledge organization** | [CORE: Unity without loss of organization](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#unity-without-loss-of-organization) | [Layer model](reference/NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md); [Template model](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md) — current introductions take precedence over historical storage proposals |
+| Knowledge Tree and open object types | [DESIGN: Object types and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) | [CORE: Project direction and open decisions](DOCUMENTATION_STATUS_AND_DECISIONS.md) |
+| Sources, versions, citations and evidence | [Source registry and span references](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md) | [Exact expressions and assembly](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md); [Semantic and epistemic principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) |
+| Multiple perspectives, uncertainty and history | [MPOV](MPOV_MULTIPLE_PERSPECTIVES.md) | [Evolution of understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md); [Semantic and epistemic principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) |
+| Technical architecture, storage and links | [DESIGN: Knowledge lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) | [Technical foundations](TECHNICAL_FOUNDATIONS.md); [Object-contained atoms and link integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md); [Proposed relation catalog](ATOM_VECTOR_RELATION_CATALOG.md) |
+| Molecules, grouping and ranking | [RESEARCH/DESIGN: Molecule model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) | [Context-dependent ranking and assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md) — molecules are optional, not the primary research objective |
+| Scientific experiments, results and future tests | [RESEARCH: Results register](RESEARCH_TESTS_AND_RESULTS.md) | [Latest atom/input/unit review](research/atomic-input-and-unit-objects-review-2026-12-09.md); [Research programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md); [All research notes](research/README.md) |
+| What is approved, implemented or still open? | [CORE: Decisions and authority](DOCUMENTATION_STATUS_AND_DECISIONS.md) | [Project status](PROJECT_STATUS.md); [Scope and evidence boundaries](DOCUMENTATION_SCOPE.md) |
 
-| Reader | Suggested path |
+## Status: how to interpret the documents
+
+| Reading label | Meaning |
 |---|---|
-| Curious reader | [Start here](START_HERE.md) → [example](WORKED_KNOWLEDGE_EXAMPLE.md) → [philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) |
-| Developer | [Example](WORKED_KNOWLEDGE_EXAMPLE.md) → [lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) → [design](ATOM_MODEL_COMPREHENSIVE_DESIGN.md) → [authority](DOCUMENTATION_STATUS_AND_DECISIONS.md) |
-| Researcher/reviewer | [Formal criterion](research/meaning-preservation.md#astra-r2-determinacy) → [results](RESEARCH_TESTS_AND_RESULTS.md) → [follow-up tests](research/astra-r2-followup-tests.md) → [programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) |
+| **CORE** | Current project decisions and conceptual principles. Distinguish an approved principle from an implemented contract. |
+| **DESIGN** | Proposed formats, profiles and technical choices; not automatically adopted. |
+| **RESEARCH** | Questions, hypotheses, experimental methods and scoped findings. Negative and partial results count too. |
+| **EVIDENCE** | Original artifacts, model outputs, code and replay records. A successful replay is not a new independent model experiment. |
+| **REFERENCE** | Earlier specifications and contextual material; dated statements retain their original scope. |
 
-Use the [file index](FILE_INDEX.md) for detailed navigation. The English public selection explains the work but does not include the full research workspace. Check [evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) before treating a documented result as independently reproducible from these pages.
+These labels are reading aids, not new registry statuses or an authority hierarchy. Documents can mix roles: use the status of the relevant section and the [existing precedence rules](DOCUMENTATION_STATUS_AND_DECISIONS.md#4-precedence-and-maintenance). Current project decisions supersede conflicting historical proposals. AM001 remains frozen; AM002 remains open. Experimental success does not approve a canonical schema, a migration or a live run. In particular, the five forms are the reference set, while the compact input prototype, seed type catalog and Knowledge Tree rules remain provisional.
 
-## Purpose and intellectual foundations
+## Short reading packs for research agents and developers
 
-- [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) — the guiding question, the project's objectives, and the principles of unity, continuity, and commonality of knowledge.
-- [Vernadsky, the Noosphere, and a Common Human Scientific Apparatus](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) — the intellectual roots of the project and the limits of the analogy.
-- [MPOV — Multiple Perspectives](MPOV_MULTIPLE_PERSPECTIVES.md) and [Evolution of Understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md) — how to present situated perspectives and the history of changing explanations without collapsing their differences or treating all claims as equally warranted.
+- **Atom format:** structural model + comprehensive design + latest atom/input/unit review. Use the linked evidence only for the relevant test.
+- **Extraction or reconstruction:** knowledge-first principle + extraction/assembly + worked example; add the specific experiment when assessing measured results.
+- **Validator and units:** typed-reference section + latest review §§3–5. Check current code before implementation claims.
+- **Object classification or editor/display:** identity/classification section + object types/Knowledge Tree + current template profile section; consult the layer model for organization across views.
 
-## Knowledge model and methodology
+For any task, check the relevant current decisions first. Expand the pack only when the question requires more context or exact evidence. Do not treat old prompts, frozen experimental fixtures, or historical status lines as current instructions.
 
-- [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) — what it means to preserve meaning, uncertainty, attribution, and evidence. Source support is not independent verification.
-- [Knowledge Atoms and Structural Model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) — minimal sufficient units of source-grounded meaning, the five reference forms, and the distinct roles of source assertion (SAS), contextual interpretation (CIN), and normalized proposition (SPP).
-- [Original Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md) — how reusable knowledge remains linked to exact original evidence and what a new narrative may and may not change.
-- [Context-Dependent Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md) — how related atoms can be grouped and selected for different outputs without assigning them a single global narrative order.
+## Detailed navigation and other reading
 
-## Architecture and implementation boundaries
+[FILE_INDEX](FILE_INDEX.md) — public reading paths · [Research index](research/README.md) · [Reference index](reference/README.md) · [Glossary](reference/GLOSSARY.md).
 
-- [Knowledge Lifecycle and Architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md) — follow evidence from original sources through interpretation, review, assembly, and presentation.
-- [Technical Foundations](TECHNICAL_FOUNDATIONS.md) — proposed storage, processing, provenance, and verification constraints. This is not an API or a description of a deployed system.
-- [Noopedia@home](DISTRIBUTED_VOLUNTEER_PROCESSING.md) — a research proposal for volunteer processing and independent checks, not a service that accepts contributions today.
+[Related research and bibliography](RELATED_RESEARCH_AND_REFERENCES.md) · [Noopedia@home proposal](DISTRIBUTED_VOLUNTEER_PROCESSING.md) · [Public project About](ABOUT.md) · [Historical licensing and governance](reference/README.md#historical-reading-paths).
 
-## Development status and ways to contribute
+**Evidence availability:** This public edition reports findings and their limits. The underlying source captures, private review records, experimental code and replay archives are not included.
 
-- [Project Status](PROJECT_STATUS.md) — scoped prototype findings, negative results, and experiments that have not run.
-- [Documentation Scope and Evidence Boundaries](DOCUMENTATION_SCOPE.md) — how to distinguish philosophical claims, design candidates, scoped experiments, and verified runtime behavior.
-
-Researchers can start with a specific representation gap or an evaluation confound described in the status page. Developers can trace a proposed invariant from the architecture to a concrete example in the model documents. Potential contributors can identify a counterexample, document the original evidence and intended meaning, and state what would distinguish a design flaw from an extraction or presentation error. The architecture is subject to revision when such evidence warrants it.
-
-## Scientific foundations and research
-
-- [Related Research and References](RELATED_RESEARCH_AND_REFERENCES.md) — annotated bibliography, source-access levels, and the limits of the comparisons.
-- [Comparative Semantic Research Program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) — questions, hypotheses, controls, staged literature comparisons, and open problems.
-- [Research Tests and Recorded Results](RESEARCH_TESTS_AND_RESULTS.md) — outcomes through EXP‑28: automatic formalization, authored representation, article realization, and evidence boundaries.
-- [Research Notes](research/README.md) — individual empirical and methodological studies, including limitations and the TS001 plan.
-
-## Detailed design candidates and reference
-
-These documents specify options and testable invariants. None of the candidate specifications defines the deployed interface or authorizes a migration.
-
-- [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md) and [Atom Types, Properties, Links, and Vectors](ATOM_TYPES_PROPERTIES_LINKS_AND_VECTORS.md) — expression forms, qualifiers, predicate and argument roles, and the historical mapping that motivated the design.
-- [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md) and [Source Registry and Text-Span References](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md) — addresses, revisions, reciprocal references, and version-specific evidence coordinates.
-- [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md) and its [experimental YAML companion](ATOM_VECTOR_RELATIONS_PROPOSED.yaml) — proposed typed links, inverses, and grouping roles. The YAML is a research fixture, not a runtime registry.
-- [Knowledge Molecules and the Composition Model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) — alternative membership and composition rules with proposed tests.
-- [English as Semantic Syntax for Atoms](ENGLISH_AS_SEMANTIC_SYNTAX_FOR_ATOMS.md) — a linguistic analogy and worked examples of context, negation, attribution, and scope.
-- [Research Glossary](reference/GLOSSARY.md) — current terminology; see the [historical reference index](reference/README.md) for prior proposals rather than current policy.
-
-## ASTRA-R2: where to start
-
-**ASTRA-R2 (integrated 30 November 2026):** start with the [review integration and evidence boundary](research/astra-r2-review.md), the [plain-language example](research/meaning-preservation.md#plain-language-determinacy) and [formal determinacy criterion](research/meaning-preservation.md#astra-r2-determinacy), the [recorded results](RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results) and the [routed follow-up research](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up). The original review material is not part of the public documentation or an implementation mandate.
-
-Start with the [standing research programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda) to find a question, its evidence and the next discriminating test. The [literature register](RELATED_RESEARCH_AND_REFERENCES.md#living-register) records what was read and which results can be reused. The [meaning-preservation note](research/meaning-preservation.md) gives a worked example of the distinction between a recoverable fact and a lost binding. Check the [project status](PROJECT_STATUS.md) and [results registry](RESEARCH_TESTS_AND_RESULTS.md) for actual mandates, completed runs and limits on the evidence.
+**Language:** Documentation is in English. A few original source expressions and historical names are retained where they matter to the research.

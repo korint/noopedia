@@ -1,9 +1,50 @@
 # Status (16 October 2026)
 
+**R5 cross-reference.** The [open object-type catalog and Knowledge Tree](../OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) adds a proposed atomic basis for domain navigation across the existing template system. The Knowledge Tree is distinct from the fourteen layers; it does not add, remove or redefine any of them.
+
+## Current atomic interpretation — 9 December 2026
+
+**The owner retains all fourteen layers and their five categories as a substantive part of the Noopedia concept.** They describe complementary dimensions of human perception, inquiry, interpretation and use of knowledge, not merely database tables, indexes or interface toggles. They organize one interconnected knowledge space rather than fourteen competing authoritative knowledge stores. Their original roles, numbering and category distinctions remain active conceptual design. Read historical storage language below through the [current atomic model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [template/type decision](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles).
+
+### Five complementary roles, not interchangeable categories
+
+| Class | Layers | Conceptual function |
+|---|---|---|
+| AXIS | 1–3 | Space, time and relations give knowledge its spatial, temporal and semantic coordinates: where, when, and how things are connected. An abstract or unlocated object need not have every anchor. |
+| VIEW | 4–7 | Entities, events, ideas and artifacts focus inquiry on different subjects and perspectives, using the ten template classifications rather than duplicating them. |
+| ASPECT | 8–12 | Narrative, confidence, locale, visibility and lineage let us distinguish perspectives, epistemic status, language, accessible scope and the history of knowledge. They cross-cut subjects and must not be reduced to object-wide labels. |
+| DERIVED | 13 | Magnitude provides explicit, revisable, computed measures of scale or significance for navigation and investigation, distinct from source claims. |
+| ATTACHMENT | 14 | Media connects knowledge to sensory representations and evidence, preserving their association with the relevant facts. |
+
+The classification and the layer framework solve different problems. `TECH / measurement_unit` identifies the research and default-presentation profile for Celsius; the axes, views and aspects locate its connected scientific and historical knowledge and make the relevant evidence and provenance available. These relationships remain important even before they are implemented in a UI. A uniform atom format must not flatten the knowledge space or remove the original ways of navigating it.
+
+### Atomic implementation and continuing layer roles
+
+| Layer | Interpretation in the current design |
+|---|---|
+| 1 Space | Where something originates, manifests or has a boundary; retain typed anchors and certainty in knowledge. PostGIS is a derived index; fictional coordinates remain separate. No fabricated coordinates. |
+| 2 Time | When something existed, happened, changed or was valid; preserve precision, calendar and intervals. EDTF and a temporal index support this dimension and the time slider; the index is not extra knowledge. |
+| 3 Relations | How objects and knowledge are connected, including explicitly supported causes and semantic relations; retain roles, direction, provenance, uncertainty and relevant temporal validity. A graph index is derived. |
+| 4 Entities | View over selected `BIO`, `ORG`, `ETHNOS` classifications. |
+| 5 Events | View over `CHRONOS`, `PHENOMENON`; distinct from the `EVENT` atom form. |
+| 6 Ideas | View over `LOGOS`, `TECH`. |
+| 7 Artifacts | View over `ARTIFACT`, `TOPO` and related evidence, emphasizing material/spatial subjects and their evidential roles. `ART` is not explicitly covered by the original four VIEW filters; retain its conceptual distinction and template/type presentation. Review the coverage of those filters separately; no new membership or layer is decided here. |
+| 8 Narrative | Attributed and competing interpretations are knowledge atoms and scoped content, not a second narrative document store. |
+| 9 Confidence | Epistemic standing/uncertainty stays with the relevant knowledge; moderation and validation states are separate operational assessments. Preserve unresolved RAW subject to policy; it is not admitted truth. |
+| 10 Locale | Names and language-specific usage are atoms; localized names, lists and articles are derived. Source language belongs to evidence. |
+| 11 Visibility | Access policy enforced at query/admission/release boundaries, not only hidden in the editor. |
+| 12 Lineage | Append-only operational history and versioned knowledge/source linkage; distinguish source evolution from edit history. |
+| 13 Magnitude | Derived, versioned score/vector; not a new knowledge atom simply because it is computed. Sourced assertions used in computing it stay atomic. |
+| 14 Media | Evidence payloads/attachments linked to exact knowledge/source versions; MIME, hash, licensing and custody are technical records. Claims about media are atoms. |
+
+Object type/template/name indexes, spatial/temporal/graph indexes, UI controls and technical custody are not competing knowledge authorities. In particular historical `name_original`, `template_type`, independent AXIS/GRAPH/BODY storage and old master-schema generation wording are not current mandates to duplicate or constrain knowledge. The original filter memberships and layer numbers are retained; this does not assert deployment of them or invent a new layer. The earlier v2 text below is retained for its original conceptual reasoning and as a historical target implementation specification. Its descriptions of what the layers are, why they matter, and how their roles differ continue to inform current design; earlier storage-specific prescriptions do not supersede the common atomic model. Where inconsistent, this clarification prevails.
+
+---
+
 > The 16-October-2026 operational-integration status block formerly inlined in this document now lives in one shared file: `NOOPEDIA_2_OPERATIONAL_INTEGRATION_STATUS.md`. Current work status: `INTEGRATION_STATUS_2026-10-18.md`. The specification text below is unchanged.
 
 
-**Status: canonical TARGET specification of the Layer Model (14 layers, 5 classes); editorial status annotation 13 October 2026.** The Core Architecture Brief §4 summarizes it. This is not a claim that each index or UI layer already exists in the research DB.
+**Historical status as of 13 October 2026: canonical TARGET specification of the Layer Model (14 layers, 5 classes).** Current atomic interpretation is stated above. The Core Architecture Brief §4 summarizes it. This is not a claim that each index or UI layer already exists in the research DB.
 
 **1\. What a "Layer" Actually Is**
 

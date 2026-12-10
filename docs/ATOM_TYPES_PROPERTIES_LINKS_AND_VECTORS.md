@@ -1,5 +1,9 @@
 # Noopedia — Atom Types, Properties, Links, and Vectors
 
+The [open object-type catalog and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) distinguishes concrete object types, knowledge-domain relations and the five forms of atoms. `studied_in` and `subdomain_of` there are illustrative predicate labels requiring review before semantic signature registration; they are not introduced as new executable operators.
+
+**Current project decision — 9 December 2026.** The five forms describe the structure of knowledge. The ten templates and the more specific object types classify referents for research, editor controls and default rendering. Both classifications are mandatory atoms of admitted knowledge objects; names and symbols are atoms too. Neither template nor type is a separate storage schema or an exhaustive taxonomy. `Celsius = TECH / measurement_unit`. A derived field/index may accelerate lookup, not serve as a second authority. Distinguish object type from value `type` and atom `form`. See [classification](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [candidate input profile](research/atomic-input-and-unit-objects-review-2026-12-09.md).
+
 A statement form, its predicate and arguments, its evidence, and its presentation do different jobs. This audit-derived taxonomy describes what each can carry, not what the runtime already implements. Start with [the five planes](#1-five-different-planes-must-remain-separate) and [the form baseline](#2-proposed-statement-form-taxonomy).
 
 ## Comparative semantics — research boundary
@@ -13,6 +17,8 @@ This document proposes a **minimal, explicit logical model of knowledge atoms** 
 **Status: initial research specification, not an accepted runtime contract.** A structural proposal in this document is not a claim that a table, field, validator, or operation already exists. Statements about the current implementation are based on the *Atom Model Reconstruction R1* reports and their cited code paths; those source files were not independently rerun as part of preparing this document. The R1 reports state that 49 selected offline factory tests passed; they do **not** establish general correctness of atomization, integrated SAS/CIN/SPP processing, or TS001.
 
 Use the smallest semantically sufficient construction for the task, not the fewest records or a fixed quota. Remove duplication only when required distinctions and source dependencies remain recoverable.
+
+The taxonomy describes the intended durable knowledge representation, not a list of outputs an automatic extractor must always produce correctly. A good converter is required, but a contributor must be able to encode and correct any supported meaning independently of the extractor and the intended article. Assess whether the existing forms, typed values, exact roles and relations can express and expose the intended knowledge before blaming the form model for an extraction or reader defect. See [representation and converter](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#representation-and-converter).
 
 ### What R1 actually found
 
@@ -63,7 +69,7 @@ Examples: “The bridge is approximately 340 metres long”; “The laboratory w
 
 Examples: “A is located in B”; “X translated work Y”; “School A influenced thinker B.”
 
-**Semantics:** a predicate with typed, directional argument roles; at least two participants for a conventional binary relation. The logical design should allow *n-ary* roles without pretending that all events and explanations are faithfully reducible to an unqualified binary edge. For a binary predicate, direction is part of the meaning. An inverse relation requires an explicitly registered inverse policy; reversal is never assumed safe.
+**Semantics:** a predicate with typed argument roles; at least two participants for a conventional binary relation. The logical design should allow *n-ary* roles without pretending that all events and explanations are faithfully reducible to an unqualified binary edge. Preserve direction where the roles are directional, and preserve genuinely symmetric relations where the meaning warrants it. An inverse relation requires an explicitly registered inverse policy; reversal is never assumed safe. Neither serialization order nor a participant collection entails symmetry, transitivity, all-pairs expansion or distribution. An assertion about a pair jointly does not by itself assert the same thing of either member separately.
 
 `RELATION` includes propositions where both endpoints are **secondary entities** relative to the source article. An extractor must not attach them silently to the article subject or exile them permanently as unstructured text.
 
@@ -279,6 +285,8 @@ A proposed semantic intermediate representation may need to retain **surface ten
 ---
 
 ## 4. The predicate and property registry
+
+[EXP‑32](RESEARCH_TESTS_AND_RESULTS.md#am002-exp32) tested one closed typed alias for a market-quotation argument colliding with a LAB reserved name. Matching a key or textual value alone cannot identify a semantic role or license renaming a citation; this was not a new universal predicate convention.
 
 A finite set of atom **forms** does **not** imply a finite set of world predicates. `height`, `located_in`, `authored`, `translated`, `believes`, `before`, and `caused_by` have different argument and validity rules. R1 found no complete canonical predicate registry.
 
@@ -523,9 +531,11 @@ An addition must preserve a contrast that the baseline and its roles, operators 
 
 This is an analytical mapping to the existing five forms, roles, qualifiers and object-contained addressing, not a new schema or verified implementation. S01 report and limitations (internal).
 
+
 ## S05 research note — semantic minimality and annotation scope (2026-11-25)
 
 LR09 MinIE distinguishes compact surface triples from semantic annotations. For Noopedia, lexical deletion and relocation of meaning are different operations: preserve the exact operand and scope of negation, modality, attribution, quantity and time/phase. A short entailed projection may omit a source obligation and cannot replace the source-defined unit. Local negative polarity and a quantifier field alone do not distinguish `NOT(ALL(...))` from `ALL(NOT(...))`. Use existing five forms and documented role/qualifier/expression carriers first; a required context link does not by itself bind an operator to its operand. MinIE does not solve general scope or nested representations; its annotation types are not new Noopedia fields. operator and granularity proposal (internal), crosswalk (internal). Research only, DOC_ONLY; frozen contract unverified; no new form, V-ID, property, gate or execution.
+
 
 ## S08 research synthesis — semantic granularity and address roles (non-normative)
 Minimality concerns semantic sufficiency, not word count. LR14/36 node/edge vs atom distinction, LR05 context sufficiency and LR09 annotation limits support treating predicates, participants, operand addresses, qualifiers and references separately. Event identity does not entail claim equivalence. Typed graph vectors are not embeddings; a numeric index can propose candidates, not truth, causal or identity evidence. Preserve scoped negation/modality and source-defined obligations even when represented through necessary dependencies. Unified crosswalk (internal). No new property, atom form or vector adopted.

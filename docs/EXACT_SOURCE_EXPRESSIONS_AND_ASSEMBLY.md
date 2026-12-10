@@ -1,5 +1,21 @@
 # Exact source expressions: storage, verification and assembly
 
+EXP‑28 (internal): matching citations and scope labels for a total and two shares make a shared denominator plausible, but do not formally bind that quantity or authorize a claim about use in C. The exact B2 response, failed guard, typed record, bound target, presented packet and realized wording remain separately replayable; no worded source carrier or storage extension added.
+
+[EXP‑20](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp20-typed-contracts) records separate conditional ports, necessary role witnesses and a bounded computed nominal difference. A role address, an immutable quote, an arithmetic derivation and a source assertion license are different; an attached forecast operand is not a standalone occurrence.
+
+**EXP‑14 DEV.** Attribution and content native controls (internal) keep document version/author, speaker, message/content, sign and mode on independent scoped proof paths. Withdrawing embedded content can withhold the content path without declaring the outer communication absent or promoting an unrelated assertion. EXP‑13 AUTO K still cannot inherit authored REF evidence.
+
+**EXP‑13 DEV.** K ref path (internal) verifies exact `ISSUED_STATEMENT→content→ExpressionRef`, an acyclic ordered AND/OR tree, scoped SAS and operand paths in one snapshot. It uses separately authored K REF, not the locked AUTO inventory (which still lacks the upstream expression). Withdrawal refuses composition without promoting operands or removing the independent constant.
+
+**EXP‑12‑R2 DEV.** Evidence (internal): K raw ordered AND was named by C2 but had already been excluded from C1 lock for missing exact evidence; separately, authored K expression is licensed offline and not projectable in the frozen binary reader. Distinct extraction and consumer boundaries.
+
+**EXP‑12 DEV.** Exact gateway windows and addressed forms (internal) preserve 31 UTF‑8/CP ranges. K has an ordered expression-valued relation in the checked REF structure; the binary native reader withholds that expression while retaining the independent Planck constant. Location, native readability and warrant remain distinct.
+
+**EXP‑11 · exact subranges.** The DEV adapter (internal) resolves named subline or disjoint CP/UTF‑8 intervals against versioned original bytes, without extending them to whole newline rows. Equal derived meaning does not erase signed/temporal qualifiers, original wording, source identity or which jointly needed evidence ranges were supplied.
+
+**EXP‑10 · evidence vs context.** Four thin panels (internal) distinguish an exact primary span from necessary numbers/qualifiers in context-only text. Exact byte equality and matching witness IDs establish neither support nor prescribed joint coverage. Pin version and intervals; use context to interpret the primary span, not silently as a premise. The bounded DEV adapter checks a versioned UTF‑8 range separately from its typed and warranted use.
+
 **Status: design proposal and local evidence audit.** Integrated with the existing atom, evidence and assembly designs; not a new semantic form, data contract, renderer or publication policy. No change to frozen AM001, EXP‑02/1, SAS, CIN, SPP, V01–V23 or production. No deployment or scale result. This is the single design note for the cross-cutting storage, checksum and insertion choices; source/atom lifecycles and normative prototype contracts remain in their own documents.
 
 ## 1. One mechanism, three distinct roles
@@ -20,6 +36,12 @@ Use the existing [atom forms and typed values](ATOM_MODEL_COMPREHENSIVE_DESIGN.m
 | 6. Formal operational structure | Profile/version, parsed expression tree, bound symbols, types/units, preconditions and validation status | That the source asserted this parse or that a computation is meaningful in every scope |
 
 Not every layer is required. Keep lineage, producer/tool/policy and verification **per edge/representation**: e.g. `BYTE_MATCH_TO_NAMED_REP`, `EXTRACTED`, `TRANSCRIBED`, `OCR`, `TRANSFORMED`, `RECONSTRUCTION_HYPOTHESIS`, `MALFORMED`, `ORIGINAL_UNAVAILABLE` are descriptive states here, not new enums. A hash only answers a byte question about the named layer. If an occurrence is explicitly attested but its original is unavailable, preserve the supported claim and uncertainty without showing a fabricated exact original. Attach new, evidence-backed correction to the prior derivative; do not mutate old version coordinates or infer world change from an extraction fix, superseding interpretation or new edition.
+
+An attachment, selector or materialized expression identifies evidence, not the assertion or its use. Two version-owned SAS occurrences may use identical evidence bytes yet differ in speaker, stance or scope. The general atom follows its supporting CIN to each SAS and exact selector; attaching only a document or URL does not establish that chain. See the [atomic provenance map](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#first-class-sources-and-atomic-provenance).
+
+### Experimental dependent-expression readings
+
+Under the accepted scoped [EXP-32 normalization contract](RESEARCH_TESTS_AND_RESULTS.md#am002-exp32), a typed `expression_only` use can be relocated only with an old-to-new occurrence and role map and inherited attribution. Under [ARCH-01-R1 V1.1](RESEARCH_TESTS_AND_RESULTS.md#am002-arch01-r1), two references to one body can carry different binding, effective modifier and standing. `effective_modifiers` reads the exact target and its origin; `read_bundle` preserves addressed context and relevant warrant within a use budget. Retain the graph/ancestry where needed. Neither a separate address nor a detached bundle independently asserts the expression or proves it. This is not a new storage or string-splitting convention.
 
 ### Minimal logical binding
 
@@ -81,6 +103,8 @@ Payload widths only, per **billion present** fields: HASH32 4 GB (≈3.73 GiB), 
 
 ## 4. Versioned addressability and selectors
 
+[EXP‑32](RESEARCH_TESTS_AND_RESULTS.md#am002-exp32) verified exact readback of moved selectors through a host-slot → dependent-target plan. The inherited source association remains to the host; a generated evidence wrapper is not a new precise quote. No source selector or licensing policy was changed.
+
 Follow [source registry/span references](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md) and the [citation graph](reference/ATOMIC_KNOWLEDGE_SOURCE_REGISTRY_AND_CITATION_GRAPH.md). `DOC` is logical work, `VER` specific captured edition/representation identity basis, not “whatever the URL returns today”. Indirect lookup through the SAS anchor suffices for an exact retained textual occurrence **if** representation bytes/authentication, encoding, coordinate policy and quote are pinned. It is not yet a tested universal SAS anchor for multimedia. Use original URL/DOI/shelf mark only as external route and provenance; snapshots stand independently of URL availability. Store one authoritative coordinate pair (`[start,end)` or `start,length` with `end=start+length` checked for overflow/empty/unordered bounds); prefer existing half-open contract, allow a compact adapter to derive length if justified. Do not store both coordinate pairs as authoritative. Any memoized alternate coordinates need a verified map with source/target representation version and policy. New edition gets new selectors and decisions, never reuses offsets by unchecked string match.
 
 **Two existing profiles are not interchangeable.** The general source design describes byte intervals in named byte representations. The executable INT‑03 S1/F1 contract linking SRC to a SAS anchor uses **zero-based Unicode code points**, half-open in strictly decoded pinned UTF‑8. Quote digest is of the UTF‑8 encoded slice. Existing Factory imported NFKC-derived content stays a distinct scoped representation with no automatic raw↔normalized alignment. A byte-range adapter derives positions by UTF‑8 encoding prefixes *of the same representation*; reject interior-byte boundaries on text decode, no UTF‑16 code units, graphemes, lines, tokens, guessed source offsets or implicit normalization. Use seek checkpoints/block indices as rebuildable aids when sparse decoding matters. LR68/W3C [Text Quote/Text Position/Data Position](https://www.w3.org/TR/annotation-model/#selectors) is a selector interchange analogue, not a proof or a directive to change core offsets.
@@ -125,6 +149,10 @@ For mathematical `E = k·x`, an assigned meaning needs addresses for `E`, `k`, `
 ### RC3 offline witness (separate from design acceptance)
 
 [RC3 compact input](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) separates visible payload and exact audit in one existing consumer packet, with a pinned map resolving 39/39 source occurrences per encoding. A synthetic literal checks one already-local authorized slot (unchanged UTF‑8 including whitespace and ±; fail on changed bytes or withheld permission). No literal from the captured windows was required in the RC2 LLM input. The witness does not implement rights/revocation, general selectors, batch/composition infrastructure, LLM readout or deployment; it does not close the following architecture gates.
+
+**EXP‑08 DEV comparison (internal).** A layout-sensitive source must retain its raw intervals; whitespace-normalized text can serve only as an index, not as evidence. Exact versioned line IDs recovered two disjoint intervals where a generated quotation had an ellipsis. That prevented a locator failure but did not license a wrong sign encoding or a missing episode role. This is measured behavior of the experimental adapters, not a normative change.
+
+**EXP‑09 exact anchor vs semantic warrant (internal).** Identical primary bytes survived a numerical substitution and an inverted sign all the way through the older documentary predicate. The controlled checker needed candidate meaning, the exact span and enough separately recorded context to bind the same event, not another quotation-matching heuristic. A scoped actual `content` read was possible with native pins and ordered operands; `EXPRESSION_ONLY` did not become a source claim. Source truth and general semantic verification remain open.
 
 ## 7. Evidence boundaries and next gates
 

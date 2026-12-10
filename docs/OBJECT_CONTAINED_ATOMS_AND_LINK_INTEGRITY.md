@@ -6,17 +6,19 @@
 
 ## 1. Architecture: the object is the physical storage unit
 
-The intended Noopedia storage model is **object-contained**. An object has an integer identifier and one **compressed JSON payload stored in a BLOB**. The payload contains the object's properties and its local atoms. **An atom is not an individual SQL row**, and there is no requirement for a canonical, global SQL table of all atoms. The exact current JSON schema, compression method, history implementation, and SPP adapter must still be inspected in code before any implementation claim is made.
+The intended Noopedia storage model is **object-contained**. An object has an integer identifier and one **compressed JSON payload stored in a BLOB**. The payload contains local atoms, links and necessary technical data. All object knowledge, including names and classifications, resides in atoms; any separately materialized property is a derived projection, not a second authoritative value. **An atom is not an individual SQL row**, and there is no requirement for a canonical, global SQL table of all atoms. Logical atom and component addresses resolve within their declared object or representation scope. A locally identified referent can be stable within that scope without a resolved global alignment. Display labels, atomic classification, and physical placement do not substitute for scoped reference resolution. The bounded SQLite laboratory does not change the intended canonical storage design. The exact current JSON schema, compression method, history implementation, and SPP adapter must still be inspected in code before any implementation claim is made.
 
 ```text
 Database object record                       Compressed JSON payload after decoding
 ┌────────────┬──────────────────┐           ┌────────────────────────────────────────┐
-│ object_id  │ compressed_blob  │  decode   │ object properties                      │
+│ object_id  │ compressed_blob  │  decode   │ atomic knowledge (incl. class/name)    │
 │ 100        │ ...              │ ────────> │ atom[1], atom[2], atom[3], ...         │
 │ 200        │ ...              │           │ local and cross-object vectors         │
 └────────────┴──────────────────┘           │ optional local metadata and revisions  │
                                            └────────────────────────────────────────┘
 ```
+
+**Identity and classification (9 December 2026, project direction).** The conceptual object header contains only technical identity (illustratively `id` and `lid`); it is not a store of mutable semantic fields. Mandatory broad-template and specific-type atoms provide the selected classification used in routing. Name and alias atoms supply derived editor/lookup labels. `TECH / measurement_unit` is the owner's classification of Celsius. `UNITS` is a projection from admitted unit objects, not a duplicate knowledge dictionary. Global object registration, reviewed alias/type authority, source-local to stable-object mapping and receipt pinning remain design work. The candidate input profile has packet/snapshot-local roots and named component addresses; do not confuse those with the older proposed numeric BLOB address or claim that a native migration occurred. [Current atomic model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification).
 
 ### 1.1 Atom address
 
@@ -26,7 +28,12 @@ The proposed stable address is **`(object_id INT, atom_id INT)`**. Both values a
 - **Semantic subject**: the entity or event the claim is *about*. It need not be the storage object.
 - **Object reference**: another object's identifier used as a semantic argument, without creating a second copy of an atom.
 - **Cross-object atom address**: a reference to an explicitly identified atom in another object, e.g., `(200, 12)`.
-- **Membership in an article or molecule**: a derived selection of addressed atoms, not another storage location or a duplicate fact.
+- **Intrinsic molecular membership**: a derived organization of exact references and eligible links, possibly across objects; not storage ownership, copying or a duplicate fact.
+- **Article/task inclusion**: selection for presentation; not intrinsic membership or a semantic role.
+
+#### Logical and physical addressing
+
+`(object_id, local_atom_id)` names the object-contained storage locator in this design. EKE's logical `article_id` identifies an article context and `atom_id` an atom in the declared resolution scope; neither is assumed interchangeable with `object_id` or `local_atom_id`. A scoped crosswalk may map the logical atom anchor to a physical record, but article referent, assertion identity, storage container and subject or other participant roles remain independent. An internal anchor (e.g. experimental `inside_atom_id` plus typed path/use context) identifies a constituent or occurrence of the owning atom; reliable reuse also resolves owner, role, source/graph version and applicable authorization. Valid resolution is not evidence that the binding is true. This correspondence does not define a new canonical address, imply physical migration or change the current codec.
 
 The local ID is never reused after publication, rejection, correction, archival, or deletion. This prevents a historic link to `100:7` from silently acquiring a different meaning. The object ID must also never be reassigned. If object merge/move operations are introduced, old object addresses need stable redirect or archival resolution, not silent reassignment.
 
@@ -42,11 +49,13 @@ An Eiffel Tower object can hold an atom about its location at the Champ de Mars;
 
 The storage object does not determine the subject of an event or a relationship with several participants. When a stable event object exists, its claims can be stored there; otherwise the ingestion rule for choosing a storage object still needs review. A later change to the *preferred subject* must not readdress a published atom by moving it silently between BLOBs.
 
-**Research cross-reference (non-normative).** In the CR‑02/08 evidence audit (workspace: `research/AM002-REAL-TEXT-DEV/CR02_CR08_COMPOSITION_DOCUMENTATION_AUDIT_RU.md`), equal local record keys in two document spaces did not identify a shared participant. A licensed join requires joint role values, a scoped identity decision and an export to the consumer; even a pinned proposition address or off-wire audit map does not substitute for those. Hiding limits external access to a role; `EXPRESSION_ONLY` limits use of an embedded proposition as a standalone assertion. Those are separate restrictions. This note adds no address, link kind or schema change.
+**Research cross-reference (non-normative).** In the CR‑02/08 evidence audit (internal), equal local record keys in two document spaces did not identify a shared participant. A licensed join requires joint role values, a scoped identity decision and an export to the consumer; even a pinned proposition address or off-wire audit map does not substitute for those. Hiding limits external access to a role; `EXPRESSION_ONLY` limits use of an embedded proposition as a standalone assertion. Those are separate restrictions. This note adds no address, link kind or schema change.
 
 **Literal availability is not physical co-storage (proposal).** The object BLOB remains the atom storage unit in this design. A read view may expose short permitted exact bytes directly by an in-object dictionary or verified detachable materialization. Long/reused payloads keep their existing addressable representation/BLOB, fetched for selected atoms in bounded batches. Fetch/cache keys are based on pinned version/selectors and policy, never a short hash alone; no cleartext inline copy may break retention withdrawal. See [storage comparison and width calculations](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md).
 
 ## 2. Three separate link planes
+
+[EXP‑32 offline observation](RESEARCH_TESTS_AND_RESULTS.md#am002-exp32): a physical path may change from a nested expression to a reference target while the logical occurrence remains at its original slot. Keep both paths and their binding, not merely the new target ID. This is not a change to the object-address scheme or reciprocal-link transaction rules.
 
 1. **World/domain claims:** `located_in`, `built_by`, `caused`, `has_height`, etc. are content of atoms, with semantic arguments and source evidence. They assert something *about the world*, including attributed or conditional claims.
 2. **Atom-to-atom vectors:** typed, directional relationships connecting two addresses: explanatory, temporal, contextual, contradictory, revisional, or topical. They may support molecular discovery. A vector **does not by itself prove** the relationship it describes.
@@ -147,6 +156,8 @@ A database transaction spanning two objects is useful **if available and cheap**
 
 ### Update an atom
 
+The physical storage envelope must support precise, local semantic editing regardless of whether an atom was generated by a converter or entered by a contributor. A proposed correction should address the atom or its version-specific constituent, preserve its prior evidence and standing, and produce a reviewable change rather than requiring complete source re-atomization. After an edit, test that the intended roles, values, conditions and relationships survive decode/readback and that unrelated atoms and their links are unchanged. Recheck affected bindings and evidence; invalidate only the dependent current views according to the actual version policy. An atom's storage order or owner is not its position in any future article. These are requirements for a correctable knowledge substrate, not an implemented edit endpoint.
+
 - **Metadata/display update:** if meaning is unchanged, the local address remains stable. Preserve historic source/review context.
 - **Meaning change:** create a new atom ID or an explicitly versioned meaning, and record `CORRECTS`/`SUPERSEDES` if warranted. Do not silently redefine a published address.
 - **Source correction:** update source/evidence decisions without quietly changing an assertion's semantic content.
@@ -213,7 +224,7 @@ Suggested retrieval dimensions:
 - allow a molecule to span several objects **without copying** atoms to another BLOB;
 - record the selected addresses, link policy and source/evidence revision set for reproducibility.
 
-**Graph discovery can proceed even without a page template.** A template may later select/arrange discovered molecules, not necessarily determine their membership. The same atom can appear in several molecules. A molecule does not need a durable SQL row or separate global ID: for ephemeral builds, a build recipe and exact members/versions are sufficient. Optional durable recipes must have evidence of repeated use before a new storage commitment.
+**Graph discovery can proceed even without a page template.** A template may later select or arrange discovered structures but does not determine their intrinsic membership. The same atom can appear in several molecules. A molecule does not need a durable SQL row or separate global ID: for ephemeral builds, a build recipe and exact members/versions are sufficient. Optional durable recipes must have evidence of repeated use before a new storage commitment.
 
 A link's **inverse half is not a second independent vote** for molecule membership or evidence. Count the logical `edge_ref` once. Links flagged `weak` cannot cause unbounded transitive clustering. `CONTRADICTS` and `ALTERNATIVE_VIEW_OF` organize contrasting claims but cannot be treated as positive evidential reinforcement.
 
@@ -222,6 +233,8 @@ A link's **inverse half is not a second independent vote** for molecule membersh
 The address `(object_id, atom_id)` identifies content within the shared object namespace, **not an individual user's private record**. Distinguish contributor, source author, extractor, reviewer and publishing authority. One person can withdraw their own submission; this does not automatically erase previously published knowledge, another person's independent attestation or a historic correction trail.
 
 Recommended operation flow: user proposes an atom or vector → source and rights checks → semantic validation → candidate resolution against existing local claims / SPP interpretations → approval or hold → object BLOB update and audit entry. Two contributions with identical wording are not automatically independent world evidence. When changing two objects, resolve concurrent revisions independently and maintain the cross-link operation's history for reconciliation.
+
+An evidence-linked edit should target the exact representation revision, constituent or relation. Append a genuinely new attestation without replacing earlier SAS evidence; keep a competing interpretation separate unless the scoped meanings are established as equivalent. Do not equate an object-local address with the identity of a source occurrence, and do not mint a source VER when only Noopedia's interpretation changes. See the [correctable lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#correctable-knowledge-lifecycle) and [source version map](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#first-class-sources-and-atomic-provenance).
 
 Permissions also apply to traversal: a public object must not disclose a hidden private atom via an exposed back-reference, error message, preview or molecule. A redacted target should resolve to a safe status rather than raw private content.
 

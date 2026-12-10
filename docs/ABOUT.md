@@ -2,6 +2,8 @@
 
 Project website: [noopedia.org](https://noopedia.org)
 
+**Current direction (9 December 2026).** One object identity, all knowledge in atoms, one common structural model, many language and task presentations. Names and both object classifications are atoms. The ten templates and fourteen layers preserve meaningful ways of perceiving, investigating and organizing knowledge rather than flattening it into a collection of facts. The broad template and specific type choose helpful research questions, editor controls and default views. [Conceptual organization](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#unity-without-loss-of-organization). [Structural principles](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [recent small-scale experiments](research/atomic-input-and-unit-objects-review-2026-12-09.md).
+
 **Noopedia is a research project about how human knowledge can be organized to support further inquiry.** It draws on **Vladimir I. Vernadsky's** ideas about the noosphere and scientific thought as a planetary phenomenon. Its principles, methods, and possible implementations remain open to revision.
 
 The aim is broader than building an encyclopedia or a particular piece of software. Noopedia asks how a shared body of knowledge can keep claims connected to their sources, evidence, competing interpretations, and later corrections, so that readers can see how understanding changed and where questions remain.
@@ -18,7 +20,7 @@ Noopedia's [guiding principles](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md#
 
 Atomization, molecular assembly, MPOV, Noo-View, Noo Atlas, and AI-assisted work are research directions—not a fixed definition of Noopedia. The project may also prove fruitful through other implementations and independent research inspired by the concept.
 
-Current research asks what survives when a source is interpreted, organized into linked knowledge, and used to write a new article. In bounded studies, an authored representation covered all selected meanings, but neither authored nor automatically extracted inputs yielded complete reconstructed articles. The project is not a finished encyclopedia or reconstruction system.
+Current research asks whether knowledge can be extracted from sources, represented in a compact, sufficiently complete and editable atomic structure, preserved, and expressed again in different forms. The aim is to reconstruct knowledge, not to convert text or preserve the artistic form of a literary work; a source can yield no atoms, or establish knowledge only through contextual interpretation. See the [knowledge-first principle](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text). Automatic atomization is an essential way to populate that structure, but it need not produce a perfect first draft: contributors and AI agents should be able to correct and extend the knowledge itself. The long-term target is a representation that can faithfully store and expose the intended meaning, independently of how it was entered or which output template uses it. The [constructive baseline](RESEARCH_TESTS_AND_RESULTS.md#am002-exp26-ext) covers eight selected real-world texts. Authored representation, automatic extraction, knowledge cards and free article writing are distinct: a later review found connected articles from the extended packets, with residual losses. Complete reconstruction is not demonstrated. The project is not a finished encyclopedia or reconstruction system.
 
 ## Authors
 

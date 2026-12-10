@@ -1,5 +1,13 @@
 # Noopedia — Research Notes
 
+**Navigation:** Use the [main thematic guide](../README.md) to choose a short reading pack. This index covers research results and historical experiments, not the current conceptual authority. This edition contains selected notes and conclusions; the underlying evidence archives are not included.
+
+**New evidence — 9 December 2026:** [Fundamental atom review, deterministic intake and unit objects](atomic-input-and-unit-objects-review-2026-12-09.md). Source archives and offline replay evidence; water, botanical components, source revisions, bilingual reconstruction, 49 intake tests, 10 resolver tests and limitations. Provisional candidate only; no new scientific acceptance status or campaign authorization.
+
+**Current scope:** [knowledge, not text](../PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text). Historical experiments preserve their original questions, definitions, denominators and outcomes. Future extraction/reconstruction studies evaluate knowledge identified in context, not all meaningful expressions. The [comparative program](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) describes compactness and valid zero-atom controls; no new work is authorized by this note.
+
+- [EKE-03 results and limitations](../RESEARCH_TESTS_AND_RESULTS.md#eke-03-scientific-closeout) and [AUTO-RECON-01 review](../RESEARCH_TESTS_AND_RESULTS.md#auto-recon-01--r6-review-and-rc1-finalization).
+
 Independent, source-traceable notes on what Noopedia's experiments have actually demonstrated, what failed, and what remains an open question. Each note stands on its own, keeps the original study IDs and negative results, and states precisely what its evidence does and does not support.
 
 These notes summarize historical research runs. They are **not** a claim of production readiness, and a scoped pass in one note is never an aggregate success rate. Where an experiment has not been run, the note says so.
@@ -7,6 +15,13 @@ These notes summarize historical research runs. They are **not** a claim of prod
 **Read next:** [Worked source-to-article example](../WORKED_KNOWLEDGE_EXAMPLE.md) (real Census results, with a separate invented teaching case), [AM002 findings through EXP-28](../RESEARCH_TESTS_AND_RESULTS.md#am002-exp24-exp28), or [ASTRA-R2 follow-up tests](astra-r2-followup-tests.md) (proposed, not executed).
 
 ## Notes
+
+- [EXP-35-R1: occurrence-preserving transport and semantic verification](am002-exp35-r1-occurrence-transport.md) — scoped acceptance registered; no adoption or regrade.
+- [EXP-36 / R1: lifecycle and exact-use semantic qualification](am002-exp36-integrated-lifecycle-and-qualification.md) — EXP-36 remains PARTIAL / ACCEPT_SCOPED; R1 VERIFY / RESEARCH_DONE / ACCEPT_SCOPED.
+- ARCH-REVIEW-02 (internal) — two original advisories, scoped comparison without adoption.
+- The Experimental Knowledge Engine (internal) — canonical, accepted, implemented and proposed layers separated. EKE-01 (internal) is scoped accepted; EKE-02 (internal) has scoped scientific acceptance; the frozen natural-source C1 non-execution remains. EKE-02-R1 (internal) records scoped acceptance of bounded semantic-interface results and independent contrasts; execution is partial and the outbound QA incident remains audit-only. Current AM002 synthesis (internal).
+- [EXP-35: architecture-aware automatic atomization](am002-exp35-architecture-aware-atomization.md) — partial execution; automatic local grounding witness, false bridge, and unresolved cross-source verification; ACCEPT_SCOPED of partial evidence.
+- [EXP-34B: multi-source integration and intrinsic molecular organization](am002-exp34b-integration-and-molecules.md) — bounded constructive evidence under authored premises (`ACCEPT_SCOPED`), negative matched composition and discovery evidence preserved.
 
 - [Meaning preservation](meaning-preservation.md) — what must stay bound through atomization and prose, and how to tell source correctness from packet-grounded continuity.
 - [ASTRA-R2 external model review](astra-r2-review.md) — integrated formal criterion, finite experimental controls and limits. Its exact external companion was supplied with a private delivery, not as a public download. Distinguish this review from internal AM002 rounds R1/R2.
@@ -38,6 +53,15 @@ Related public documentation: [Research Tests and Recorded Results](../RESEARCH_
 See [Related Research and References](../RELATED_RESEARCH_AND_REFERENCES.md) for external work, and [Comparative Semantic Research Program](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) for proposed experiments in context-aware decomposition, semantic graphs, molecular grouping, reconstruction and legal rules. These are distinct from the historical results summarized above.
 
 **Exact-expression brief (architecture only).** [Evidence, literal storage and deterministic realization](../EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md): independent byte/visual/semantic observables, collision limits and the DART rendering counterexample. Routed through CR‑07/06/13; not a run and not an AM002 execution gate.
+
+## Integrated scientific findings
+
+- [AM002 EXP-33 and ARCH-01 synthesis](am002-exp33-arch01-consolidated-findings.md): accepted scoped findings, failed hypotheses, exact evidence, architectural boundaries and follow-on requirements.
+- [AM002 EXP-34A composition synthesis](am002-exp34a-composition-synthesis.md): scoped multi-template witnesses, limits of lexical selection and explicit closure, and reference-only requirements for correspondence and multi-source research.
+
+- [EXP-34B — Intrinsic organization and multi-source composition](am002-exp34b-integration-and-molecules.md).
+- [EXP-35-R1 — Occurrence-preserving transport](am002-exp35-r1-occurrence-transport.md).
+- [EXP-36 / R1 — Integrated lifecycle and qualified context](am002-exp36-integrated-lifecycle-and-qualification.md).
 
 ## Project-wide scientific programme
 

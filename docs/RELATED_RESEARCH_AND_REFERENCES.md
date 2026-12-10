@@ -308,7 +308,7 @@ No LR06/LR20/LR24–26 status change, no new experiment or runtime validation; n
 <a id="living-register"></a>
 ## Living literature register
 
-**2026-11-28 · Use in AM002 R13 stage 1.** R13 crosswalk in the exact delivery (workspace: `docs_work/tests/AM002/RUN_STATE.md#r13-offline`) routes LR63/64/66 to binding and supported unknowns, LR67/68/77/86 to joint grounds and exact versioned evidence, and LR91 to the boundary between repeated and independent evidence. These are uses of the recorded extracts / partial readings; no new primary-publication verification, literature rating or parallel register.
+**2026-11-28 · Use in AM002 R13 stage 1.** R13 crosswalk in the exact delivery (internal) routes LR63/64/66 to binding and supported unknowns, LR67/68/77/86 to joint grounds and exact versioned evidence, and LR91 to the boundary between repeated and independent evidence. These are uses of the recorded extracts / partial readings; no new primary-publication verification, literature rating or parallel register.
 
 A record describes a particular work, release, specification or edition and the question for which it was inspected. A source can have several questions with different outcomes. Append dated changes, identify which earlier assessment they qualify and keep the historical source notes. The following axes are independent.
 
@@ -448,7 +448,7 @@ The following source cards carry forward the passages inspected, specific contri
 
 #### V61 · Scientific Thought as a Planetary Phenomenon
 
-V. I. Vernadsky, 1991 edition, Moscow, Nauka (USSR Academy of Sciences). [Russian source text](https://infoliolib.ru/philos/vernadsky/nmysl3.html).
+V. I. Vernadsky, 1991 edition, Moscow, Nauka (USSR Academy of Sciences). [Primary source or identified edition](https://infoliolib.ru/philos/vernadsky/nmysl3.html).
 
 **Access — SECTIONS.** Chapter 3, §61, including the paragraph after the description of a common scientific apparatus. Edition separately checked in the Russian State Library catalogue.
 
@@ -876,7 +876,7 @@ International Image Interoperability Framework Consortium, version 3.0, 3 June 2
 
 ## ASTRA-R2 external comparison (28 November 2026)
 
-The external R2 study reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (workspace: `research/ASTRA-R2/LITERATURE_REVIEW.md`), bibliographic registry (workspace: `research/ASTRA-R2/BIBLIOGRAPHY.tsv`) and comparison matrix (workspace: `research/ASTRA-R2/COMPARATIVE_MODEL_MATRIX.tsv`) retain its local citation IDs, version and access scope. This is an attributed reading record, not a claim that the current editor independently reread the 34 works; the pre-existing LR IDs/statuses are not overwritten. The principal transferable distinctions are:
+The external R2 study reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (internal), bibliographic registry (internal) and comparison matrix (internal) retain its local citation IDs, version and access scope. This is an attributed reading record, not a claim that the current editor independently reread the 34 works; the pre-existing LR IDs/statuses are not overwritten. The principal transferable distinctions are:
 
 | Research family and R2 local IDs | Transfer to Noopedia and limitation |
 |---|---|
@@ -889,4 +889,4 @@ The external R2 study reports 34 sources (32 relevant-section readings, two abst
 | RST, MOD, VIEW | Task-specific composition, preservation of obligations and invalidation on query changes; no unique universal molecule. |
 | WA, CHART, ALLEN, PEARL | Versioned selectors/scale, interval semantics, causal effects under assumptions; conditional formal relations cannot be imported as generic V-ID inference. |
 
-R2 reports a prepared-table comparison of 22 cells from UMR, UMRP and ChartQA; see [recorded results](RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results) and the tabular protocol (workspace: `research/ASTRA-R2/PUBLISHED_TABLE_EXPERIMENT.md`). The study did not repeat the publications' training or automatic PDF extraction. Use the original R2 local IDs in citations; do not confuse them with the project's LR register.
+R2 reports a prepared-table comparison of 22 cells from UMR, UMRP and ChartQA; see [recorded results](RESEARCH_TESTS_AND_RESULTS.md#astra-r2-results) and the tabular protocol (internal). The study did not repeat the publications' training or automatic PDF extraction. Use the original R2 local IDs in citations; do not confuse them with the project's LR register.

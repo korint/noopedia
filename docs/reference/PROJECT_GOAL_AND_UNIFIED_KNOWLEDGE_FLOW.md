@@ -2,6 +2,8 @@
 
 **Current architecture statement (18 October 2026).** This is the **target** architecture and its mapping onto already accepted milestones, not a declaration that a persistent store or publication service exists.
 
+**Design-priority clarification (7 December 2026):** automatic atomization is a required intake capability, not the only entry route or the definition of a complete knowledge structure. A good converter creates an initial, inspectable representation; human and AI contributors must be able to author, correct and supplement that representation directly and preserve the intended meaning through storage and readback. One versioned knowledge substrate then serves distinct templates without arranging atoms as an article or re-extracting the original documents. The October milestone diagram and dated implementation snapshots below remain historical; the correction workflow is a target, not an implemented bridge. See [the correctable lifecycle](../KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#correctable-knowledge-lifecycle).
+
 ## One pipeline, multiple publication types
 
 An incoming source can be a news article, an official report, a historical letter, a scientific paper or an existing web page. It is first stored as an immutable `source_revision`, with rights and exact source bytes, then decomposed into evidence-anchored atomic assertions and interpretations. eent separates identity from claim semantics; WP2 records scoped relationships; WP3 assembles propositions; WP4 preserves origin dependence and uncertainty. A reprint is another document **but not another independent source of evidence**. Any derived NOOPEDIA article retains lineage to the ORIGINAL inputs and cannot certify itself.
@@ -73,6 +75,7 @@ A selection ledger must be explicit and independently authenticated **before** a
 3. A new version of one source updates affected knowledge and dependent articles while older evidence/article versions remain replayable.
 4. Every published factual unit is traceable back to a source revision, evidence span, proposition and policy/review decision.
 5. A publishability claim has independent structural AND semantic evidence, not just a model's self-rating.
+6. A contributor can correct or add a semantic unit in the shared knowledge version, retain its evidence and history, and recover the corrected meaning in multiple compositions without altering unrelated valid knowledge or regenerating the entire source. Test this separately from automatic intake accuracy.
 
 The current S3 fixture has 0 confirmed identity unions and WP4 independence UNKNOWN; it must not be advertised as proof of merged corroboration. S4 can evaluate conservative attributed drafts; a later positive controlled fixture must show genuinely compatible synthesis without making up missing evidence.
 
@@ -98,7 +101,7 @@ INT-03 S4 therefore establishes least-privilege runtime roles, security-policy a
 
 The current closing trust gate is S4/F4, not a new knowledge-model stage. F3 fixed continuity-bound authority advancement; F4 must bind rotated-key cryptographic identity and code-gate lifecycle rotation before trust mutation/signing. INT-04 remains blocked until F4 independent acceptance.
 
-The durable knowledge plane is an intermediate representation, not a final article store. The normative outward path is `ARTICLE_REQUEST → OUTPUT_PROFILE → KNOWLEDGE_SELECTION → ARTICLE_OBLIGATIONS → FACT_BUNDLE → ARTICLE_PLAN → text/citation compiler → semantic verification`. `OUTPUT_PROFILE` controls epistemic/selection rules; `EDITORIAL_STYLE` controls prose form; a `VIEW` can render one semantic plan as full article, short summary, bullets, timeline or mobile card. A NOOPEDIA-derived article may be stored/versioned but receives zero new independence credit for propositions inherited from its inputs. See `ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md`.
+The durable knowledge plane is an intermediate representation, not a final article store. The normative outward path is `ARTICLE_REQUEST → OUTPUT_PROFILE → KNOWLEDGE_SELECTION → ARTICLE_OBLIGATIONS → FACT_BUNDLE → ARTICLE_PLAN → text/citation compiler → semantic verification`. `OUTPUT_PROFILE` controls epistemic/selection rules; `EDITORIAL_STYLE` controls prose form; a `VIEW` can render one semantic plan as full article, short summary, bullets, timeline or mobile card. A NOOPEDIA-derived article may be stored/versioned but receives zero new independence credit for propositions inherited from its inputs. See `ARTICLE_FACT_ARTICLE_WORKFLOW.md`.
 
 
 ## V4.8 — durable/trust substrate accepted; lifecycle becomes the problem

@@ -1,6 +1,6 @@
 # ASTRA-R2 follow-up — actionable research and test proposals
 
-**30 November 2026 · proposal / NOT_RUN.** This is a planning supplement to the [standing comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up), not a new run, authorization, accepted schema, or replacement for any historical outcome. The identifiers T1–T10 below are local planning labels, not registered experiment IDs. Reconcile against current repository evidence and documented approvals before registering a run. The original recommended studies (workspace: `research/ASTRA-R2/RECOMMENDED_RESEARCH.md`) and open questions (workspace: `research/ASTRA-R2/OPEN_SCIENTIFIC_QUESTIONS.md`) remain unchanged.
+**30 November 2026 · proposal / NOT_RUN.** This is a planning supplement to the [standing comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up), not a new run, authorization, accepted schema, or replacement for any historical outcome. The identifiers T1–T10 below are local planning labels, not registered experiment IDs. Reconcile against current repository evidence and documented approvals before registering a run. The original recommended studies (internal) and open questions (internal) remain unchanged.
 
 ## 1. Adopt the principle; test the mechanism
 
@@ -104,6 +104,8 @@ These are example DEV controls, not blind HOLDOUT data. Lock independent held-ou
 - Decision: if an equally resourced baseline works as well, do not claim a unique semantic advantage. Investigate which component or design assumption changes the result. Respect rights, privacy and voluntary participation.
 
 ## 4. Reusable protocol and decision gates
+
+Subsequent narrow DEV evidence: [EXP‑32](../RESEARCH_TESTS_AND_RESULTS.md#am002-exp32) exercised T2/T4-style scope/binding and selector migration under one reversible rewrite, with a limited T7-style measurement-role preservation control. It does not close these proposed tests: the constructed examples are not independent/blind and versioned updates, quantitative inference and learned atomization remain outside its scope.
 
 Before a run, pin the actual input package/version and its permitted context, define X (admissible states), Q (typed questions), K (contexts), U (allowed updates), equality of answers and available decoder inputs. The following is a template for an evaluation plan, not a database schema:
 

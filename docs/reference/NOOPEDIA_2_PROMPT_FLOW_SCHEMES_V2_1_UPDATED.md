@@ -1,5 +1,7 @@
 # Status (16 October 2026)
 
+**Current design clarification — 9 December 2026.** The diagrams below describe historical target orchestration. For the current design use a common knowledge-atom grammar, not a template-specific allowlist, and separate a justified empty result from a failed candidate. Code retains invalid RAW and validates deterministic values/references before commit; it does not decide truth. Template/type atoms feed research, editor and default display projections. [Current input boundary](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-input-and-typed-references); [prototype evidence](../research/atomic-input-and-unit-objects-review-2026-12-09.md).
+
 > The 16-October-2026 operational-integration status block formerly inlined in this document now lives in one shared file: `NOOPEDIA_2_OPERATIONAL_INTEGRATION_STATUS.md`. Current work status: `INTEGRATION_STATUS_2026-10-18.md`. The specification text below is unchanged.
 
 
@@ -11,7 +13,7 @@
 
 ---
 
-**Reading the single-template arrows:** “ONE document-level strategy” and “template-specific strict schema” describe orchestration/envelope constraints, not a restriction to knowledge about the article's main subject. Secondary-referent assertions must retain evidence and an explicit route or hold; the arrows do not imply multi-template durable admission is already implemented. See [Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#topic-independent-atomization) and [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing).
+**Reading the single-template arrows:** “ONE document-level strategy” and “template-specific strict schema” describe orchestration/envelope constraints, not a restriction to knowledge about the article's main subject. Secondary-referent assertions must retain evidence and an explicit route or hold; the arrows do not imply multi-template durable admission is already implemented. See [Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#31-topic-independent-atomization--normative-principle) and [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing).
 
 ## SCHEME 1 — The 7 stages at a glance (who is code, who is a prompt)
 

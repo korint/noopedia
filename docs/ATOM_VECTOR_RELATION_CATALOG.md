@@ -14,6 +14,12 @@ There is no justified claim that the full vocabulary can be fixed permanently at
 
 ## 2. Link versus atom predicate versus source citation
 
+**EKE-03 qualification boundary.** In the completed comparison (internal), all 202 resolved A1 references/uses were `SUPPORT_ONLY`, not automatically operative semantic vectors or membership edges. For example, P06 a2 uses a1's extraordinary-circumstances condition; a4's exact `timing_requirement` use targets the whole a3 deadline rule, not the ten-day nomination value. These are development witnesses, not qualified catalog entries. An effect beyond support needs operation-specific evidence about the exact role, occurrence, scope, direction and documentary authority; declarations, constituent uses, dependency, applicability, identity, attribution and provenance cannot be conflated. No lexical predicate alone, shared referent, automatic inverse or co-occurrence licenses it. No catalog entries or rules changed at Stage B.
+
+**EKE-04A scoped follow-up.** Trace and measures (internal) · experimental effect contract (internal) · Stage B (internal). On four exact historical cross-root uses, the native arm preserved inherited `SUPPORT_ONLY` (no new native qualification rule tested). A single trusted reviewed premise licenses P06 a4's exact directed use of the whole deadline rule as `CONTEXT_ONLY`, not the nomination timing value, an inverse, evidence transfer, or membership. The 13 extra A0 uses were declarations; the A0 census is not new matched qualification. Operation licensing and formation eligibility remain separate. No catalog predicate, relationship type, or rule changed at Stage B.
+
+The accepted EKE-03A evidence (internal) distinguishes a represented relationship, a versioned declarative projection and a separately qualified use mapping. Unsupported or merely proposed meanings stay readable without execution. Exact typed endpoints can address a parameter or its concrete use, not silently the entire relation; a citation or reciprocal navigation pointer is not an inverse semantic assertion. The Addendum 03 profile (internal) requires an explicit, version- and input-bound grant for a directional transform, with no transfer of evidence or general license.
+
 Consider the phrase *“Event A caused event B.”*
 
 - **World-facing claim:** an atom records the source-supported proposition that event A caused event B, with any author attribution, time and uncertainty. Its predicate may be `causes` and its arguments refer to events A and B.
@@ -140,6 +146,23 @@ The following interpretation safeguards supplement the candidate descriptions ab
 
 In the finite controls, strict interval-before chains were all valid (7/7); 812 of 4,697 intersection chains had disjoint endpoints. Fixed-theory inclusion was transitive on 175/175 chains, while 194/254 incompatibility chains had compatible endpoints. A structural model with `M=X, Y=X xor M` gave nonzero local intervention effects but zero total effect of `X` on `Y`. These are conditional mathematical controls, not validations of V03/V04/V15/V20/V01 runtime behavior. The proposed YAML is intentionally unchanged.
 
+### Conceptual relationship crosswalk
+
+The owner’s distinctions are requirements on preserved meaning. The entries below are **existing candidates**, not adopted vector types, new inference laws, or changes to the catalogue or YAML. Compare the correct endpoints first: version lineage, occurrence correspondence, assertion meaning, evidential support and editorial history are different planes.
+
+| Distinction | Existing route | Clarification or unresolved question |
+| --- | --- | --- |
+| Equivalence | V21 reviewed comparison; V22 candidate only | Requires matched roles, scope, modal force and comparison policy. Even established equivalence does not merge provenance or authorize substitution in a different context. |
+| Complementarity | Composition/selection of compatible contributions; V08, V09 or V12 only when those meanings actually apply | No generic complementarity vector is established. Determine when compatibility plus useful addition is a warranted relation rather than a template-relative grouping. Neither compatibility nor topical proximity licenses fusion. |
+| Contradiction | V15 candidate; distinguish V14 challenge | Requires justified incompatibility in matching or overlapping scope; not mere unequal values, alternate readings or changing states. |
+| Refinement | V08 qualification and, where demonstrated, V20 narrower/broader content | A more precise observation may add or change a commitment rather than entail its predecessor. Typed comparison for qualified measurements and context-sensitive scope remains research. |
+| Correction | V17 and separate source/representation histories | Preserve the evidenced act identifying an earlier statement as erroneous, the replacement content and any separate correctness assessment. V18 or publication date alone does not establish correction. |
+| Supersession | Scoped replacement in source, institution, or representation/decision history; V18 only for its documented source-content revision scope | No general semantic supersession operator is accepted. Who replaced what, when, under which policy and effect must be recoverable without implying falsity or correction. |
+| Alternative interpretation | V19 for evidenced perspectives; CIN alternatives for unresolved readings of an occurrence | Do not conflate an actual attributed hypothesis with ambiguity in a reader’s interpretation. Alternatives may coexist or genuinely conflict. |
+| Derivation | V16 with V11 dependency where warranted | Distinguish an actual recorded derivation with method and complete premises from possible entailment or publication dependence. |
+
+See the [source-version distinction](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#version-lineage-and-assertion-correspondence), [semantic comparison principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md#contradiction-versus-change) and prospective tests (internal). Do not manufacture an edge to fit an unqualified label.
+
 ## 5. Properties of atoms relevant to vector semantics
 
 To determine whether a vector is meaningful, the source and target atoms must expose enough semantic structure. The following is the **target logical contract**, not a claim that today's Factory validates every field:
@@ -177,12 +200,12 @@ Candidate extraction may propose a link. Before accepting it as a semantically r
 
 ## 7. Automatic molecule discovery based on vectors
 
-The link catalog is the main input to molecular discovery, rather than a system of manual article-level atom selections.
+Formation uses internal references, exact bindings and eligible typed links. The catalog below is a design candidate for those links, not an adopted policy or a template selector. A carrier attached at an exact use cannot reseed or propagate to the root or other constituents.
 
 ```text
 Object BLOBs → decode atoms/vectors → resolve target addresses
             → validate link symmetry and review/status
-            → identify local structures around event/topic/question
+            → derive local structures from exact anchors and eligible dependencies
             → traverse meaningful typed links within boundaries
             → enforce closure of required context/premises/qualifiers
             → retain contrasts and unresolved hypotheses
@@ -307,24 +330,34 @@ Uniform Meaning Representation (UMR) is a priority external formalism for invest
 
 S01 provides a preliminary crosswalk (internal); S02 will audit exact directions, explicit/inferred status and molecule closure. V01–V23 and proposed YAML unchanged; no runtime certification or new experiment.
 
+
 ## Research note — S02 normalized endpoints and relation policies
 
 The UMR vector crosswalk (internal) is an analytical comparison, not a change to the proposed catalog. Normalize UMR document-level temporal argument order before projecting V03; temporal `:depends-on` denotes a time anchor, not V11. Interval containment does not establish V07. Entity coreference may be represented by a shared entity reference; reviewed event identity may use a shared event reference rather than all-pairs V06 links, and does not entail V21. V08/V09 can preserve required context but do not by themselves prove a binding from a particular report occurrence to its precise proposition or operator scope (MINI-05 M05). V15/V19 require their own matched scope/attribution evidence. V22/V23 cannot promote semantic equality or establish molecule closure. Evaluate typed direction, inverse, endpoint role and evidence before grouping; count reciprocal halves as one relation. All V01–V23 and YAML unchanged. The S02 report and molecule design notes are internal.
+
 
 ## Research note — S03 relation fidelity, explicit and derived links
 
 [AnCast++ (LR34)](https://aclanthology.org/2025.findings-acl.1008/) motivates separate evaluation of node correspondence and document relation families. In Noopedia a proposed audit unit is one canonical logical vector with exact eligible endpoint addresses/roles, type, direction, scope and group/operand identity. Normalize an approved inverse (e.g. FOLLOWS(B,A) = PRECEDES(A,B)); reciprocal half-link integrity is a separate B check and neither mirror is independent evidence. Incorrect identity, scope or attachment is not rescued by a correct label. Preserve explicit/derived provenance: compare explicit and closure-equivalent views separately, only under independently justified composition rules and compatible scope. Never infer arbitrary transitivity from connectivity, especially for overlap, causal, context, contradiction and topical links. Evaluate source support and completeness outside graph alignment, report unknown and N/A separately, do not use a single score to authorize links. S03 evaluation proposal (internal) is DOC_ONLY and NOT_RUN; no change to V01–V23 or the YAML catalog.
 
+
 ## S06 research note — point roles, intervals and temporal scope (2026-11-25)
 
 LR19 MATRES `BEFORE(A,B)` compares starts, whereas the June 2025 UMR reference LR36 uses right-to-left temporal arguments. Neither label establishes the endpoint semantics of V03 by itself. A start-before relation is compatible with disjoint, intersecting or nested intervals; clarify the frozen V03 comparison role before conversion (`CONTRACT_AMBIGUITY`, not a new V-ID). V04 requires supported overlap under a compatible frame and is not transitive; V05 requires a documented world transition of the same resolved referent/property, not source revision. Equal starts do not imply V06 or V21; interval inclusion does not imply V07; order does not imply V01. No automatic closure across incompatible modal/attribution contexts. Preserve explicit versus derived provenance, and count reciprocal halves as one logical relation. Reuse documented MINI-05 M03/M04/M07 and MINI-04 state-transition findings in their tested scope. Analysis and proposed residual controls (internal), crosswalk (internal). No YAML/catalog promotion, transitivity flag change or runtime certification.
+
 
 ## S07 research observation — qualification, priority and exact targets (non-normative)
 
 LR01 §§4.2.1, 4.4: `Override` relates a higher-priority rule to a lower-priority rule, whereas context associations may target a precise component. Preserve the existing forward/inverse pairs: V08 qualifier→qualified atom; V09 dependent→required context; V10 rule→antecedent; V11 conclusion→joint premises; V16 derived output→derivation inputs. V08 is not executable override; V09 does not establish exact report-content or operator-operand binding; V10 does not assert that its antecedent occurred. Do not split AND groups into independently sufficient rules. Inverse records are structural invariants, not independent support. A potential rule-to-rule domain RELATION is a design question (`CONTRACT_AMBIGUITY`), not a new vector kind. A changed derived conclusion is not automatically V05/V17/V18. V15/V19 require their existing scope/attribution semantics. See S07 report (internal), semantic crosswalk (internal). YAML V01–V23 unchanged; frozen support unverified.
 
+
 ## S08 research synthesis — precise endpoints and molecule policies (non-normative)
 UMR-to-molecule map (internal) consolidates LR14/15/36/34. Normalize the *semantic* orientation of temporal roles, not surface labels or TC²'s internal `r`; V03 start-vs-end/interval contract remains ambiguous, V04 non-transitive; temporal depends-on is not V11. Distinguish entity/event refs, claim equivalence, domain predicate, graph projection and evidence links. Exact report/operand binding is not generic V09 (M05). Mandatory, structural, contrast, weak and none are different uses; no merge from common entity or connected component, no all-pairs identity requirement. Strict explicit vs separately justified derived edge audit; one logical edge and separate reciprocal integrity, source support independent. All V01–V23 remain proposed, YAML unchanged; no new inference or grouping rule adopted.
+
+
+## EXP-35 observation — A plausible relationship can carry the wrong address
+
+[Partial EXP-35 evidence](research/am002-exp35-architecture-aware-atomization.md) includes one model-proposed V09 admitted at a root even though its intended target role belonged to a particular operand; the result expanded a molecular view to the enclosing alternatives. Technical admission and a source substring do not establish the occurrence, direction or meaning of a link. Candidate, licensed semantic link and traversable arc are different statuses. This does not revise the catalog or promote any relation type. [EXP-35-R1's scoped acceptance](research/am002-exp35-r1-occurrence-transport.md) keeps the exact intended use and physical carrier separate. Only one of 30 sidecar claims in the technically recovered inputs may attach a carrier in the bounded experiment; the other 29 remain withheld. The wrong whole-operand target was refused, not repaired. This does not extend the catalog or grant automatic authority, nesting, inheritance or identity.
 
 ## Research note — LIT-C: discourse labels are not domain relations
 

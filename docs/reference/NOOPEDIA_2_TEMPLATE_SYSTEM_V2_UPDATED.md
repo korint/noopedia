@@ -1,21 +1,64 @@
 # Status (16 October 2026)
 
+**R5 development note.** See the [preliminary open object-type catalog and Knowledge Tree](../OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) for types under all ten templates and examples of template/type-specific research, editor and display profiles. The catalog is not an exhaustive taxonomy or a new storage grammar. The original 14-domain Knowledge Tree reference is retained; atomic links to domain objects are proposed, and the original full tree still needs recovery.
+
+<a id="templates-as-research-editor-and-display-profiles"></a>
+
+## Current project decision — 9 December 2026
+
+**Authority for current conceptual design.** The ten templates `BIO`, `CHRONOS`, `TOPO`, `LOGOS`, `TECH`, `ART`, `ORG`, `ETHNOS`, `PHENOMENON`, `ARTIFACT` are meaningful broad classifications of the subjects of human perception and inquiry, used for research, editing and presentation. They are not an exhaustive partition of reality, a closed ontology, distinct wire formats or storage schemas. Their existing codes, conceptual distinctions, question lists and connections to the fourteen-layer framework are retained as active conceptual design. They are not merely UI categories. The more specific `type` of an object is independent of its atom `form`. The owner fixes the example `celsius` to **`TECH / measurement_unit`**. Both template and type are mandatory classification atoms of an admitted knowledge object; names, synonyms and all other semantic properties are atoms too. Technical identity (`id`, proposed `lid`) is distinct from knowledge. Resolve classifications through evidence and reviewed policy; keep historical/conflicting assertions. The default profile can be changed without rewriting the knowledge, and no forced split or immutable template is required merely by a presentation classification.
+
+### Why the ten distinctions matter
+
+The original distinctions are retained because each makes a different kind of question natural. The following table expresses their continuing conceptual role, independent of the historical body/axis/graph storage conventions. These are guiding modes of inquiry, not restrictions on the knowledge that may be represented.
+
+| Template | Subject of perception and inquiry | Characteristic questions |
+|---|---|---|
+| `BIO` | Individual life and agency | Who is this individual? What changed over their life? What roles, actions and relationships are established? |
+| `CHRONOS` | Occurrences and transitions | What happened, when and where, in what phases, with what participants, causes and consequences? |
+| `TOPO` | Places and spatial reality | Where is it, what are its boundaries and features, and how have they changed? |
+| `LOGOS` | Thought and abstract systems | What is proposed, on what premises and evidence, with what intellectual lineage, criticisms and alternatives? |
+| `TECH` | Functional mechanisms, natural and technical systems, standards | How does it work, what properties or rules define it, how is it used, and how has it developed? |
+| `ART` | Creative expression and works | What is the work, who created it, what are its form, context, components and reception? |
+| `ORG` | Formally organized collective agency | How is it constituted, governed and changed? What roles, activities and relations are established? |
+| `ETHNOS` | Cultural and collective identity | What are its language, customs, distribution, self-identification, history and relations? |
+| `PHENOMENON` | Natural and social processes | What is observed, under what conditions, by what mechanisms, with what development and effects? |
+| `ARTIFACT` | Individual material objects and their histories | What is the object, how was it made, what are its material, condition, provenance and evidential significance? |
+
+A template is meaningful even before a GUI exists: it guides investigation, comparison and the identification of gaps. Its questions are not evidence of answers, nor grounds to atomize literary expression itself. Specific types refine this guidance (`TECH / measurement_unit` is the owner's explicit choice for Celsius). The categories may overlap and can evolve; their value is not contingent on their exhaustiveness. No new classification or template is introduced here.
+
+The original detailed template anatomy in §5 below remains a source of active research questions and conceptual distinctions. Its storage and enforcement prescriptions must be read through the current common atomic model. The same applies to the [fourteen-layer framework](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md): the original conceptual functions are retained even when indexes and interfaces are implemented differently.
+
+| Function | Current behavior |
+|---|---|
+| Research/extraction | Template/type suggest applicable questions, not answers, a required list of populated fields, or an exclusive topic filter. Supported knowledge outside the profile remains admissible in the common grammar. |
+| Editor | Combine broad template with specific type to choose applicable controls, structured inputs, unit/reference selectors, and guidance. Allow additional valid atoms outside the suggested controls. Missing knowledge is not an invented value. |
+| Default display | Select the initial article/card/table/formula/graph presentation from the selected template/type and requested language. Alternate views and task-specific output profiles remain possible. |
+| Storage | One atomic knowledge model. Classification, names, coordinates, times, relations and definitions are knowledge atoms; indexes and views are derived, not independent writable facts. |
+| Routing | Derived template/type lookup accelerates filters and `UNITS`. A classification change preserves knowledge, identity/history and evidence; no mandatory recreation or relocation merely to switch profiles. |
+
+For `TECH / measurement_unit`, the default editor may offer name(s) and aliases, symbol, measured quantity, system, definition, related units, scale/interval where applicable, history and evidence. These are proposed controls, not additional atomic fields or required values. Select units from derived `UNITS`, filtered by explicit quantity kind; new units/aliases are separately registered/reviewed. The default display may present the same atoms as a localized unit card, equations and related objects. No GUI or universal conversion engine is implemented by this documentation change. See [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [typed input](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-input-and-typed-references).
+
+**Conceptual continuity and historical implementation reference below.** The October specification is preserved both for its still-relevant conceptual distinctions, questions and layer relationships and for interpretation of prior runs. Its conceptual content is not retired merely because storage details are superseded. Its descriptions of template-specific extraction allowlists, independent storage classes, locked/immutable templates, exhaustive coverage and a single master schema generating per-template DDL are superseded for the current knowledge model by the project decision above. References below to unchanged F1–F10 or previous canonical target status are statements about that historical version, not present-day authority to impose those requirements on atoms. Retain the original conceptual functions and useful safeguards (provenance, scope, temporal accuracy, no duplicate authority) independently of the old storage contract. No historical experiment is regraded.
+
+---
+
 > The 16-October-2026 operational-integration status block formerly inlined in this document now lives in one shared file: `NOOPEDIA_2_OPERATIONAL_INTEGRATION_STATUS.md`. Current work status: `INTEGRATION_STATUS_2026-10-18.md`. The specification text below is unchanged.
 
 
 **NOOSPHERE Template System — Full Specification (v2)**
 
-**Status: canonical TARGET specification of the Template System (10 templates, storage classes, F1–F10 rules); editorial annotation 13 October 2026.** The Core Architecture Brief §5 is a summary. It does not assert full implementation of the template master YAML or production storage.
+**Historical status as of 13 October 2026: canonical TARGET specification of the Template System (10 templates, storage classes, F1–F10 rules).** Current authority is the project decision above. The Core Architecture Brief §5 is a summary. It does not assert full implementation of the template master YAML or production storage.
 
 **1\. What a Template Actually Is (and What It Is Not)**
 
 **A template is not an object storage type.** Storage is one thing — every entity lives as a single row in ENTITY\_STORAGE (id \+ compressed blob). A template is a **schema contract**: the definition of *what kind of thing an entity is* and *which questions the system is obligated to answer about it*.
 
-**A primary template is not a source-topic filter.** One source may establish claims about referents of several template types. The locked document/main-entity template does not turn those referents into facets of the main entity or authorize dropping their claims. Preserve the per-entity template contract and route unsupported shapes to the existing evidence-bearing review paths; do not widen the five-key envelope or reassign a claim's subject to make it fit. See the normative [Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#topic-independent-atomization) and operational clarification in [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing).
+**A primary template is not a source-topic filter.** One source may establish claims about referents of several template types. The locked document/main-entity template does not turn those referents into facets of the main entity or authorize dropping their claims. Preserve the per-entity template contract and route unsupported shapes to the existing evidence-bearing review paths; do not widen the five-key envelope or reassign a claim's subject to make it fit. See the normative [Workflow §3.1](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md#31-topic-independent-atomization--normative-principle) and operational clarification in [Content Pipeline §4.1.1](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md#411-topic-independent-extraction-and-routing).
 
 **Applicability is not a recorded value (semantic completeness note, 2026-11-08).** The phrase “which questions the system is obligated to answer” defines a template's *applicable schema and questions*, not a requirement to fabricate answers or populate all slots. A source about a construction may justify asking who worked on it, when it started and what materials were used, even when the source gives no answer. Such unanswered questions are research/coverage observations, not negative claims or mandatory `null` FACT/CHRONOS records. Object attributes (e.g. the current material of a tower) are not automatically equivalent to creation-event attributes (materials used during construction). Applicability depends on entity/event type, context, evidence and output goal. Use the existing review/completeness and [Workflow §§3.1–3.2](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md); do not invent additional fields, schema classes or entity records for every possible role. Concrete constraints remain at leaf-attribute/registry level, not in this research note.
 
-**Types suggest questions, not answers (research clarification).** Just as the structure of Mendeleev's table points to gaps worth investigating, a template or registered predicate can suggest a bounded set of **applicable questions**, such as who took part in construction, when it occurred, what materials were used, and what it produced. This helps formulate questions without requiring empty attributes. A question about materials used concerns the process; a question about the tower's present composition concerns the object. See Workflow §3.3 for the normative distinction and `MENDELEEV_ANALOGY_AND_KNOWLEDGE_GAPS.md` for the visualization and research analogy. F1–F10 and all ten templates remain unchanged.
+**Types as sources of questions, not answers (research clarification).** Just as the structure of the Mendeleev periodic table helps identify gaps, a template or registered predicate can suggest a bounded set of **applicable queries**: construction participants, dates, materials and outcome. This is a way to formulate appropriate questions without mandatory creation of empty attributes. The question about materials used concerns the process; the question about the current composition of the tower concerns the object. The complete normative distinction is in Workflow §3.3; the visual/research analogy is in `MENDELEEV_ANALOGY_AND_KNOWLEDGE_GAPS.md`. All F1–F10 and the ten templates remain unchanged.
 
 The precise OOP analogy:
 

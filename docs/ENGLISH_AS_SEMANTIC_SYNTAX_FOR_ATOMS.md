@@ -1,5 +1,7 @@
 # Noopedia — Natural Language as Semantic Syntax: The English Example
 
+**Language boundary — 9 December 2026.** A shared atom structure should represent the same knowledge independently of source or output language. Short English machine keys are a candidate convention, not a requirement to translate every original claim or treat English labels as identity. Names, usage and language-specific expressions that are themselves knowledge belong in attributed atoms; generated translations are display representations unless independently grounded. The bilingual water trials retain useful shared typed values but also demonstrate missing role bindings and differing qualification structures. [Evidence](research/atomic-input-and-unit-objects-review-2026-12-09.md).
+
 **Status:** RESEARCH/DESIGN NOTE — NOT A CANONICAL SCHEMA, NOT A PRODUCTION FEATURE.\
 **Scope:** meaning-preserving atomization and reconstruction; an English-language worked example, with principles that should be evaluated for other languages.\
 **Related:** [Atom Types, Properties, Links, and Vectors](ATOM_TYPES_PROPERTIES_LINKS_AND_VECTORS.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md).
@@ -83,15 +85,16 @@ See [external references](RELATED_RESEARCH_AND_REFERENCES.md) LR04–LR06 (decon
 
 ## 5. Minimal experimental method and boundaries
 
-Use a few **short contrast pairs first**, then two- or three-sentence paragraphs: automatic extraction -> unchanged atoms -> reconstruction **without original source text** -> a human selects **Correct / Partial / Incorrect**, with an optional comment. Make the human evaluate a completed result rather than manually enumerate every source fact. Maintain a separate structural checker for each loss-prone distinction, but never report a lexical-marker PASS as complete semantic support.
+Use a few **short contrast pairs first**, then two- or three-sentence paragraphs. Compare a faithful authored or corrected representation with the unchanged automatic route, and reconstruct **without original source text**. Evaluate **Correct / Partial / Incorrect** against the intended meaning and actual input separately; use qualified AI reviewers and deterministic structural checks for current DEV work. Human reader evaluation is a later activity, not a prerequisite for these studies. Maintain a separate structural checker for each loss-prone distinction, but never report a lexical-marker PASS as complete semantic support.
 
 For diagnostics, distinguish:
 
 1. **Representation gap:** no approved expressive means was found in the actual schema/catalog.
-2. **Extraction loss:** a distinction exists in the source but is absent from the extracted atoms.
-3. **Reconstruction loss:** the atoms contain it, but the generated text drops or changes it.
-4. **Unsupported addition:** an agent, cause, attribution, date or other claim was added without source support.
-5. **Unresolved ambiguity:** the source does not determine a unique interpretation.
+2. **Extraction loss:** a distinction exists in the source but is absent from the extracted atoms; test whether the same knowledge can be entered or corrected using the existing structure.
+3. **Readback/availability loss:** a faithful construction exists but an actual storage, normalization, admission or consumer projection loses a necessary distinction.
+4. **Reconstruction loss:** the actual supplied atoms contain it, but the generated text drops or changes it.
+5. **Unsupported addition:** an agent, cause, attribution, date or other claim was added without source support.
+6. **Unresolved ambiguity:** the source does not determine a unique interpretation.
 
 The AM002 MINI-01/MINI-02 exploratory reports motivate these questions (possession, phase, tense, onset, attribution and unsupported causal links); they do **not** by themselves validate this proposed property inventory. Keep frozen AM001 and historical results unchanged. This document records a design perspective to test—not an instruction to deploy or silently expand the canon.
 

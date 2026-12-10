@@ -1,8 +1,14 @@
 # Noopedia — Documentation Scope and Evidence Boundaries
 
+**Reading route:** [README — thematic guide](README.md) groups existing documents by question and provides reading-role labels. Those labels do not change document authority, registry status, research acceptance, or implementation scope.
+
+**Project decisions — 9 December 2026: atomic object knowledge and presentation profiles.** Names, synonyms, symbols and classifications are knowledge atoms; the broad template and specific object type are mandatory classification atoms for admitted knowledge objects. The ten templates are meaningful, non-exhaustive classifications for human inquiry and research/editor/default display, not separate storage schemas. All fourteen layers and their five distinct functions remain part of the concept, not merely implementation conveniences. Celsius is `TECH / measurement_unit`; `UNITS` is a derived selectable view, with new unit registration separate from editing. [Current principles](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) · [input validator and unit references](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-input-and-typed-references) · [template/type profiles](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles) · [review and isolated evidence](research/atomic-input-and-unit-objects-review-2026-12-09.md). The five forms remain the reference set; the candidate format and resolver are provisional, not canon or production.
+
 ## What the documentation represents
 
 Noopedia studies whether organizing human knowledge differently can help people discover connections, compare interpretations, and ask better questions. These documents describe the research as well as the software. An implementation is one way to test the approach, not a definition of the project.
+
+The [knowledge-first principle](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text) applies throughout current documentation: extract knowledge from contextual evidence, represent it compactly, and reconstruct knowledge, not all meaningful source content. Historical contracts and reports retain their original scopes and wording; a result measured against historical semantic obligations is not automatically a measurement of knowledge-only completeness. This clarification does not itself authorize a schema or protocol change.
 
 Alongside the project's philosophical aims, distinguish five kinds of claims:
 

@@ -19,12 +19,19 @@ A system must not substitute one of these histories for another:
 
 | Kind | Question answered | Example |
 | --- | --- | --- |
-| **History of the subject** | What happened to the object, event, institution, or phenomenon? | A planet's missions and observations; a city's changes in boundaries. |
-| **History of understanding** | What did particular people, disciplines, societies, or communities believe or explain about it at different times, and how did that change? | Successive astronomical interpretations of Mars, with attribution and dates. |
-| **History of sources** | What was stated in a particular document or source revision, and when? | A new edition of a paper revises an earlier conclusion. |
-| **History of Noopedia records** | When did the system extract, review, correct, admit, withdraw, or republish a representation? | A corrected atom or regenerated article version. |
+| **History of the world (the subject)** | What happened to entities, events, processes, properties or states, and when? | A city's population or boundaries change. |
+| **History of human understanding** | Who proposed, adopted, refined, rejected or continued to hold an account, and when? | Two explanations of an event coexist; a school later revises its position. |
+| **History of sources** | Which work and version was created, published, translated, revised, corrected or replaced, and when? | An erratum amends a paper while its earlier version remains identifiable. |
+| **History of Noopedia representations** | Who or what extracted, added, reviewed, corrected, supplemented or withdrew which representation, and when? | A contributor repairs an incorrectly bound role, leaving the publisher's source untouched. |
 
-An article can relate all four, but **knowledge-base edit history is not the history of human thought**, and an event timeline is not automatically a history of scientific or social interpretation.
+```text
+World          ── event/state interval ──→ changed world state
+Understanding  ── proposal/acceptance ───→ coexisting or revised accounts
+Source         ── documented VER lineage → revised carrier/content
+Noopedia       ── evidence-linked edit ───→ new knowledge snapshot
+```
+
+These are separately identified histories, not four names for one clock. Link them only where evidence warrants it, preserving the relevant identities, temporal roles and provenance. A database correction does not change the event, amend a source or establish a discovery. A source publication date is not necessarily the date of the expressed view or the event; capture time is not publication or revision time. See [source lineage](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#version-lineage-and-assertion-correspondence) and [versioned knowledge editing](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#correctable-knowledge-lifecycle).
 
 ## 3. Relationship to MPOV
 

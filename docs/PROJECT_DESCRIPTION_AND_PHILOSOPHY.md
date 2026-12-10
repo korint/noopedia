@@ -1,5 +1,7 @@
 # Noopedia — Project Description, Purpose, and Philosophy
 
+**Organization of inquiry.** In addition to the ten broad templates and fourteen layers, open concrete types specialize the subject of inquiry and a Knowledge Tree organizes exploration by fields of knowledge. The latter is proposed as a view of atomic relations to and between domain objects, not a competing semantic store. See the [open object-type catalog and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md). These distinctions complement rather than flatten the existing conceptual framework.
+
 ## 1. An open research concept
 
 **First-time reader:** [Noopedia in plain language](START_HERE.md) and [one complete illustrative workflow](WORKED_KNOWLEDGE_EXAMPLE.md) show how the scientific idea translates to a practical knowledge organization without making it dependent on one technical mechanism.
@@ -24,7 +26,7 @@ Noopedia explores the possibility of **a shared, interconnected, and continuousl
 
 **Noopedia is not merely an encyclopedia.** An encyclopedia article can be one form of presenting knowledge, not the definition of the project. **Nor is Noopedia identical to the noosphere.** Drawing on Vernadsky, it seeks to contribute a possible form of organizing humanity's scientific thought and, potentially, a factor in the noosphere's further evolution. That possibility is a research hypothesis, not a proven outcome.
 
-The early technical directions—knowledge atomization and molecular assembly, MPOV, Noo-View, Noo Atlas, and human/AI collaboration—are **exploratory instruments**, not permanent limits of Noopedia's identity. Initial processing may be manual, automated, or mixed. What matters is the development of a common, inspectable space of knowledge that remains open to future methods and contributions.
+The early technical directions—knowledge atomization and composition, MPOV, Noo-View, Noo Atlas, and human/AI collaboration—are **exploratory instruments**, not permanent limits of Noopedia's identity. Within the atomic approach, automatic atomization is an essential intake capability, alongside authored and edited contributions. What matters is the development of a common, inspectable space of knowledge whose representation is sufficiently expressive, correctable and reusable regardless of how its contents were initially entered.
 
 **Its future forms, methods, and consequences remain open.** For a concise public statement and credits, see [About Noopedia](ABOUT.md).
 
@@ -46,6 +48,14 @@ Unity, continuity, and commonality are the present foundational principles of th
 
 Human knowledge can become an **interconnected whole**, while retaining its sources, contextual limits, disciplinary distinctions, languages, and divergent interpretations. Unity does not mean forced uniformity or one final point of view.
 
+#### Unity without loss of organization
+
+**A common representation of knowledge must not produce an undifferentiated collection of facts.** The ten templates and fourteen layers are retained as a meaningful framework for organizing human perception and inquiry. They embody complementary ways in which people distinguish objects, individuals, places, events, processes, ideas, technical systems, creative works and social groups; situate knowledge in space, time and relationships; examine its perspectives, warrant and history; and work with evidence and computed significance.
+
+This is a conceptual commitment of Noopedia, not a claim that the chosen ten categories and fourteen layers exhaust human cognition or constitute a proven psychological taxonomy. The framework should be investigated and developed on its own merits. Atomization unifies the representation of knowledge without abolishing the organization through which people understand and investigate it. The five atomic forms answer how a unit of knowledge is represented; the templates and layers answer how that knowledge is classified, connected, situated, questioned and presented. These are complementary parts of the concept, not alternative storage formats.
+
+The [ten templates](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md) and [fourteen layers](reference/NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md) retain their substantive questions and distinctions. An implementation may derive indexes and views from atoms, but the fact that a projection is computed does not make the conceptual distinction unimportant.
+
 ### Continuity of knowledge
 
 Scientific observations, inherited knowledge, corrections, refinements, discarded explanations, new evidence, and questions should remain part of a **continuous, inspectable history**. Corrections to initial human or machine interpretations should preserve what changed and why, and may guide subsequent processing and updates.
@@ -66,11 +76,13 @@ It is unnecessary to impose a final architecture or a fixed definition of the pr
 
 ## 5. People, technologies, and the work of interpretation
 
-Noopedia's essence is **not machine atomization**. The initial organization and interpretation of source material can be performed by students, researchers, editors, volunteers, software, AI, or combinations of people and technical means. What matters is the ability to integrate responsibly processed results into an interconnected, examinable and evolving body of knowledge.
+Noopedia's essence is **not a particular machine atomization algorithm**. Automatic atomization is a required capability of the envisaged atomic-knowledge system: a converter should extract broad, useful, evidence-linked initial knowledge at reasonable effort, with uncertainties and omissions exposed for inspection. Initial organization and interpretation can also be performed by students, researchers, editors, volunteers, software, AI, or combinations of these.
 
-AI may be a powerful tool, but neither LLMs nor today's atom–molecule model defines the outer limits of Noopedia. Human corrections must be possible and traceable, with the reasoning and source context preserved and, where appropriate, incorporated into future processing.
+The first automatic result is not the final authority. Human contributors must be able to inspect, correct, extend and refine the atomic knowledge itself, including its values, roles, conditions, relationships and evidence, not merely edit the wording of a published article. AI can assist those operations. Corrections must be traceable, preserve the original source and prior standing, and remain usable in later compositions. Neither a perfect automatic converter nor a specific LLM is a prerequisite for the validity of a sufficiently expressive knowledge model. Conversely, an accurate converter cannot compensate for a structure that cannot retain and expose the intended meaning.
 
 The envisaged Noopedia@home volunteer network is one proposed way to distribute computational work and verification, not the only possible form of human participation.
+
+**One body of knowledge does not mean one version of truth.** Noopedia must preserve compatible discoveries, competing hypotheses, contradictory accounts and successive states of understanding, including disagreements reported inside a single publication. It must distinguish an assertion's expression and attribution from its truth. Knowledge can be reorganized independently of the original narrative without losing exact evidence, earlier source versions or earlier knowledge representations. See the [atomic model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#one-body-of-knowledge-many-source-bound-commitments), the [first-class source model](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#first-class-sources-and-atomic-provenance), and the [four histories](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md#2-four-distinct-kinds-of-history).
 
 ## 6. Why the project needs an evidence-aware structure
 
@@ -84,7 +96,7 @@ A further motivation is that generative AI can produce convincing text without e
 
 A source may be a scientific paper, historical document, news item, official statement, web page, or other permitted material. The system must preserve the precise source and revision that supports each extracted assertion.
 
-A **knowledge atom** is a reusable unit of meaning grounded in an explicit evidential context. The practical representation may involve the existing **SAS / CIN / SPP** semantic chain:
+A **knowledge atom** is a reusable, semantically sufficient unit of knowledge grounded in an explicit evidential context. The practical representation may involve the existing **SAS / CIN / SPP** semantic chain:
 
 - **SAS — source assertion:** what an exact version of a source actually states, linked to that source and its evidence.
 - **CIN — contextual interpretation:** a bounded, context-sensitive interpretation of the source assertion, including reference resolution and semantic roles where justified.
@@ -96,21 +108,47 @@ An atom is **not** automatically a world-verified fact. Its source may be mistak
 
 ## 8. Deep semantic atomization
 
+<a id="knowledge-not-text"></a>
+
+### Knowledge, not text, is the subject of atomization
+
+**Knowledge → atomization → reconstruction of knowledge.** This is the primary objective of the atomic-knowledge research. Noopedia is not a text converter, a sentence-to-record converter, or a system for reconstructing literature or poetry. It extracts knowledge from sources, represents that knowledge in reusable atoms, and reconstructs knowledge in forms suited to a purpose. The source remains a separate artifact and evidential authority; its wording, artistic expression, and composition need not become atoms.
+
+Knowledge may be explicitly stated, or established only by reading several passages together, resolving a referent, following a temporal sequence, interpreting a table, or recognizing the scope of a rule. The unit of extraction is the knowledge supported by the source, not a sentence, phrase, or arbitrary unit of linguistic meaning. A grammatically complete assertion is not sufficient by itself: establish what the source actually tells us, including the referent and scope when material to the knowledge. Relevant context may be supplied by a title, section, earlier or later passage, definition, or other identified source material. A phrase can be necessary evidence or context without being a separate atom. Preserve materially relevant context in the supported knowledge or through recoverable references, without inventing details or treating an inference as a direct statement.
+
+For example, “But the day is past” in a diary, taken alone, does not identify a date or establish a separately reusable unit of knowledge. If the preceding and following entries identify an event and establish a change of day, the phrase may help establish the date of the next entry or an event's date. Represent the supported date or temporal relationship with its evidence and precision, not an independent atom whose content is merely the phrase. Do not assign a date unless the actual context warrants it; if only relative order is supported, preserve only that order.
+
+Likewise, “the leaf is green on both sides”, taken alone, does not establish a unit of knowledge for Noopedia. Which leaf? Is this an observation of a particular specimen, or a description of a defined class of leaves? Not all leaves are green. Do not create a general atom about leaves from the isolated sentence or invent a species, specimen or scope. If the source context establishes the relevant leaf or class and supports the property within that scope, extract that knowledge, not the sentence. If the context does not establish what the property is about, retain the source evidence as appropriate without manufacturing a standalone knowledge atom. A referent need only be sufficiently determined for the knowledge in question; a globally named entity or a new mandatory field is not required.
+
+An encyclopedic article, such as a Wikipedia article, is a structured description of knowledge and a natural source for atomization; an encyclopedic description of knowledge is also a natural form of reconstruction. Its title and headings can establish the referent and scope of statements that are incomplete in isolation. Its prose and paragraph boundaries can help interpretation and presentation, but are not atom boundaries or an obligation to reproduce the original article. A diary, novel, poem or other expressive work can also be a source of knowledge; its artistic or narrative expression is not the target of atomization. Knowledge about a work (such as authorship, publication or a supported literary-historical finding) remains in scope. A source may yield many atoms, one atom, or none. A justified absence of extractable knowledge is a valid result, distinct from failed or incomplete extraction.
+
+Preserve knowledge, not merely established facts: observations, hypotheses, attributed beliefs, disputed claims, rules, definitions, and historical states of understanding can be legitimate knowledge content when represented with their actual scope and standing. Noopedia does not require consensus or promote unsupported claims to truth.
+
+**Compactness is a design objective, not a proof of adequacy.** Aim for the simplest, most compact representation that preserves the knowledge, its material qualifications and recoverable evidential connections. Prefer avoiding duplicated words, derived labels and redundant metadata over encoding the same statement repeatedly. Distinguish the semantic representation from source custody, storage identity, integrity checks, audit and experimental records, and from the actual input a model needs for reconstruction. Additional fields, wrappers, intermediate representations and repeated context require a demonstrated purpose. Some knowledge requires explicit context and may be larger than its original wording; test compactness together with fidelity and reuse, not against an unconditional per-atom byte limit.
+
 Atomization is not mere sentence splitting, named-entity extraction, or creation of subject–predicate–object triples without context. Meaning also appears in verbs, relations, subordinate clauses, temporal constraints, negation, attribution, modality, and other constructions. An operation that extracts only facts about the main subject of a document can miss separately useful knowledge about other people, events, or places mentioned in that document.
 
-The goal is to preserve independently reusable source-supported content **without manufacturing details the source does not establish**. A description of a construction does not, by itself, tell us who built it, the exact beginning and end dates, or the materials used. Such absent values may motivate **questions**, but they are not new facts or placeholder answers.
+The goal is to preserve independently reusable source-supported knowledge **without manufacturing details the source does not establish**. A description of a construction does not, by itself, tell us who built it, the exact beginning and end dates, or the materials used. Such absent values may motivate **questions**, but they are not new facts or placeholder answers.
+
+**The design target is semantic completeness of the representation, not a perfect extraction algorithm.** If the converter misidentifies a participant or omits a fact that the model can express, an editor can correct or add it. If the model cannot express the necessary participant binding, or a faithful edit is lost on storage/readback, that is a limitation of the knowledge system. The model should support knowledge not yet foreseen by the converter or an article template; investigate concrete failures of existing forms before extending them. Completeness is relative to the intended knowledge and supported distinctions, not a claim that every possible meaning has already been formalized.
 
 The project distinguishes three operations:
 
-1. **Preserve what is supported by evidence in a defined source scope.**
+1. **Extract and preserve the knowledge supported by evidence in a defined source scope.**
 2. **Derive meaningful, applicable questions from known structures and relationships.**
 3. **Show which answers are absent or unresolved within that explicit scope.**
 
 These operations must not be silently collapsed. An unanswered question is not a negative fact, and absence in one source is not universal absence.
 
+### One object, atomic knowledge, many languages
+
+The object is an identity; its names (including localized and historical names), properties, type and broad template classification are knowledge atoms. Classification atoms are required for an admitted knowledge object. The ten templates express meaningful modes of human inquiry and guide investigation and the default editor/display, not ten storage schemas or a closed ontology. The fourteen layers retain their original organizational and epistemic roles. See [unity without loss of organization](#unity-without-loss-of-organization). Thus degree Celsius is `TECH / measurement_unit`; its unit definition, names, symbol and relations are ordinary atoms, while a unit selector is a derived view. [Object and classification principle](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification).
+
+The same accumulated knowledge should be available irrespective of the language in which its sources were written. Independently atomizing several language versions of an encyclopedic article, identifying genuinely equivalent knowledge, preserving complementary and conflicting claims, and reconstructing in each language is an important research direction. Translation is a representation of knowledge; language-specific names and usage are themselves knowledge. Do not assume multilingual sources are equivalent or independent just because they concern the same object. The water trials provide small-scale evidence, not a completed multilingual encyclopedia or full cross-language identity solution. See [review results](research/atomic-input-and-unit-objects-review-2026-12-09.md).
+
 ## 9. Knowledge molecules: context-specific recombination
 
-A **molecule** is a meaningful composition of related atoms for a particular purpose. Several views may reuse the same atoms and preserve the same origin and evidence trail. Their relative importance is not an intrinsic, permanent property of the atoms.
+A **semantic whole** may arise naturally from atoms, their internal references and meaningful relationships. A knowledge molecule is one possible intrinsic organization of such linked knowledge; it may be dynamic, overlapping and implicit, without a permanent membership list or stored object. A purpose-specific selection may use any relevant atoms and dependencies, including all or part of such a molecule. Formation is secondary to representing and recovering knowledge; a missing molecule is not a reason to block a valid composition. Their relative importance in an output is not an intrinsic, permanent property of the atoms.
 
 A template may specify an output goal, audience, amount of detail, kinds of relevant relations, coverage needs, ordering constraints, and rules for showing uncertainty and disagreement. A request for an encyclopedia article, a historical timeline, a scientific overview, or a spatial display may lead to **different selections, groupings, priorities, and orders** over the same knowledge base.
 
@@ -135,8 +173,10 @@ Permitted source and its exact revision
     → source-supported assertions (SAS)
     → justified contextual interpretations (CIN)
     → comparable propositions (SPP) and provenance/relations
+    → shared atomic knowledge (automatically populated, editable, versioned)
+    ↔ human/AI inspection, correction and supplementation
     → controlled selection for a purpose and template
-    → knowledge molecules and a presentation plan
+    → presentation plan, using natural semantic groupings where useful
     → article / comparison / timeline / Noo-View / Noo Atlas / other output
     → check semantic and epistemic integrity against original evidence
 ```
@@ -244,9 +284,11 @@ The durable aim is **a shared, interconnected, continuously developing body of h
 
 Evidence of progress would include:
 
-- atomization that preserves semantic roles, context, modality, and evidence across diverse genres;
-- meaningful reuse of atoms across subjects and outputs without re-extracting the original text;
-- automatic, template-sensitive molecule formation with good coverage and explainable choices;
+- a sufficiently expressive atomic structure that retains intended meanings, exact bindings, qualifications and evidence through storage and readback;
+- effective automatic atomization across diverse genres, producing useful, inspectable initial knowledge and minimizing avoidable correction effort;
+- demonstrated local correction and supplementation of knowledge without damaging unrelated content or losing history;
+- meaningful reuse of the same corrected atoms across subjects and templates without re-extracting original text;
+- template-directed recovery with good coverage and explainable choices, using emergent semantic organization only where helpful;
 - explicit representation of what is supported, disputed, unknown within scope, or merely hypothesized;
 - traceable provenance and independent controls against circular or duplicated corroboration;
 - reader-visible, source-grounded histories of how understanding of a subject has changed, alongside MPOV and factual history;

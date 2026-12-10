@@ -38,6 +38,8 @@ A perspective should be inspectable:
 
 Different projections may legitimately emphasize different features without contradicting one another. They may also contain competing interpretations that require explicit epistemic comparison. No projection should silently turn an attributed viewpoint into an independently established fact.
 
+The underlying claims are not created by the projection. A single historical source may present two competing explanations, or quote one in order to reject it. Preserve both source-bound occurrences, the original speakers and the reporting or critical stance, then expose the disagreement as warranted in each relevant view. Multiple sources can also attest the same view without constituting independent support. See [contradiction versus change](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md#contradiction-versus-change) and [atomic evidence paths](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#first-class-sources-and-atomic-provenance).
+
 ## 4. Relationship to interpretation and verification
 
 MPOV represents **how subjects are seen and explained by situated observers**, not a voting procedure for deciding truth. The existence of two narratives does not mean they deserve identical evidential weight. Likewise, a shared factual core does not erase differences in values, aims, methods, experiences, or interpretations.
@@ -94,9 +96,9 @@ The LegalRuleML standard, §4.2.4 and Annex F examples 11–12, represent compet
 
 ## Cross-source preparation (non-normative)
 
-One lab fixture (workspace: `research/AM002-REAL-TEXT-DEV/cross-source-prep/RESULT_EN.md`) kept both source-scoped reports with their evidence paths, even when an explicitly single-valued measurement at the same referent and slot made them incompatible. Moving one report to a different slot removed the license to derive that incompatibility, not the report. A disagreement record about attestations is not a world claim or a reason to suppress a perspective. This did not measure MPOV, historical changes, source truth or independent corroboration.
+One lab fixture (internal) kept both source-scoped reports with their evidence paths, even when an explicitly single-valued measurement at the same referent and slot made them incompatible. Moving one report to a different slot removed the license to derive that incompatibility, not the report. A disagreement record about attestations is not a world claim or a reason to suppress a perspective. This did not measure MPOV, historical changes, source truth or independent corroboration.
 
-The real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`) keeps initial NASA reporting, retrospective reuse, attributed Thomas refinement, and modeled physical phases separate for one referent. Differences across observation conditions, methods or publication dates do not license conflicting community perspectives, an equivalence, or a truth vote. Exact comparability is not established. In [RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1), the LAB separates those histories and does not count the recap as independent support or equate the two 33-minute estimates; hiding lineage loses an obligation even when values survive. This is not a new MPOV selection or TS001.07 measurement.
+The real-dossier reconciliation (internal) keeps initial NASA reporting, retrospective reuse, attributed Thomas refinement, and modeled physical phases separate for one referent. Differences across observation conditions, methods or publication dates do not license conflicting community perspectives, an equivalence, or a truth vote. Exact comparability is not established. In [RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1), the LAB separates those histories and does not count the recap as independent support or equate the two 33-minute estimates; hiding lineage loses an obligation even when values survive. This is not a new MPOV selection or TS001.07 measurement.
 
 ## A comparison for TS001.07
 

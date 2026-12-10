@@ -1,12 +1,18 @@
 # Noopedia — Research Glossary
 
+**R5 terminology:** [Concrete object type and Knowledge Tree](../OBJECT_TYPES_AND_KNOWLEDGE_TREE.md). **Concrete object type:** open specialization of a broad template, represented by mandatory classification knowledge. **Knowledge domain:** proposed ordinary object representing a field of inquiry; **Knowledge Tree:** proposed navigational projection of supported domain relations, distinct from the fourteen layers and from the template/type classification. The full original 14-domain taxonomy is to be recovered.
+
+**Current terminology (9 December 2026).** [Structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification). **Object** = identity/referent, not a parallel fact record. **LID** = proposed stable technical logical identifier, not a natural-language name. **Template** = meaningful broad classification of subjects of human perception and inquiry, used for research/editor/default display (`TECH` etc.); **Layer** = one of fourteen complementary organizational, perspectival, derived or evidential dimensions, grouped as AXIS, VIEW, ASPECT, DERIVED and ATTACHMENT; **object type** = more specific classification (`measurement_unit`); both represented by mandatory atoms. **Form** = one of the five atomic structural profiles, independent of object class. **Naming atom** = ordinary knowledge atom for language-specific names/aliases, with usage and evidence. **UNITS** = derived selection of admitted unit objects; **unit reference** = stable selected object ID, not arbitrary spelling. **RAW / invalid_format** = preserved unadmitted candidate, not an atom form. **Input validator** = deterministic normalization, structure and reference checks, not truth/entailment assessment.
+
 This glossary explains terms used in the current concept, research, and design documents. It does not define a running API, approved storage schema, licensing policy, or governance contract. Terms used only by the historical architecture and operational notes are not carried forward as requirements.
 
 ## Meaning, records, and evidence
 
 | Term | Meaning and boundary |
 | --- | --- |
-| **Knowledge atom** | A unit of source-grounded meaning defined by what the source expresses, not by a sentence boundary. An embedded expression may need to be addressable without being asserted or admitted on its own. See the [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md). |
+| **Knowledge atom** | A reusable, correctable, semantically sufficient unit of knowledge, independent of source wording, sentence boundaries and future presentation order. Meaningful expression or a grammatically complete assertion alone need not constitute knowledge; the relevant referent and scope must be established where material. A phrase can be contextual evidence without an independent atom. Its source, contributor or derivation and applicable standing remain explicit. An embedded expression may need to be addressable without being asserted or admitted on its own. See the [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md). |
+| **Automatic atomization / converter** | Source-facing extraction of knowledge in context and formalization into initial atomic knowledge candidates. A source may legitimately yield no atoms; this differs from incomplete or failed extraction. A required capability whose coverage, correctness and correction effort are measured independently of the representation's expressive capacity. |
+| **Correctability** | Ability to modify or supplement the intended atomic meaning with appropriate provenance and version history and recover it faithfully after actual readback, without damaging unrelated valid knowledge. |
 | **SAS — source assertion** | A statement as made in a specific source, linked to the evidence that locates it. The locator is not the assertion, and the same wording in another context need not express the same assertion. |
 | **CIN — contextual interpretation** | A reading of a source assertion that resolves, or explicitly leaves unresolved, referents, roles, attribution, modality, scope, and time. |
 | **SPP — normalized proposition** | A normalized, source-grounded meaning that can be compared and reused. Normalization is not independent confirmation or admission as fact. |
@@ -28,7 +34,9 @@ This glossary explains terms used in the current concept, research, and design d
 | --- | --- |
 | **Predicate and semantic role** | A predicate expresses the relation, state, or event being described. Roles specify what the participants or expressions contribute to that predicate. A role is not a claim about independent evidential status. |
 | **Semantic vector** | A directed, typed relation with endpoints and scope, not a numerical embedding. Reciprocal representations of one edge are not independent evidence. See the [candidate relation catalog](../ATOM_VECTOR_RELATION_CATALOG.md). |
-| **Molecule (semantic whole)** | A purpose-dependent grouping of linked meanings and their required dependencies. Membership may overlap; sharing or copying a member does not make a new assertion or another evidence source. See the [composition model](../KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md). |
+| **Semantic whole** | Meaning whose material parts or dependencies must be understood together in its scope; it need not have stored membership. |
+| **Intrinsic molecule** | A potentially overlapping structure arising from exact internal references, bindings and eligible typed links, independent of questions and templates. Sharing a member creates neither a new assertion nor another evidence source. See the [composition model](../KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md). Formation is optional for ordinary reconstruction; a molecule need not be a fixed stored object. |
+| **Task-relative view** | A selection of atoms, constituent uses and molecular structures for a question or template. It can supplement molecular access with full-graph retrieval without redefining intrinsic membership. |
 | **Entity template** | A schema or set of applicable questions about an entity class. Applicability does not supply an answer. |
 | **Output template** | A policy for selecting, grouping, ordering, or rendering knowledge for a purpose. It does not change the meaning or evidential status of an atom. See [Ranking and Assembly](../TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md). |
 | **MPOV — multiple points of view** | Situated projections over shared, evidence-linked knowledge. Their coexistence does not imply equal justification. Alternative readings of one source are not automatically different attributed perspectives. See [Multiple Perspectives](../MPOV_MULTIPLE_PERSPECTIVES.md). |
@@ -44,6 +52,15 @@ This glossary explains terms used in the current concept, research, and design d
 ## Identity in comparisons
 
 A **record address** selects a stored item. **Proposition identity** depends on the named contract and normalization policy. **Equivalence for a question set** is a research comparison between supported readings within an explicit scope. Two records can answer a limited set of questions identically while differing in the referent, attribution or uncertainty needed by another question. See [CR-08](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md).
+
+## EXP-33 and ARCH-01 research terminology
+
+- **D / A / STRICT (EXP-33):** documentary preservation, explicit semantic organization and the joint criterion `D=FULL` with `A=F` or `A=N` (no additional organization needed). B1 is extracted material; RAW/G0 is pre-admission; P0 is admitted; P32 is the scoped normalized view. The observed STRICT union includes groups successful at least once; the stable kernel includes groups successful in every run of the stated view.
+- **Occurrence / standing:** a particular use of a versioned expression in an addressed context; standing identifies whether/how the content is asserted. An address or a dependent expression does not grant standing.
+- **Warrant group:** jointly needed evidence members for a sufficient ground, distinct from alternative grounds, shared origin and independent confirmation. An explicit empty group list is not a false assertion or an absent warrant field.
+- **Scoped Q-equivalence:** equality of answers to a declared question family under its scope and warrant rules. It is not complete graph equivalence, proof of referent identity or a general merge rule.
+- **A5+ / K2 / V1.1:** principal experimental five-form encoding, optional `Call` / `Op` / `Bind` projection and accepted bounded read contract, respectively. None names a replacement for the canonical atom model. **SOF** means a materialized Semantic Obligation Frame (untested); FRAME is a one-step prompt, not SOF.
+- **`effective_modifiers` / `read_bundle`:** experimental reads of exact occurrence qualification and bounded context, standing and warrant. No complete standalone proof or arbitrary context closure is implied. See the [synthesis](../research/am002-exp33-arch01-consolidated-findings.md).
 
 ## ASTRA-R2 research terminology
 

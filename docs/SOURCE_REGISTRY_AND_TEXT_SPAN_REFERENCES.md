@@ -1,6 +1,16 @@
 # Noopedia — Source Registry and Compact Text-Span References
 
-**Status:** Initial design candidate for review and testing; not an implemented canonical object-JSON field. This proposal reuses, rather than replaces, the existing SAS / CIN / SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
+DEV continuation: EKE-03B-R1 (internal) renewed grants for the same exact six versions/locators and fixed API recipient, separately from reproduction rights. The historical B1/BASE trace and new A1 raw locators remained attributable to the same P01; these pins do not confer admission, cross-source identity, independent support or any new composition transfer.
+
+DEV evidence: EKE-03B (internal) pinned six exact UTF-8 excerpt slices of saved readable public source editions. Reproduction rights, authority for model transfer, exact range resolution, and evidential warrant remain separate. A repeated publisher account of a proposition is neither an identity proof nor evidence independence. No cross-source support transfer was licensed.
+
+EKE-03A Addendum 03, accepted within scope (internal) keeps the source edition, evidence, joint sample and affected role attached to each parameter occurrence. Two measurements about the same interaction can retain independent attestations and different conditions; neither a split storage record nor a derived inverse is new source evidence.
+
+EKE-03A offline evidence, accepted within scope (internal): an internal address and contextual binding keep exact source edition, byte range and assertion owner. Shared referents do not transfer warrant or erase independent attestations. A qualified reference cannot use foreign selectors to attribute one proposition's roles to another's evidence. Public availability of text does not authorize model transfer of that text or privately authored research materials.
+
+Scoped EKE evidence (internal) separates immutable documentary custody (source, edition and exact evidence) from graph-bound addresses (use, role and graph version). A stable source span is not a warrant or a transferable graph address. A new edition must be checked afresh even when a label or local ID recurs. In the scoped EKE-02-R1 experiment (internal), the engine additionally binds particular context and documentary-reference operations to exact occurrence uses and versioned rule or mapping evidence. A valid source quotation is not a substitute for that binding.
+
+**Status:** The first-class source and atomic provenance requirements below are project principles. The compact text-span field and reverse-link layout remain design candidates, not implemented canonical object-JSON fields. They reuse, rather than replace, the existing SAS / CIN / SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
 
 ## 1. Purpose
 
@@ -26,6 +36,31 @@ Example, illustrative only (not a production schema or validated Eiffel Tower me
 ```
 
 Both triples refer to independently stored source texts; neither duplicates the source inside the atom. The number of evidence entries is not necessarily the number of **independent origins**.
+
+### First-class sources and atomic provenance
+
+**Project requirement, not a new registry or storage contract.** The source is itself a knowledge object: title, authorship, language, origin, publication, editions and relationships to other works can be the subjects of knowledge atoms with their own evidence. Keep that source-about knowledge distinct from assertions *within* the source. Registry metadata and atoms describing that metadata need not be physically co-located or duplicated. An uninspected work cited by another document is a bibliographic reference, not a verified capture of the work.
+
+| Existing mechanism | Conceptual role and boundary |
+| --- | --- |
+| **DOC** | Stable identity of the logical work, independent of title, URL, or any particular edition. Group editions and revisions by established work identity. A translation may be a version of that work or a related work, depending on documented identity and derivation; a common title or author is not enough. |
+| **VER** | Stable identity of one source version under its applicable identity policy; binds the cited representations. Preserve older VERs and references. A capture records acquisition; repeated captures of the same version are not new editions. A new extraction or representation does not by itself mean the publisher revised the work. |
+| **SAS** (anchored occurrence; `ASS` in the INT-03 contract) | The version-owned assertion, observation, or meaningful occurrence: what was expressed and exactly where. Distinct occurrences may share a span, wording or underlying claim without sharing identity. Attribution and assertion context must remain recoverable; the source's text may quote or reject the expressed content. |
+| **CIN** | Interprets an exact occurrence or group of occurrences with the relevant roles, referents, stance, modality, conditions and scope. Alternatives and unresolved bindings can coexist; a CIN is not itself a source version or a cross-source identity. |
+| **SPP** | Policy-qualified normalized proposition and existing general-knowledge candidate role, distinct from the version-owned assertion. Through support links to CINs it can refer to multiple compatible attestations without replacing the individual evidence paths. A normalized match is not a warrant of truth or independent origin. |
+| **Source attachment / evidence locator** | Binds the occurrence to a pinned representation and exact evidence, with original/capture mapping, access and availability as applicable. Examples: a text span, table cell with required headings, image region with legend, timestamp or audiovisual segment on a known track and timebase. These are allowed conceptual constituents, not a claim that the current text adapters implement every media selector. |
+
+```text
+General knowledge atom (SPP-side meaning; may also be about a source itself)
+ ├─ evidence association → CIN A → SAS A → VER 1 → DOC X
+ │                                   └─ selector in VER 1 representation → exact original evidence A
+ ├─ evidence association → CIN B → SAS B → VER 2 → DOC X
+ │                                   └─ selector in VER 2 representation → exact original evidence B
+ └─ evidence association → CIN C → SAS C → VER 3 → DOC Y
+                                     └─ selector in VER 3 representation → exact original evidence C
+```
+
+This is one navigable provenance chain, not a linear foreign-key or containment mandate: version identity resolves logical source; location resolves through the SAS attachment in the **exact version**, not from DOC or a live URL. A quote in a secondary source is anchored there; a second link to an earlier original is separately resolved and only credited when inspected and warranted. Preserve access restrictions and explicit unavailability. Multiple paths are not votes: translations, editions, quotations, reprints and independent-looking publishers can share a claim origin. Record dependence or uncertainty separately from semantic equivalence and never count unidentified origin as independent confirmation. See the [operational reference](reference/ATOMIC_KNOWLEDGE_SOURCE_REGISTRY_AND_CITATION_GRAPH.md), INT-03 contract (internal), and [pinned expression layers](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#representation-layers-and-identity) for their narrower contracts.
 
 ## 2. What exactly is `source_id`?
 
@@ -76,7 +111,7 @@ For PDF/scanned or audiovisual works, do not apply this triple directly to raw b
 
 ## 4. Multiple passages and evidence roles
 
-An original-locus selector and the interpretation of that locus are different contracts. For nontext sources retain the needed version, role, scale, unit and legend dependencies or an auditable reverse map; first test existing mechanisms on authorized original carriers. [T7 proposed comparison](research/astra-r2-followup-tests.md).
+An original-locus selector and the interpretation of that locus are different contracts. Preserve document and version identity, the anchored occurrence and its contextual interpretation, and the normalization policy that links them to a claim. Record when localization is coarse or unavailable; a valid locator, shape and source support are distinct judgments. Preserve exact original attempts and reasons for RAW exclusions separately from admitted claims; retain independently supportable content when its required bindings remain available. For nontext sources retain the needed version, role, scale, unit and legend dependencies or an auditable reverse map; first test existing mechanisms on authorized original carriers. [T7 proposed comparison](research/astra-r2-followup-tests.md).
 
 An occurrence may resolve through the SAS anchor to DOC/VER, pinned encoding/representation, typed selector, holder and rights without copying URL or full hashes on each use. Materialized short bytes are verified against authority, optionally screened with a [compact 4/8-byte guard](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md#compact-checksums). For a disjoint quote retain ordered loci and per-piece evidence; separators are editorial. Half-open START/END and START+LENGTH are equivalent only in the same representation/unit with checked bounds; do not duplicate authoritative coordinates.
 
@@ -86,7 +121,7 @@ The three-integer locator answers **where the text is**. It does not encode whet
 
 When a claim requires more context, preserve additional context spans/segment IDs as evidence metadata. A short quote can be exact yet fail to entail the claim; comparison with sufficient source context remains necessary.
 
-**Research boundary (non-normative).** In the real-dossier reconciliation (workspace: `docs_work/tests/AM002/RUN_STATE.md#real-cross-source-reconciliation`), a shortened interpretation or nested citation can share exact bytes without sharing every obligation. Maintain independent occurrence and holder records; a retrospective report of the same result does not supply independent evidence, and an embedded citation to Thomas has an exact anchor in the inspected Naidu version, not in the unavailable Thomas original. No offset or citation contract changed.
+**Research boundary (non-normative).** In the real-dossier reconciliation (internal), a shortened interpretation or nested citation can share exact bytes without sharing every obligation. Maintain independent occurrence and holder records; a retrospective report of the same result does not supply independent evidence, and an embedded citation to Thomas has an exact anchor in the inspected Naidu version, not in the unavailable Thomas original. No offset or citation contract changed.
 
 **Beyond text (R2, H5; candidate research contract).** Keep the existing versioned text-span profile unchanged. Other media may need compound selectors (a cell plus header, chart bar plus scale, map symbol plus legend, raster cell plus mapping and color table, SQL row/column and snapshot). A versioned text interpretation may be used if the mapping back to all required original loci is checkable. Source/Selector/State in W3C Web Annotation provides an analogy, not validation of the reading. Distinguish source, selector, interpretation rule, unit, reference frame/epoch and precision; identical source pixels with different legends can yield different semantic values. If a required legend, scale or transform is unknown, hold the interpretation. Do not infer independence from different media encodings of one origin. See [ASTRA-R2 integration](research/astra-r2-review.md).
 
@@ -162,6 +197,19 @@ A batch reconciler may scan object BLOBs and group their eligible source anchors
 7. **Maintain reverse object vectors** in the logical document record: add or preserve the distinct `object_id` and its justified `MENTIONS`/`PROVIDES_EVIDENCE` roles, without copying per-atom citations.
 8. **Update** a changed work by minting a new `source_id` for the new text; never shift old spans in place. Record version relationships and recheck affected atoms as a separate operation.
 9. **Repair** missing source pointers and document-to-object reverse links through the immutable registry, object state and history when possible; if source text is genuinely lost, mark evidence unavailable rather than manufacturing a matching excerpt.
+
+### Version lineage and assertion correspondence
+
+```text
+DOC S
+ ├─ VER V1 ── contains ── SAS A1 (retained even if later removed)
+ └─ VER V2 ── contains ── SAS A2
+
+V1 → V2   documented succession / revision (not inferred from capture order)
+A1 ↔ A2   separately evidenced correspondence, or explicitly unresolved
+```
+
+Documented succession, revision, translation/derivation and amendments concern carriers or works. A version comparison may establish unchanged, refined, corrected, superseded, added or removed content, but only relative to the compared versions, with the scope, direction, evidence and uncertainty recorded. Match at assertion granularity using resolved meaning and contextual bindings, not paragraph number, order, similar wording or a shared subject. A genuinely new assertion has no earlier counterpart; removal preserves the old occurrence and is not negation, falsification, or proof of authorial retraction. Incomplete evidence supports an unresolved comparison, not a positive addition or removal. Keep editorial acts and their warrants distinct from the semantic verdict on the content. The representation and readback of version lineage and uncertain assertion correspondence are research questions in RT-RECON-03 (internal).
 
 A correction to an atom's interpretation does not mutate past source bytes. Withdrawing an atom from an object does not remove the source registry entry on which other atoms or audit records depend, and **does not automatically remove** the document-to-object reverse vector. Privacy and removal obligations may require restriction or deletion of original content, with explicit tombstone/impact handling.
 

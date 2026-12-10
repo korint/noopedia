@@ -1,6 +1,22 @@
 # Noopedia — Knowledge Molecules and the Composition Model
 
-A **semantic whole** is meaning that must be understood together for a stated question: for example, two shares attached to the same contribution total, with the payer and beneficiary roles preserved. A **knowledge molecule** is a purpose-bounded composition of such meaning and the dependencies needed to use it. It may be a small role-bound expression or a larger linked selection. Shared subject, adjacent paragraphs or graph connectivity alone do not establish a whole.
+DEV successor: EKE-03B-R2 (internal) confirms exact dependency closure on P01 DIRECT and fallback, not substantive molecular formation. The normalized development graph has 41 support references and 58 addressed views with no multi-root membership. A partial operating roster never represents a complete joint tuple; no composition was sent. Packet eligibility, packet-relative prose fidelity and source-relative fidelity remain separate; no formation rule was adopted. The R3 P02 BASE readout (internal) adds four structural dependencies and zero licensed typed effects or multi-root formations. DIRECT and closure-correct FALLBACK expose all reviewed witness sets in this single graph; narrower modes expose fewer. R4 (internal) adds no readable B2, formation or packet: the P01 pair was locally constructible but unreleased and P04 had no admitted producing pair. Both generated fidelity measures remain unobserved, not negative results.
+
+DEV continuation: EKE-03B-R1 (internal). An automatic raw A1 proposal with local roles did not become an admitted graph. Do not treat those roles as formation seeds or repair them into a composition packet. The sole admitted BASE's retrieval replay was unchanged, and neither matched composition pair was available. No new molecular efficiency or realization fidelity result.
+
+DEV evidence: EKE-03B (internal). A1's exact-use/context-only distinction passed authored non-reseeding tests. In the only prospective admitted graph (BASE), intrinsic views had structural overlap but no eligible projected addition; smaller local packets omitted independent claims and full-graph fallback restored the six audited obligations. This does not test automatic A1 formation or composition.
+
+EKE-03A Addendum 03, accepted within scope (internal) derives views from exact interaction bindings. A shared body or participant pair does not merge interactions or samples. Directional observations remain scoped to their originals, and a relation to a view's acceleration occurrence neither attaches to the whole relation nor propagates to all members. Context carriers do not reseed.
+
+EKE-03A offline evidence, accepted within scope (internal): exact shared constituents or eligible scoped observations may add context at a specific use. Generic participants, evidence spans, and article ownership do not cause merging. A derived molecular view may be addressed by policy/version/anchor, with no propagation of a view relation to all members and no reseed from carriers. Overlap does not change underlying assertion meaning; indispensable context remains in stable declarations and exact bindings, not mutable membership. Keep full-graph access: in this bounded comparison it recovered more required knowledge than any one-seed view.
+
+A **semantic whole** is meaning whose material parts or dependencies must be understood together in the relevant scope: for example, two shares attached to the same contribution total, with the payer and beneficiary roles preserved. A **knowledge molecule**, in the owner's intended architecture, is a meaningful organization that arises automatically through atoms' internal links and typed semantic vectors. Typed vectors are documented relation mechanisms, not necessarily numerical embeddings. EKE-01 (internal) implements and validates bounded intrinsic formation, not a general production capability. Structural dependencies, grounded role projections and separately qualified typed effects can produce different views of the same records. Distinct views can overlap; an exact contextual carrier may be visible without seeding expansion, and a nested attachment need not enlarge its root. Shared subject, adjacent paragraphs or graph connectivity alone do not establish a whole.
+
+EKE-02-R1’s scoped experimental evidence (internal) distinguishes three effects on fixed graphs: documentary presentation of a temporal role, a narrowly addressed context view after separate qualification, and direct read-only inspection of another event description. Only the exact context operation can add context carriers to its own addressed view; none of these widens the root or establishes membership through a cross-source bridge.
+
+Keep six layers distinct: atomic knowledge; internal technical and semantic references; typed semantic vectors; intrinsic molecular organization; template-relative selection and composition; human-readable presentation. A template can use all or part of one or more molecules without defining their intrinsic membership. Earlier purpose-bounded assembly proposals below describe template-relative use or candidate design, not proof of intrinsic molecular formation. [EXP-34B](research/am002-exp34b-integration-and-molecules.md) supplies bounded experimental support for overlapping, link-driven reference views under authored premises, with counterexamples for identity, discovery and template-relative coverage. The lead accepted this scope, not production use or automatic generation of the premises. [EXP-35](research/am002-exp35-architecture-aware-atomization.md) partially demonstrates local automatic grounding, and shows that a wrong projected occurrence can create a false bridge despite individually readable atoms. Keep the executable address plane separate from lossless audit metadata; do not promote unsupported nested anchors. Membership, availability of original records, and downstream selection remain distinct. Neither automatic correspondence verification nor adoption was established. [EXP-35-R1's scoped acceptance](research/am002-exp35-r1-occurrence-transport.md) covers typed use receipts and a bounded seed-only carrier attachment without propagation, preserving the original graph and withholding the mis-targeted operand-set bridge. It does not establish a general formation standard. Molecules remain intended to arise automatically through internal atom links and eligible typed semantic vectors, not through presentation templates. EXP-36's new restricted comparison (internal) observed intrinsic overlapping views from automatically generated, admitted technical references, without author-supplied membership. It retained the graph-wide reference/fallback, confined fresh semantic proposals to audit, and did not verify documentary M3 or general retrieval superiority. The lead accepted that scoped structural evidence, not an adopted policy. EXP-36-R1 (internal) adds reviewed exact-use V08 carrier attachments on the same saved graph, with version expiry, no scope inheritance, no cross-source identity, and a duplicate-dependency control. The lead accepted that bounded result; no pilot or adopted formation policy.
+
+EKE-01 (internal) now executes an isolated experimental fragment of this distinction. Directed technical closure, grounded relationship placement and exact-use context-only carrier inclusion are separate; an attached carrier cannot seed expansion and a nested use cannot widen a root. Overlapping views preserve original-graph access. The lead accepted EKE-01 within its demonstrated scope; this is not canonical or production adoption.
 
 **Minimal representation:** identify the selected content, bind the required typed roles and their actual endpoints, retain applicable scope and standing, and keep each essential evidence path addressable. Include joint or alternative premises when they are necessary. If a link is missing, qualify or withhold the affected claim rather than borrowing a neighboring value. There is no fixed atom count, mandatory wrapper, universal outline or requirement to store a molecule. See the [worked Census example](WORKED_KNOWLEDGE_EXAMPLE.md).
 
@@ -17,21 +33,70 @@ A semantic dependency determines what must stay bound. Section boundaries, readi
 
 **Evidence boundary.** Authored role graphs made the Census breakdown available to C; EXP‑27’s local article used it but still missed details elsewhere. EXP‑28 grouped automatic formalization and found case-specific changes, not a net strict end-to-end gain. These experiments do not select a storage model or demonstrate complete automatic native reconstruction of natural sources. Cross-source synthesis remains viable: separate accounts can contribute complementary evidence or be compared under an explicit, supported identity and scope. Limited lab and manually bound prose precedents are evidence for that narrower claim, not for unreviewed discovery or publication.
 
+[EXP‑26‑EXT](RESEARCH_TESTS_AND_RESULTS.md#am002-exp26-ext) adds an exact distinction: a named subordinate expression can be reused by multiple scoped roots without becoming an independent assertion, whereas matching a description to a nominal participant is not an identity proof. In [CC0](WORKED_KNOWLEDGE_EXAMPLE.md#actual-exp26-ext), two consequences share the same invalid-waiver trigger; partial invalidity of the resulting license is a different condition. Cards expose the dependency. Controlled prose can obscure it by repeating a grant outside its condition; the later free article retained both conditions on the reviewed groups. This observation does not validate legal reasoning, free writing in general or a storage choice. None of these presentations requires a materialized molecule.
+
+<!-- BEGIN WORKSPACE-ONLY NOTES -->
+<details>
+<summary>Workspace-only experiment history and exact evidence pointers (omit from public edition)</summary>
+
+**EXP‑28 · candidate semantic groups for B2.** The experiment (internal) groups source-blind actual B1 meanings, not graph output or paragraphs. Both B2 arms receive the complete primary ranges and full B1; ownership constrains the unit of work, not the locus of evidence or the unit of knowledge. The same packet-only C then writes one article per arm. Unused cross-group wire capability is not observed linkage; duplicate extraction is not independent support. This scoped pipeline neither defines a new semantic atom form nor installs a persistent molecule object.
+
+**EXP‑27 · DEV semantic wholes for narrative.** Protocol (internal): assign one primary editorial component to each documentary root, exact transitive endpoints and original standing; a local component can reuse another component's support as context. Overlap, graph links and neutral documentary grouping are different and none asserts a new relationship. Compare one full-packet article with an article stitched from local realizations of the same knowledge. Track losses before vs after stitching, unsupported claims and repetition; readability alone cannot establish fidelity. This does not choose a storage unit, materialization policy, or define a new fundamental form.
+
+[EXP‑26](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp26-realization) presents the same authored, role-bound X/Y packets with or without deterministic inline endpoint disclosure. Typed identity and scope survive the readout without minting new relationships, standalone premises, or materialized molecules. This test of use in prose changes neither the structural model nor any storage, native, or publication contract.
+
+[EXP‑25](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp25-preservation) is a test of retaining existing meaning through legal role endpoints and actual packet readback. A shared denominator or an attributed expression can support multiple units without their becoming identical. The experiment neither persists B1 as a knowledge store nor measures or changes molecule materialization.
+
+[EXP‑24](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp24-decomposition) does not add a unit store or compare molecule materializations. B1 is a temporary document-specific semantic input to B2; its IDs and raw formulations do not reach the composer. Directed bindings, role paths and neutral exact source locators travel in the same bounded candidate packet shape as A, only after local projection. No reconstruction result proves canonical identity or native availability.
+
+[EXP‑23](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp23-full-coverage) measures source coverage, not molecule storage or reuse. A1PRE is an append-only namespace union; extra B relation uses exact bound evidence roles, no canonical alias, operator inference or overwrite. For V, 15 extra addressable records include two inter-part ref candidates, whose broader meaning is only partial. The source-free packet is a temporary delivery of available roles, not a second store or automatic proof.
+
+[EXP‑22](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp22-full-content) tests use of structured local candidates without the primary prose. Scope-bearing attributes, argument roles and dependent expression paths have different access boundaries. REF's cover of more obligations is not a new storage model or permission to rebuild missing AUTO links from the source.
+
+[EXP‑21](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp21-evidence-bound) held the purpose-bound packet and standing equal. A proof index is a presentation of already available knowledge, not a second molecule store or extra proof. Correct synthetic order survived both paths but explicit indexing did not jointly preserve the released dynamic relation and withhold the unreleased one for DART.
+
+[EXP‑19 DEV](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp19-handovers) is about faithful handoff and realization, not a second storage mechanism or a renewed molecule advantage comparison. Existing BLOB links can enable typed partial reading without fact issuance, and a text can emit a true relationship outside the available packet (R08 mask). Scope/caveats travel to readable output, not merely metadata.
+
+**EXP‑18 non-nested reuse (scoped evidence):** [N1 Apollo 16](WORKED_KNOWLEDGE_EXAMPLE.md#actual-exp18). Validated reuse of the shared directed insertion branch eliminates repeated candidate reads equally for a typed receipt and a semantic whole; new purpose still requires proof checks, selection of missing facet and one recomposition. Same IDs do not authorize reuse after a changed/dropped source basis. This demonstrates reusability, not unique effectiveness or a new storage contract.
+**EXP‑17 historical task-conditioned evidence (not intrinsic formation):** [actual DART whole](WORKED_KNOWLEDGE_EXAMPLE.md#actual-dart-exp17). A goal-conditioned closed representation, membership reasons and a versioned materialization are observable distinct objects. An equally expressive typed query computed the same boundary and new text; no molecule advantage on these nested Q1/Q2 purposes. Removing the origin witness leaves values and changes the text. Do not equate molecule membership with a cache hit, or this scoped zero with a universal equivalence.
+**EXP‑14 DEV.** Four matched consumers (internal) separate a handover that licenses exact nonnumeric precision from a consumer that selects already supported roles. No consumer may add a missing AUTO expression, source witness or endpoint. Reuse verifies current authority as well as requested roles and proof pins; no release or latency claim.
+
+**EXP‑13 DEV.** Same-REF native comparison (internal): type-check exact ordered content and select the occurrence independently for each role; K/L/O go from partial to full. `EXPRESSION_ONLY` is not an issued operand or molecule. Role dependencies are tested per occurrence: same-F relation withdrawal excludes count only. No generic molecule contract or authority widening.
+
+**EXP‑12‑R2 DEV.** Frozen consumer (internal) retains K/L/O partial outcomes; complete inventory alone does not grant ordered expression access or an extra-event value. Following proposal (internal) is not deployed or mixed into A/B/C; no sixth fundamental form.
+
+**EXP‑12 DEV.** Six authored REF reads (internal) yield 3 full and 3 partial; nested expression and literal roles outside the binary reader endpoints have separate limits. Exact same-subject dependency survives independent selection and prevents reattachment to a same-kind sibling. Reuse counts are not latency, semantics are not a new fundamental molecule.
+
+**EXP‑11 · measured composition reuse.** The six documentary REF replays (internal) preserved proof, join relation, types, and separate attestations. Each saved result lowered primary role reads from five to zero; after withdrawal a separate authored partial kept the unrelated licensed component and reasons. These are footprint/read counts, not latency or independent validation. No new fundamental molecule.
+
+**EXP‑10 · composition example.** Native B/C contrast (internal): actual `content → AND → operand[2]` can be read with exact proofs while the enclosing relation remains unlicensed and a signed TIME conflict is unresolved. Keep independently licensed `COUNT=4` and both refusal reasons in the partial receipt. Materialization is a derived artifact, not proof of sufficient premises or a fundamental molecule.
+
+</details>
+<!-- END WORKSPACE-ONLY NOTES -->
+
 **Status:** conceptual model and design candidates; scoped experimental results are evidence for the specific operations tested, not adoption or validation of a general implementation. The numbered sections below are a design reference, not a second introductory reading.\
 **Scope:** conceptual semantics; molecular assembly; atom, object, event, source, and presentation relationships; reproducibility; possible storage; validation requirements.\
 **SAS** means *source assertion*. The native `ass` record anchors it to a particular source occurrence.\
 **Physical storage and links:** [Object-Contained Atoms and Link Integrity](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md) · [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md).\
 **Related documents:** [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Template-Driven Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md), [Sources, Atomization, and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md).
 
-> **Proposed definition.** A **knowledge molecule** is a coherent, context-bounded composition of atomic propositions or expressions, together with the relationships, constraints, selection rationale, and source/evidence dependencies necessary to understand that composition for a specified purpose. A molecule organizes knowledge; it does not automatically create a new fact, confer truth on its members, or prescribe a permanent narrative order.
+> **Conceptual definition.** A **knowledge molecule** is a meaningful, potentially overlapping structure formed from atoms' internal references, exact semantic bindings and eligible typed semantic vectors. It may span knowledge objects. Formation does not depend on a particular user question, template or presentation request. Membership creates no new assertion, confers no warrant and fixes no narrative order.
 
-This proposal is intentionally expansive. It aims to make the molecular layer *thinkable and reviewable* before implementing it. Some structures may ultimately be removed. It respects the atom model's distinction between **the meaning of a claim** and **how knowledge is selected, composed, interpreted, and displayed**.
+A **task-relative view** selects atoms, constituent uses and molecular structures for a question or template. It can obtain additional knowledge from the full graph. The older purpose-bounded definition described this second level; related historical task-build proposals are retained below as such.
+
+**Scope of the molecular direction.** Molecules are a secondary, potentially emergent organization of atomized knowledge, not the primary research objective or a necessary intermediate representation. They can arise automatically from meaningful internal references and eligible semantic relations, overlap, change over time and remain implicit. A faithful, correctable atom model and direct template-based reconstruction must be investigable even when no intrinsic molecule forms. Neither formation success nor materialization is required for storing, editing or recovering knowledge. A molecular mechanism earns its use by demonstrable benefit on the same knowledge and task. The detailed models and pipelines below concern that optional research branch; they are not new prerequisites for AM002 round-trip research.
+
+An accumulated knowledge snapshot can be reconstructed by selecting atoms and preserving their required dependencies directly. A molecular view may help organize material, including competing claims or complementary measurements, but co-membership does not imply equivalence, endorsement, shared origin or permission to merge. Preserve each selected atom's exact evidence path. Neither a permanent molecular inventory nor prior materialization is required for [template reuse](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md#different-presentations-of-one-knowledge-snapshot).
 
 ## 1. The problem a molecule solves
 
+**EKE-03 evidence boundary.** Intrinsic formation is a function of graph, exact anchor and versioned formation policy; a query or output template can select and present knowledge but cannot warrant membership. Scoped and overlapping views can carry support without making it an independent assertion or a new seed. Finite EKE-03A controls support this experimentally. The completed EKE-03B comparison (internal) recorded 202 A1 reference/use effects, all `SUPPORT_ONLY`, 258 addressed views and zero multi-root memberships. BASE had structural multi-record views, not newly warranted semantic members. There is no demonstrated general autonomous molecule formation.
+
+The four actual compositions used reviewed DIRECT packets, not proof of molecular composition. A closed packet may still omit a full closure (P06 A1 nomination); narrow modes may coincide. Preserve full-graph fallback and explicit omissions, and do not claim efficiency without equal coverage and measured work. Packet-relative meaning and exact citations differ from source-relative warrant: P04 BASE's separation meaning is supported even though it emitted a wrong evidence ID. Preserve both that defect and the original output.
+
 An isolated atom can be unambiguous yet insufficient for an explanation. Knowing that a bridge was built in a particular year, that a material was selected, or that a newspaper criticized the bridge does not by itself explain its construction or its changing public reception. An article requires a relevant *composition* of claims, constraints, events, explanations, evidence, and sometimes opposing perspectives.
 
-It would be a mistake to fix a universal reading order or importance score on the atoms. The same composite-addressed, object-contained atoms can be recombined into engineering, chronological, educational, scientific, geographic, or history-of-understanding presentations. Molecules make the **intermediate semantic organization** explicit, before a text writer or visual renderer chooses a surface form.
+It would be a mistake to fix a universal reading order or importance score on the atoms. The same composite-addressed, object-contained atoms can be recombined into engineering, chronological, educational, scientific, geographic, or history-of-understanding presentations. Molecules can make intermediate semantic organization explicit where useful; direct access to the same atoms and dependencies may already suffice before a writer or renderer chooses a surface form.
 
 A molecule may help the system to:
 
@@ -46,18 +111,23 @@ A molecule may help the system to:
 
 **R2 distinction.** A semantic whole requires preservation of the answer-relevant joint meaning and dependencies; a durable molecule is one way of making a composition reusable, not a necessary storage primitive or a universal partition of knowledge. Dynamic typed queries and closure may produce the same semantic answer without persistent membership. Different sufficient grounds may yield different valid minimal assemblies. [ASTRA-R2 integration](research/astra-r2-review.md).
 
+**Experimental evidence boundary.** [EXP-33A](RESEARCH_TESTS_AND_RESULTS.md#am002-exp33a) verifies one scoped 1:N correspondence, not an automatically assembled correct union or permission to join equally spelled roles across events. An [experimental V1.1 bundle](RESEARCH_TESTS_AND_RESULTS.md#am002-arch01-r1) can help inspect context, standing and warrant of uses selected for composition; it is not a molecule contract or proof of its full dependency closure. Keep source support and template-relative obligations separate. EXP-34A and future multi-source work (internal) have separate gates; no general composition or integration result follows here.
+
 ## 2. Ontological boundaries: what a molecule is *not*
+
+[EXP‑32](RESEARCH_TESTS_AND_RESULTS.md#am002-exp32) separates reuse of an already-addressed argument from equivalence of its uses. Removing one of two conditions on the same target changes readout even when the target's body survives. A private expression cut preserves only its original occurrence context; it is not evidence for automatic merging or final prose composition.
 
 | Thing | What it means | Relationship to a molecule |
 |---|---|---|
-| **Atom** | A meaning-preserving proposition/expression contained in an object BLOB, addressed by `(object_id,local_atom_id)` | Molecules reference composite addresses without changing atom meaning |
+| **Atom** | Unit of knowledge with potentially addressable constituents | A molecule references the atom or its exact use without changing its meaning; physical storage is a separate concern |
 | **Object/entity** | Referent (person, place, event, artefact, idea) | May anchor one or many molecules; a molecule is not an entity by default |
 | **Event** | A world event, or a reference to a described possible/reported event | It can have its own entity/event identity and many describing atoms; its description may form a molecule |
 | **Compound expression** | One proposition with logical scope, such as `IF P THEN Q` | Cannot be replaced by a cluster of P and Q that asserts both as true |
 | **Original source** | Authored material, in a particular version and composition | Source sequence and original expression remain intact and linked; molecule does not reconstruct source verbatim |
 | **SAS / CIN / SPP** | Source anchor, interpretation, normalized proposition in the examined semantic core | They provide meanings and attestations; no pre-existing molecule record is implied |
-| **Molecule** | Task-oriented coherent assembly with member roles, relations, constraints, selection policy, and provenance | Intermediate knowledge organization, possibly reused |
-| **Output template** | General policy for audience, purpose, coverage, ordering, style and format | Can request molecules, compare them and arrange them for an output |
+| **Intrinsic molecule** | Meaningful, potentially overlapping structure formed from atoms' internal references, exact semantic bindings and eligible typed vectors under a declared formation policy | May span knowledge objects; no question or output template determines membership |
+| **Task-relative composition** | Selection of atoms, constituent uses and molecular structures, closed as required for a task | May include additional full-graph knowledge; neither a new assertion nor a definition of intrinsic membership |
+| **Output template** | General policy for audience, purpose, coverage, ordering, style and format | Can select, compare and arrange molecular structures for an output |
 | **Rendered presentation** | Article, chronology, Noo-View graph, Noo Atlas layer, report | A rendering *uses* molecule snapshots; it is not their identity |
 | **Evidence or argument** | Source support, or premise/conclusion structure subject to distinct standards | Molecules may contain it, but grouping alone is not entailment |
 
@@ -69,9 +139,21 @@ A molecule may help the system to:
 
 **Review decision sequence:** distinguish a semantic whole (answer obligations and justified joint dependencies) from a materialized record. Compare strong dynamic and persistent strategies on equal actual inputs. If inputs are identical or coverage is at ceiling, do not attribute any narrative difference to membership alone. Test future qualifying insertions as well as removal of known members. See [T8–T9](research/astra-r2-followup-tests.md).
 
-For design purposes, represent a *built molecule snapshot* as:
+#### Intrinsic organization and task-relative composition
 
-`M = (A, E, R, Γ, Q, P, V)`
+One conceptual model (not a serialization) is `M = F(G_v, a, π_v)`: the versioned knowledge graph `G_v`, exact formation anchor `a` (atom or constituent use), and versioned formation policy `π_v` determine members and their roles, eligible relationships, semantic dependencies, and provenance/version bindings. The anchor identifies knowledge, not a user question. Different anchors or declared policies can yield overlapping structures. A task may choose which structures to inspect, even when computed on demand, but must not change the formation rule or membership of the same versioned structure.
+
+A task-relative view `C = S(q, T, {M}, G_v)` selects molecular structures and parts of them, individual atoms and exact uses for task `q` and template `T`. Full-graph access remains available. The selector adds required context or reports an omission without redefining any `M`. Rendering is a separate operation.
+
+**Scoped EKE-04A DEV evidence.** Definition (internal) · saved actual views (internal) · Stage B (internal). The bounded intrinsic reader consumes *already licensed, trusted* typed effects. Authored controls verify support versus membership, exact context without reseeding, version/permission/availability boundaries and cyclic traversal. All four historical actual views remain singleton; one reviewed deadline operand is context, not a member. This neither qualifies arbitrary incoming effects nor proves autonomous formation or retrieval cost. The frozen summary counts exact member addresses, not distinct roots; future tests must distinguish both and identify bounded omissions plus index, traversal and update work. No canonical formation definition changed.
+
+**Scoped EKE-04B DEV evidence.** Contract (internal) · scientific closeout (internal). A bounded view over supplied exact selectors may retain less unnecessary context, but delivery and complete meaning are separate. A view can carry both quantities yet miss the independent exception, or carry a readable operand without its speaker binding. An exact packet citation likewise does not establish claim applicability: the tested renderer consumes a separately supplied pinned mapping. No automatic qualification, real molecule-dependent retrieval, unconditional addressed-first policy or canonical change was accepted.
+
+**Scoped EKE-04C offline DEV evidence.** Stage B (internal) accepts a narrowly derived `CONTEXT_ONLY` parameter dependency on authored premises. Such a carrier is not a member or seed; the frozen formation consumer needs a distinct `LOCAL_MEMBERSHIP` effect and N does not issue it. Authored overlap and simulated updates show only operation over already qualified links; there were zero real new members and no molecule-dependent retrieval comparison. The separate supplied P06 deadline licence still failed bounded closure. No composition budget is justified for new N-derived molecules under this rule alone, and no formation definition changes.
+
+**Historical task-build model.** The earlier proposal represented a task build snapshot (not intrinsic molecular identity) as:
+
+`C_snapshot = (A, E, R, Γ, Q, P, V)`
 
 - **`A` — members:** references to atoms or, optionally, to previously built molecule snapshots; each has a *role in this composition*.
 - **`E` — typed connections:** referenced canonical claim-to-claim relationships, evidence or argument dependencies, plus separate *presentation-only* links.
@@ -81,23 +163,25 @@ For design purposes, represent a *built molecule snapshot* as:
 - **`P` — provenance and decisions:** source-version/SAS/CIN/SPP paths, why members and links were admitted/held/excluded, human edits and checks.
 - **`V` — snapshot and version identity:** inputs, link/evidence/assessment state, recipe and build fingerprint.
 
-This is a **logical model**, not a mandate to create seven columns or a new table. The essence is that molecule membership and link interpretation can be reconstructed from durable atom/source records and a documented assembly decision.
+These are **logical models**, not new tables or storage contracts. Reconstruct intrinsic membership from eligible knowledge records and formation policy; reconstruct task inclusion and use from a separate selection decision.
 
 ### 3.1 Minimum invariant
 
-For a molecule to count as a **coherent composition**, it needs (a) an explicit question, anchor or task; (b) at least one meaning-preserving member; (c) a justified relationship between its member(s) and its task; and (d) enough source/semantic context to avoid false implications.
+An intrinsic molecule needs a resolvable knowledge anchor, meaningful typed connections or internal dependencies with exact endpoints, and sufficient semantic scope and provenance to read the included content without false implications. Unresolved or ineligible connections cannot contribute to formation; a context-only carrier cannot seed expansion. Neither a shared keyword nor a fixed minimum atom count defines a molecule.
 
-Two is **not** a mandatory minimum number of atoms: a one-atom composition with an essential qualifier or targeted question can be useful. Conversely, fifty atoms with no justified selection rule, internal roles or meaningful scope are **not** a coherent molecule merely because they share a keyword. Cardinality alone must not determine validity.
+A coherent **task view** additionally needs a declared question or coverage policy and justified selections with their required context. One atom can suffice for a task without demonstrating an intrinsic molecule.
 
 ### 3.2 Coherence is not truth
 
-A molecule can be coherently organized around a **false historical theory**, a disputed interpretation, or a question. Coherence says its parts serve a common purpose without being misrepresented. Epistemic eligibility and actual warrant are assessed separately. A coherent presentation of an attributed false belief must not silently become an asserted world fact.
+A molecule can be coherently organized around a **false historical theory** or a disputed interpretation. Coherence says its parts can be interpreted together under the declared policy without being misrepresented. Epistemic eligibility and actual warrant are assessed separately. A coherent presentation of an attributed false belief must not silently become an asserted world fact.
 
 **Exact-expression closure (proposal).** A joint claim can require multiple typed loci (e.g. cell AND legend), or an alternative sufficient basis. Keep the logical dependencies and occurrence identities independently of the selected rendered payload. Bulk-resolve permitted short values and attachments for the selected view; no inferred membership or duplication of every quote in a molecule. [Exact expression assembly](EXACT_SOURCE_EXPRESSIONS_AND_ASSEMBLY.md) separates selection, required reproduction and rights.
 
-## 4. Three operational modes of molecule existence
+## 4. Operational modes: derivation, reuse and scoped use
 
-These are **operational modes**, not necessarily new storage kinds or a hard taxonomy.
+**Bounded research witness, not a storage decision.** EXP‑34A offline controls (internal) compare a derived snapshot with dynamic rebuild under an exact query and packet version. The six-source checkpoint rejects stale version reuse. A separately named later target was absent in one of 18 fixed views; supplying its exact root recovers it without altering the substrate. This shows the need to trace eligibility and refresh, not that any automatic selector or storage mode is generally superior. The [separate terminal Sol readout](RESEARCH_TESTS_AND_RESULTS.md#am002-exp34a) exposes why this matters: every cited role address resolved, but lexical selection omitted independent attribution and bill-rate roots; one valid reader observed 26 paired STRICT losses and no gains. The [scoped lead decision and synthesis](research/am002-exp34a-composition-synthesis.md#why-knowledge-molecules-remain-useful) retain dynamic construction, reusable recipes and versioned materializations as experimental alternatives. Audit structural reference closure, semantic dependency closure, template-relative requirements and evidential closure separately. The fixed n-ary/linked query preserves shared denominator identity and warrant under its declared occurrence; it does not demonstrate equivalent prose from arbitrary alternative graphs. Neither physical persistence nor a new atom form follows.
+
+Intrinsic structures can be derived dynamically or exposed through a reproducible versioned recipe or snapshot. A task-relative selection may be transient or independently pinned for audit. The following earlier proposal is retained as a **historical classification of build and presentation modes**, not a taxonomy of intrinsic molecules. Argumentative structure is a semantic property, not a persistence mode.
 
 | Mode | Definition | Identity and lifecycle | Examples |
 |---|---|---|---|
@@ -109,7 +193,7 @@ A reusable molecule does not need a permanent **membership list**. A durable *re
 
 ## 5. Suggested composition profiles (not primitive atom types)
 
-Rather than creating fifteen database tables, use a small set of **composition profiles** controlling expected member roles and checks. Profiles overlap: a history-of-understanding molecule can also be chronological and comparative.
+Rather than creating fifteen database tables, use a small set of **composition profiles** controlling expected member roles and checks. These historical profiles govern task selection and checks; a history-of-understanding view can also be chronological and comparative.
 
 | Profile | Organizing question | Typical members/relations | Special safeguard |
 |---|---|---|---|
@@ -125,11 +209,11 @@ Rather than creating fifteen database tables, use a small set of **composition p
 | `QUESTION_AND_GAP` | What is known, disputed or still missing? | Known claims, hypotheses, unresolved slots, questions | A missing value is not a negative fact |
 | `PROCEDURE_OR_METHOD` | What are the steps and dependencies? | Preconditions, steps, warnings, outcomes | Preserve normative vs descriptive and conditional scope |
 
-These profiles are **examples of assembly policy**. A source type such as `BIO` or `CHRONOS` remains an *entity template*, not a molecule profile. Similarly, a `CAUSES` predicate is not a license to create an `EXPLANATION` molecule without warranted causal evidence.
+These profiles are **examples of assembly policy**. A source type such as `BIO` or `CHRONOS` remains an *entity template*, not a molecule profile. Similarly, a `CAUSES` predicate does not license a causal explanation without warranted evidence.
 
 ## 6. Molecular properties — a candidate field inventory
 
-The following groups are proposed logical fields, not asserted production columns. Avoid adding a field to the atom itself when it varies by task or presentation.
+The following historical inventory concerns task-build manifests, not the intrinsic formation contract or production columns. Keep task-only fields (question, audience, ranking, presentation) out of intrinsic membership and atom identity.
 
 | Group | Candidate fields | What they mean |
 |---|---|---|
@@ -139,7 +223,7 @@ The following groups are proposed logical fields, not asserted production column
 | Members | `member_refs[]`, `member_role`, `inclusion_reason`, `source_policy` | Which atoms/groups are included and why |
 | Links | `edge_refs[]`, `local_link_roles[]`, `link_provenance`, `link_confidence` | Canonical and assembly-local relationships, kept distinct |
 | Obligations | `required_premises[]`, `must_show_qualifiers[]`, `conflict_sets[]`, `ordering_constraints[]` | Conditions that make the composition meaningful and safe |
-| Coverage | `coverage_axes[]`, `expected_questions[]`, `known_gaps[]`, `redundancy_groups[]` | What the molecule covers and omits |
+| Coverage | `coverage_axes[]`, `expected_questions[]`, `known_gaps[]`, `redundancy_groups[]` | What the task view covers and omits |
 | Epistemics | `eligible_claim_states[]`, `member_warrant_snapshots`, `uncertainty_policy`, `independence_limits` | What can be presented as fact, report, hypothesis or open question |
 | Provenance | `source_version_refs`, `sas_refs`, `cin_refs`, `spp_refs`, `support_refs`, `build_manifest` | How each constituent and relation traces to evidence |
 | Ranking | `member_relevance`, `group_priority`, `editorial_rationale` | Context-specific scores, never canonical atom rank |
@@ -170,6 +254,10 @@ Roles describe **use within this molecule**, not the permanent type of the atom.
 
 An atom may belong to any number of molecules and multiple object contexts. No exclusive partition of human knowledge is required. A molecule may include the same proposition through different *interpretive roles*, but output writers should avoid counting those roles as multiple independent facts.
 
+#### Co-membership without merging measurements
+
+An atom carrying jointly reported parameters and an independently warranted measurement may both be members of a view anchored to the same precisely identified interaction. Keep both source assertions, sample conditions and applicability. Membership neither authorizes a cross-sample join nor elevates a constituent reference to a relation about the owning atom. See the [Earth–Moon example](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#earthmoon-example).
+
 ### 6.3 Eligibility and inclusion are different
 
 An atom may be relevant but ineligible for unqualified factual publication. Store `eligible_for_requested_mode`, `included_as`, and `why`. A research-oriented view may expose held or contested claims with explicit status; an encyclopedia view may exclude or attribute them. No assignment of a high relevance score overrides source and epistemic restrictions.
@@ -194,9 +282,28 @@ For each edge, record `edge_class`, `kind`, endpoint types/IDs, direction, scope
 
 ## 8. Boundary, closure and the problem of a 'complete' molecule
 
-A molecule is **complete relative to a question and policy**, not complete in an absolute sense. No finite cluster can contain every relevant aspect of a complex subject.
+<!-- BEGIN WORKSPACE-ONLY NOTES -->
+<details>
+<summary>Workspace-only closure and cross-source experiment notes (omit from public edition)</summary>
 
-A useful composition can record:
+**Scoped research result (non-normative, CR‑05/06).** On a fixed pair of R11 lab event frames (internal), exact `LEFT/RIGHT/BEARER` roles preserved a joint source record without a molecule object. Comparable end/start coordinates were an alternative sufficient basis for **the order only**, not for whether the source explicitly stated it. Omit the right start without the explicit alternative and the order is underdetermined even though both events are still connected by a shared actor. An optional topical event leaves both bases and the order unchanged. Closure for a selected joint claim is not identical to closure for a separate event-entry view; the latter does not promise the relation. The graph carried the relation but not its exact source path, which remained separately in the packet.
+
+**What the result does not choose (non-normative).** The accepted scope (internal) separates five things: a semantic whole is the jointly meaningful content and its required dependencies; physical storage concerns persistence and addresses; a composition recipe fixes inputs and rules for reproducing an assembly; a pinned snapshot fixes a result for given versions and scope; a dynamic task view selects what a particular consumer can use. Finding existing roles sufficient for one question is not evidence against persistent molecule structures in other settings.
+
+**Limit and working hypothesis.** Distinguish graph connectivity, theme, required dependencies, jointly represented meaning, derived knowledge, membership and task view. For this Q, the existing roles, source scope, status and basis were sufficient; adding membership was not needed. This does not prove that the same shape is sufficient for other tasks, that members can be discovered, or that a task-minimal support set defines the universal boundary of a molecule. The CR‑02/08 audit (internal) is a separate result about a role join. A still-open hypothesis is that some other task requires grouping beyond its available typed dependencies; that must be distinguished from a mere selection or access benefit. No normative model change follows.
+
+**Cross-source evidence (non-normative).** One S1/F1 lab fixture (internal) exposes separate source versions, reports and basis paths for a joint answer with complementary, repeated and incompatible content. A derived report about disagreement carries both premises and its comparison scope; it neither overwrites the attestations nor becomes a world claim. No membership was needed for that pinned case; not a claim about real-source molecule discovery, persistent structures, or native composition.
+
+The real-dossier reconciliation (internal) separates exact source windows, two manual interpretations and nine task OIDs. An initial estimate pair and an account of subsequent modeled evolution can be split or grouped if their roles and common grounds remain bound; an estimate revision over proposition addresses is not a physical transition over state endpoints. Conceptual expressibility of that reconciliation was not a runtime test. In the [separate RC1 experiment](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1), existing S1/F1 envelopes retained typed joint endpoint references, but the INT‑04 lineage-only artifact did not expose them. The LAB grouping from the same read-only store succeeds with support links and fails without an essential link despite unchanged member quantities. Distinguish stored knowledge, an address-only recipe, and a semantic task view. No new membership, renderer, product storage or molecule discovery are inferred.
+
+In [RC2](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2) the fixed knowledge view carries one grouped set of typed units and separate grounds to a direct composer. A coherent narrative can come from a quote-free package; article prose is neither the original stored molecule nor a guarantee of closure or source entailment. The D03 telescope role is visible but not explicit in one judged realization. Exclude source windows only when typed roles and required supporting addresses remain available; do not use longer output or more unit references as a coverage proxy.
+
+</details>
+<!-- END WORKSPACE-ONLY NOTES -->
+
+**Intrinsic closure** means the required eligible dependencies for the declared anchor, formation policy and version are resolved. It does not imply that the structure covers a topic, every source, or a future question. Report held or missing dependencies rather than filling them by proximity.
+
+**Task coverage** means the selected view satisfies the declared question or template obligations; it is checked separately from intrinsic closure and evidential sufficiency. A useful task composition can record:
 
 - **anchors:** the principal entity, topic, event, claim, or question;
 - **scope:** time, geographic region, population, scientific discipline, perspective and detail level;
@@ -205,7 +312,7 @@ A useful composition can record:
 - **boundary decisions:** what was excluded and why, including privacy, rights, ambiguity, repetition and irrelevance;
 - **known gaps:** where expected information cannot be grounded.
 
-**Semantic dependency closure is mandatory for selected claims.** It is not legitimate to include a conclusion but omit an essential condition or counterqualification solely because of length. When closure cannot be established, the molecule must mark the claim held/partial or omit it from assertive output.
+**Semantic dependency closure is mandatory for selected claims.** It is not legitimate to include a conclusion but omit an essential condition or counterqualification solely because of length. When closure cannot be established, mark the affected use held/partial or omit it from assertive output; do not rewrite its membership or assertion.
 
 Completeness may be assessed along axes such as `topic_coverage`, `dependency_closure`, `perspective_coverage`, `source_coverage`, and `uncertainty_visibility`. Do **not** collapse these axes into one unexplained confidence score, or equate number of atom members with quality.
 
@@ -263,7 +370,14 @@ A proposed selection function might combine relevance, coverage of required axes
 
 Useful ranking decisions include `why_included`, `why_omitted`, `covered_axis`, `would_omit_required_context`, `alternative_candidate`, and `conflicting_claim_set`. A molecule's importance can change between outputs without changing its members or underlying atom identities.
 
-## 12. Formation pipeline — executable logic, but not existing implementation
+## 12. Formation pipeline — intrinsic organization and task use
+
+The following describes the molecular branch **when that branch is being studied or used**. Ordinary composition may proceed directly from the graph with the required semantic context; it need not execute step 1.
+
+1. **Intrinsic formation:** Pin the graph and policy; resolve exact atom and constituent-use anchors; follow mandatory internal dependencies and only eligible role, interaction and semantic-vector links. Check scope, standing, authorization and versions. Preserve provenance and overlapping structures. Context-only carriers add no seeds; an attachment to one use does not propagate to siblings or the whole relation. Expose unresolved links separately and retain full-graph access.
+2. **Task use:** Select atoms, uses and molecular structures for the task. Recover missing requirements from the full graph where warranted, check coverage and closure, then order, render and verify. Task grouping and ranking do not modify intrinsic membership.
+
+**Historical task-first workflow (design proposal).** The diagram below describes selection and presentation, not evidence of automatic intrinsic formation.
 
 ```text
 Query / topic / research question / view template
@@ -287,10 +401,10 @@ Group by anchor / question / event / argument / temporal phases
 Check dependency closure, conflicts, coverage, overlap, provenance
                  |
                  v
-Select and rank coherent molecules; revise group boundaries if needed
+Select and rank task groups; revise selection boundaries if needed
                  |
                  v
-Freeze molecule build manifest and explainable inclusion decisions
+Freeze task view manifest and explainable inclusion decisions
                  |
                  v
 Build presentation plan (separate from semantic identity)
@@ -306,7 +420,7 @@ This is a candidate target process. It does not claim the Factory, S1 or D11 com
 
 ### 12.1 Iteration is acceptable
 
-Grouping, selection, coverage and ranking may iterate. It is legitimate to discover a needed premise and expand a group. It is not legitimate to silently add an unsupported causal statement or adjust an atom's meaning in order to make the story flow better.
+Task grouping, selection, coverage and ranking may iterate. A newly needed premise can expand the task view without modifying intrinsic membership. It is not legitimate to silently add an unsupported causal statement or adjust an atom's meaning in order to make the story flow better.
 
 ### 12.2 Selection result is auditable even without deterministic prose
 
@@ -315,7 +429,7 @@ A model may phrase an article differently on two runs. If the same assembly inpu
 ## 13. Worked synthetic example: one corpus, two molecules
 
 <details>
-<summary>Optional design illustration; see the linked Census example above for an observed run</summary>
+<summary>Historical task-relative design illustration (not an intrinsic formation test)</summary>
 
 **All names, dates, facts, source identifiers and IDs in this section are illustrative synthetic test data, not claims about a real bridge.**
 
@@ -375,13 +489,15 @@ A molecule may explain what is *proposed*, *predicted*, *required*, *imagined* o
 
 A proof or scientific explanation must represent premise groups, assumptions, transformation rules and proof status; merely displaying several related atoms is not an inference. Derived conclusions, if treated as atoms, need explicit derivation links and review. An incorrect but historically influential proof can be represented as an *attributed historical argument*, distinct from a valid proof.
 
-### 14.5 Literary and narrative source structures
+<a id="145-literary-and-narrative-source-structures"></a>
 
-Molecules may organize plot events, narrative voices, themes or character relations for *analysis*. They do not encode the full literary work; word choice, rhythm, narrative disclosure and authorial composition remain properties of the original source. Do not claim that the source can be restored verbatim from knowledge atoms or molecular outlines.
+### 14.5 Knowledge from expressive sources
+
+A literary or narrative source can establish knowledge, including context-dependent dates, attributions and supported knowledge about the work itself. Artistic expression, plot structure, motifs and narrative voices are not mandatory atomization or molecular research targets. If extracted knowledge has relevant semantic dependencies, ordinary atomic references and optional groupings may serve its reconstruction. The original source retains its wording, order and artistic form. See the [knowledge-first principle](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text).
 
 ### 14.6 Questions and missing values
 
-A question can be part of a molecule without representing an asserted fact. Track expected but missing values separately from negative propositions. An apparent gap may reflect the selected template, unavailable source material or genuine uncertainty; report that distinction instead of hallucinating a completion.
+A task question belongs to the task view, not intrinsic membership. A documentary question can itself be represented and linked without becoming a world assertion. Track expected but missing values separately from negative propositions. An apparent gap may reflect the selected template, unavailable source material or genuine uncertainty; report that distinction instead of hallucinating a completion.
 
 ### 14.7 Multiple languages and viewpoints
 
@@ -445,6 +561,25 @@ This design **does not require** rerunning V5.4-C's rejected `semantic envelope`
 
 TS001 remains **NOT_RUN**. The proposed molecule model provides *testable definitions* for future assembly experiments; it is not itself evidence that Noopedia can reliably form complete, fluent and faithful cross-source narratives.
 
+<!-- BEGIN WORKSPACE-ONLY NOTES -->
+<details>
+<summary>Workspace-only native and receipt experiment notes (omit from public edition)</summary>
+
+**Post-EXP‑05 query test, not a new container.** Native consumer prerequisites (internal) ask which licensed branch answers a pinned Q and what is invalidated after a withdrawal. Compare dynamic closure with a materialized selection manifest only if re-use, reproducibility, latency or revocation has an observable benefit under identical scope, evidence and rights. Membership is not warrant/identity; both forms require current standing before release. H‑S/B, native attestation composition and this materialization comparison are not measured.
+
+**EXP‑06 measurement in the experimental profile.** Dynamic vs persisted receipt (internal) returned identical scoped meaning/evidence on a stable snapshot, with 4 versus 0 repeated logical role resolutions (not latency, retains fresh trusted gate). Withdrawal invalidated the old receipt and required fresh licensed selection; native adjunct reached registered S3 selection/output binding and left it `NOT_PUBLISHED`. This supports an optional reusable selection artifact for that Q, not a new atom/catalog/type, general validity or a molecule requirement.
+
+ATOMIC‑R1 (internal) adds an as-of use case: a stored composed receipt can explain why an answer was supported in the old snapshot even after a fresh authority denies its release; mutation of one branch requires a new receipt, not a molecule-level truth state. No external publication or new persistent entity tested.
+
+**EXP‑07 real-source Q1 (internal):** on the separate reference lane a 51,372-byte selection receipt eliminated three `result_of` resolutions on stable reuse, not current-authority, candidate inventory or `content` checks. After withdrawal fresh composition yielded only the documented start, not a duration from a similar engine firing. Retain the old receipt for audit, not as a current assertion. No measured latency or need for a new molecule entity.
+
+**EXP‑08 episode receipt (internal).** Documentary conjunction and temporal/causal/membership warrant are not equivalent. Exact component roles, the episode address and separate evidence certificate all matter. A 213,796-byte reference receipt retained those bindings and avoided five primary ref resolutions, not all checks or measured latency; withdrawal of the relation witness kept the licensed duration only. This experiment does not justify a separate molecule identity or persistence primitive.
+
+**EXP‑09 verified receipt (internal).** Pin the semantic verification decisions and exact bases as well as native proofs, role IDs, output policy and read authority. An unchanged reference receipt replayed exactly; tamper/foreign policy/withdrawal were refused; the fresh partial envelope retained both independently licensed values and the reason it could not issue their link. Primary ref reads 5→0 is not a resource or latency result, and neither a receipt nor AND establishes relation semantics or a fifth-to-sixth form transition.
+
+</details>
+<!-- END WORKSPACE-ONLY NOTES -->
+
 ## 17. Validation requirements and negative design controls
 
 These are **proposed controls, not executed tests**. Prefix `MC` distinguishes them from existing `NC01–NC12` and from TS001 subtests.
@@ -480,6 +615,8 @@ These are **proposed controls, not executed tests**. Prefix `MC` distinguishes t
 
 ## 18. Proposed development order and acceptance review
 
+This sequence is local to the optional molecular research direction, not the main Noopedia development order or a gate for atom-level correctability and template-based reconstruction. Reuse earlier evidence and pursue it only when a specific recovery, organization or efficiency question warrants the comparison.
+
 ### Phase 0 — architectural review only
 
 - Confirm atom vs molecule vs event vs conditional/compound expression boundaries.
@@ -508,7 +645,7 @@ These are **proposed controls, not executed tests**. Prefix `MC` distinguishes t
 
 ## 19. Open questions explicitly left for human approval
 
-1. Is a molecule primarily a question-bound assembly, an independently navigable knowledge structure, or both at different lifecycle stages?
+1. Which eligibility and closure policies produce useful, stable intrinsic structures without shared-participant or weak-link overmerging?
 2. Which composition profiles add value as explicit policy vs. being derived automatically from templates?
 3. Should reusable recipes be user-authored, machine-generated, curated, or all three with authorship and audit history?
 4. When does a discovered semantic group justify a durable named recipe, instead of a reproducible ephemeral build?
@@ -523,16 +660,16 @@ These are **proposed controls, not executed tests**. Prefix `MC` distinguishes t
 
 ## 20. Glossary
 
-- **Atom:** independently referable semantic content; identity is not determined by article position.
-- **Molecule:** purpose-bounded meaningful composition of atom references, roles, links, constraints and assembly rationale.
-- **Definition / recipe:** reusable intent and grouping policy for constructing a molecule.
-- **Build / snapshot:** exact, immutable membership and dependency state used in one assembly.
-- **Composition profile:** expected grouping and checking pattern; not an atom type or database table.
+- **Atom:** unit of knowledge with potentially addressable internal structure; identity is not determined by article position.
+- **Intrinsic molecule:** meaningful, potentially overlapping structure from exact internal references, bindings and eligible typed vectors; independent of a question or template.
+- **Task view:** purpose-bounded selection of atoms, uses and molecular structures, with additional full-graph access as needed.
+- **Recipe / snapshot:** a reproducible policy with its inputs, or an exact pinned result; identify whether it records formation or task selection.
+- **Composition profile:** task grouping and checking policy; not an atom type, intrinsic identity or storage table.
 - **Membership role:** how an atom functions within this molecule; not part of the atom's canonical semantics.
 - **Dependency closure:** the minimal context needed to avoid misrepresenting selected claims.
 - **Object–molecule association:** navigation relevance, not proof of a fact.
 - **Source/evidence trail:** path through versioned source and SAS/CIN/SPP/support records to what is actually stated and justified.
-- **Presentation:** narrative, map, timeline, graph or other view assembled from molecular builds.
+- **Presentation:** narrative, map, timeline, graph or other rendering of a selected task view.
 - **MPOV:** perspective-dependent selection and interpretation display over shared knowledge, without automatic changes to canonical fact semantics.
 
 ---
@@ -545,20 +682,25 @@ DisSim's contextual hierarchy, UMR's document-level graphs, DnDScore's distincti
 
 UMR is a priority input to the study of document-level dependencies used in molecular discovery. Compare which correctly supported atom vectors are needed for dependency closure, which express identity or chronology only, and which are merely navigational. Test grouping on the same admitted graph; do not confuse improved link extraction with a benefit of grouping. See [CR-03/05](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md).
 
+
 ## Research note — S02 vector eligibility and molecule closure
 
 The internal study of UMR and molecules uses the existing grouping roles in §8 and the catalog. Mandatory closure follows the semantic dependency roles (for V08, selecting the qualified claim requires its material qualifier through the inverse; for V09/10/11/16, the dependent/rule/derived claim requires its context, antecedent, premise group or derivation input). Structural links permit bounded selection only under accepted semantics and compatible scope. Contrast preserves separately attributed positions. Weak/none links and shared referents are not automatic membership or transitive expansion. A necessary external dependency may be resolved without expanding all neighboring claims; otherwise hold or omit the affected assertion. Preserve exact report-content and grouped-condition scope, and never promote expression-only operands to independent facts. A molecule is question-bound and its exposition need not inherit source order. This is a planning input for MINI-06, not evidence of molecule construction; raw MINI-05 and P5/P5R/P7c plus frozen contract and S03 metric review remain necessary before freezing that experiment. No experiment or new grouping rule was adopted.
+
 
 ## Research note — S03 conditions for a fair future molecular comparison
 
 AnCast++'s closed relation graph is not a Noopedia molecule. Compare flat atoms, linked atoms and molecules; hold the admitted atoms, accepted logical edges, evidence budget, question and composer/configuration constant in linked-vs-molecules. Measure required membership, material dependency closure (including complete premise groups), admissible boundaries/overlap, contrast preservation, unsupported promotion, source traceability and reconstruction separately. A connected component or high graph score cannot certify semantic grouping. Allow several reviewed equivalent boundaries for the same question; do not combine incompatible source readings. Preserve qualifiers and exact report-content binding, and treat weak/none links as retrieval signals only. The internal S01–03 design notes did not report a grouping experiment. At that stage, finalizing the MINI-06 protocol still required the primary MINI/P5 evidence and the exact frozen contract. No change to grouping policy or gates.
 
+
 ## S06 research note — temporal composition (2026-11-25)
 
 MATRES comparison (internal) motivates preserving source-supported temporal partial orders and separate contextual domains. A structural temporal edge may help order a molecule but does not force grouping, causality or event identity. Required context includes the temporal anchor, precise target, conditional/attributed scope and evidence when their omission changes meaning. Keep unknown boundaries and conflicting sources visible; do not interpolate state transitions from sparse observations. An assembly may choose a linear presentation compatible with known relations, but that choice is not new evidence for an order between incomparable events. Future temporal views (including Noo-View) could distinguish event-point localization ranges, validity intervals, observation/report acts and version history. This is a semantic visualization proposal only; no UI implementation, new schema, automatic closure or experiment authorized.
 
+
 ## S08 research synthesis — controlled molecular comparison (non-normative)
 Molecules are purpose-scoped, possibly overlapping views over supported atoms and typed relations, not connected components or new truths. Preserve required operands, context and evidence; bounded structural selection, separate contrast branches and weak/none retrieval. Missing exact report or temporal/conditional scope is not repaired by grouping. UMR vector-to-molecule map (internal) and MINI-06 A/B/C comparison (internal) specify a candidate evaluation: A atoms, B same atoms+links, C same B atoms+links+grouping. B/C identical evidence and comparable budget, source-blind composer; record closure, wrong merges, legitimate overlap, coverage and reconstruction separately. Reuse P5/P5R/P7c first. At the time of this synthesis no molecule experiment had run in the review and MINI-06 had not been admitted. The later scoped results are linked below; this paragraph is not the current run status.
+
 
 ## Research note — LIT-C: task-local grouping versus narrative realization
 

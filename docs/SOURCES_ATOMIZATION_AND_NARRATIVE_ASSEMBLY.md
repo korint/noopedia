@@ -1,14 +1,74 @@
 # Noopedia — Original Sources, Atomization, and Narrative Assembly
 
+**Current research direction — 9 December 2026.** Use encyclopedic/scientific descriptions as primary material. Extraction reads enough context to identify actual knowledge, does not require B1 paraphrases, and permits a valid zero-atom output. Atomize localized naming and classification claims as knowledge, not duplicate object metadata; avoid discarding knowledge because it is not listed by the template/type profile. Test reconstruction from the actual admitted atoms and their required bindings, including across languages. For an exploratory source-version knowledge-coverage measure, keep extraction, valid grounded atomization, RAW and missed knowledge separate; atom counts and linguistic/text coverage are not valid denominators by themselves. Do not mandate a percentage field or a new metric subsystem. [Research evidence and next questions](research/atomic-input-and-unit-objects-review-2026-12-09.md).
+
+DEV continuation: EKE-03B-R1 (internal). A new P01 A1 reply used the same exact source/B1 as the historical BASE, not the BASE answer. Its six raw documentary rows are reviewable, but no A1 graph was admitted or eligible for either realization arm. Exact-source and packet-relative fidelity remain separate; no source-prose fallback was used.
+
+DEV evidence: EKE-03B (internal). One unchanged common B1 for both B2 envelopes isolates downstream formalization conditional on B1, not two independent pipelines. Only BASE settled on P01; no matched difference or realization claim. The actual sender rejects unapproved nested/text material and re-derives composition packets from admitted graphs before transport; a timeout with unknown result must not be made into an extraction defect or retried.
+
+EKE-03A Addendum 03, accepted within scope (internal) distinguishes a source's joint parameter tuple from independently asserted measurements. Future source-first obligations should retain direction, exact role binding, value and unit, applicable sample conditions, uncertainty and unresolved values. No automatic extraction or composition was run for this authored fixture branch.
+
+EKE-03A offline evidence, accepted within scope (internal): assess documentary conservation independently of computational accessibility. Preserve qualifiers, exact role arguments and dependent expressions; unresolved references and omitted participants must not become invented facts. The 03A direct-versus-molecular comparisons and two deterministic renderings use already known material with no new extraction or model composition. Prospective extraction/composition remains separately gated, with prohibited source-first obligations kept out of all outbound materials.
+
+The Experimental Knowledge Engine (internal) keeps the documentary passage, generated/received representation, technical admission, supported readout, and view membership as distinct evidence stages. EKE-01's matched held-out atom bodies were transcribed rather than automatically generated; it does not estimate automatic preservation of documentary roles, scope or warrant.
+
+On four new shared-B1 passages, EKE-02-R1’s scoped experimental evidence (internal) shows two grounded registry-aware documentary projections in one passage and the separate loss of an explicit source-supported contrast. Evaluate organization and source fidelity independently of signature recognition and admission. Outsourced QA remains audit-only after an outbound violation; the independent offline reading does not estimate reliability. A fail-closed outbound-material allowlist (internal) is required before any future external research dispatch.
+
 **Keep the source; free the meaning from its page order.** The source remains an authored artifact with its own wording, version, sequence and rights. A new article answers a new question from evidence-linked knowledge. It does not reconstruct the source’s wording or become a source of independent corroboration. See the [worked Census example](WORKED_KNOWLEDGE_EXAMPLE.md) and the [composition model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md).
 
 In the experimental automatic route, **B1** identifies and interprets meanings in a captured source; **B2** formalizes them from B1 and the permitted source evidence as typed candidates; a deterministic projection produces the actual structured package; **C** writes from that package. B1 is not a knowledge store and is not shown to the packet-only writer. The authored reference route starts with checked source-grounded structures instead: it can test whether meaning is representable and usable without testing automatic extraction. Grouping B2 work is not the same experiment as grouping C’s article sections. Neither implies a new storage model.
+
+**The converter is necessary; the knowledge model is foundational.** The system needs effective automatic atomization for broad intake. Its first output can be incomplete or mistaken. An authored or locally corrected version must be able to use the same knowledge representation, with its precise meaning and provenance recoverable by the same reader. A defect correctable within that structure is not proof of a structural gap. The stronger design requirement is that knowledge deliberately entered or corrected by a contributor can be stored, read and used faithfully, independently of the source's layout and a future presentation. Human and AI editors work on that knowledge, not on article fragments.
 
 The independence we want is **from a particular exposition**, not from evidence. A writer may move a comparison or organize an answer across several documents, but it must retain the actual comparison roles, qualifiers, attribution and provenance. Distinct documents can supply complementary evidence for a new answer; repetition can also be one report copied twice. Only an evidenced, scoped join licenses combining their roles. Limited lab work and manually bound cross-source prose show that this is viable under those conditions, not that complete, automatic native reconstruction from natural sources has been demonstrated.
 
 **Check the first loss.** Was the source meaning identified, the required role bound and admitted, the binding exposed to the writer, and the claim faithfully expressed? A correct sentence can appear without the relevant binding in its packet; a fully available binding can still be lost in prose. EXP‑26, EXP‑27 and EXP‑28 illustrate different boundaries, not consecutive stages of one run.
 
+<a id="knowledge-decomposition-and-recomposition"></a>
+
+## Knowledge decomposition and recomposition
+
+Keep the questions below separate. A success at one stage is not a result at another.
+
+| Question | What the evidence must show |
+| --- | --- |
+| **Expressiveness of the knowledge model** | Can an explicit construction preserve the distinctions a reader needs: role binding, scope, attribution, time and dependencies? A constructive example establishes possibility on its defined case, not completeness over all knowledge or executable inference. |
+| **Authored atomization** | Did the actual source-facing author capture those meanings in the submitted records? Does the admitted packet expose them with the right role and standing? A well-formed record can bind the wrong target. |
+| **Automatic atomization** | Without substituting the authored answer, did B1 identify the meanings and did B2 bind them so that the actual projected packet preserves them? A later source-correct sentence does not prove that the extraction delivered its supporting binding. |
+| **Correction and supplementation** | Starting from a real automatic candidate, can an editor repair an exact role, value, operator or assertion, add missing knowledge, and preserve original evidence, prior versions and unrelated valid meanings? A successful edit is not automatic extraction success. |
+| **Storage and reader fidelity** | Does the actual admitted/readable representation preserve the intended authored or corrected knowledge? Check serialization, exact values, scope, addresses, normalization and dependencies independently of prose realization. |
+| **Human-readable templates** | Can a reader recover the predicate, roles, qualifiers, dependencies and provenance from cards rendered from the packet? Cards disclose existing scope without calculating it. This is not a prose or readability benchmark. |
+| **Free article composition** | Does an article organized from the provided knowledge retain the source meaning (**P1**) and faithfully realize the actual packet (**P2**)? Separate these questions and distinguish free writing from deterministic controlled paragraphs. |
+
+[EXP‑26 and EXP‑26‑EXT](RESEARCH_TESTS_AND_RESULTS.md#am002-exp26-ext) provide the current constructive baseline. The EXT controlled paragraphs were byte-identical after locators were withheld and records reversed, yet some grouped qualifiers were not preserved. A later separate free composition produced connected articles with residual losses. The reported input boundary and the lead's post-hoc P1/P2 review are not evidence of blind or independent evaluation. See the [Darwin, CC0 and Triton cases](WORKED_KNOWLEDGE_EXAMPLE.md#actual-exp26-ext).
+
+<!-- BEGIN WORKSPACE-ONLY NOTES -->
+<details>
+<summary>Workspace-only experiment chronology (omit from public edition)</summary>
+
+[EXP‑28](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp28-semantic-whole-atomization) keeps the full source and actual B1 fixed, contrasts whole vs grouped B2, and keeps one same full-article C. This clean stage separation does not conflate automatic source recovery, B1 continuity, evidence availability, and prose fidelity, or isolate grouping from call count and repeated context.
+
+[EXP‑27](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp27-narrative-composition) keeps authored atomization fixed and varies only its use for composition: one global article or preordered local wholes and a deterministic merge. Preserve both original fragments and copied/removed byte spans; an exact retained reference does not itself guarantee a coherent bridge to another section. Do not repair omissions or insert a new claim just to connect paragraphs.
+
+[EXP‑26](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp26-realization) separates whether complete source meaning can be authored in existing forms from whether a consumer realizes it in a new article. Keep source-grounded arguments, embedded standing, joint evidence, and attribution intact. Deterministic role disclosure is not inference, source-prose replay, or a new form. Its parity can be checked before generation; benefit to prose cannot.
+
+[EXP‑25](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp25-preservation) leaves the source-to-B1 path frozen and varies only the B2 instruction package. Any one meaning may require several linked atoms, and several meanings may refer to a shared expression; invariant is complete role/scope/giver/measure placement, not cardinality or declared IDs. Separately note source-correct B1 repairs and unsupported inherited claims; preserve only literal evidence and actual consumer paths.
+
+[EXP‑24](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp24-decomposition) separates neutral technical ranges, assigned entire selection, interpretive context, permitted primary evidence and the semantic boundary of a unit. One range is not one atom, and a publication/version date is not observation time. At B1 preserve compact meaning and joint evidence, then B2 formalizes from both B1 and the same exact source. Count actual preserved B1 content separately from newly detected or repaired meaning; a model-declared lineage is not a warrant. C receives only actual projected knowledge, never B1.
+
+[EXP‑23](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp23-full-coverage): choose exact neutral range IDs, not generated quotes or UTF‑8 offsets; neighbour context does not license a source address. Divide inputs for coverage, not by atom quota. Keep namespaced candidate records and additive cross-part linking separate. Reconstruction accepts only actual structured packet. Raw coverage, formal availability, support of a qualified role, prose realization and documentary version metadata remain distinct; E `May 2025 report period` is an example of a metadata label misused as temporal scope.
+
+[EXP‑22](WORKED_KNOWLEDGE_EXAMPLE.md#actual-exp22) uses one complete notice and two complete sections, not one pre-specified question. Premodel key, source-only P1, packet-only P2 and pre-prose link trace are different materials. Do not equate exact atoms or a fluent new article with complete source preservation: a fact absent in the supplied packet and later written correctly is not credited.
+
+[EXP‑21 actual](WORKED_KNOWLEDGE_EXAMPLE.md#actual-exp21): both exact packet presentations can realize a coherent text and reverse an explicitly supported synthetic order. Neither passed the exact BASE/MASK predecessor contrast; real source chronology does not authorize masked packet reconstruction. Explicit pointers do not guarantee a readable notice about which relation is withheld.
+
+[EXP‑20](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#exp20-typed-contracts): a neutral purpose and identical typed inputs allow a comparison of direct vs evidence-selected plan. The differentiator is realization of a specific licensed relation in BASE vs withholding it under a targeted mask, not general plan fluency. A retained revised role can be true without a licensed predecessor binding. Prepared offline only.
+
+</details>
+<!-- END WORKSPACE-ONLY NOTES -->
+
 **Source address convention (design candidate).** For exact textual provenance in object-contained atoms, use `[source_id INT, start INT, end INT]` with immutable numbered source texts and half-open UTF-8 byte spans. This locator identifies evidence, not what follows from it.
+
 
 **Document role:** conceptual and architectural foundations for separating source expression, reusable knowledge, and newly composed representations. This document states principles, design boundaries, and research questions; it does not claim that the whole workflow has been implemented or validated.
 
@@ -33,10 +93,12 @@ The research question is not simply whether a model can write an article. It is 
 | --- | --- | --- |
 | **Original source** | An authored or observed artifact: exact edition or revision, words or other media, structure, context, bibliographic identity, and permitted evidence access. | A permanently true account of the world merely because it was published. |
 | **Semantic and evidential knowledge** | Source-grounded assertions, interpretations, normalized propositions, qualifiers, time, relationships, provenance, and epistemic status. | A copy of the source's entire literary or rhetorical form, or a collection of verified facts by default. |
-| **Composition plan** | A task-specific selection of eligible knowledge, semantic groupings (“molecules”), dependencies, ordering choices, and explanations of omissions. | An intrinsic canonical order or importance rank imposed on atoms. |
+| **Composition plan** | A task-specific selection of eligible knowledge, dependencies, ordering choices and explanations of omissions, with optional groupings or molecular views. | An intrinsic canonical order or importance rank imposed on atoms. |
 | **Presentation** | A readable article, analytical narrative, timeline, comparison, FAQ, map, graph, audio script, or another output. | A replacement for the source, independent evidence, or necessarily a faithful reproduction of the source text. |
 
 These are conceptual distinctions, not instructions to create four databases, services, record types, or separate engines. They should be implemented, where feasible, using existing source and semantic contracts and current article-selection/compilation machinery.
+
+A shared pool can grow incrementally: add the version-bound occurrence, its interpretation, and its evidence association to an existing meaning where warranted, or keep a separate meaning and scoped comparison. Preserve conflicting readings, version lineage, and the original evidence; do not make a new compilation re-atomize retained knowledge. The source's narrative structure stays available for interpretation and source analysis; storage and output order need not match it. Intrinsic temporal, causal, logical, theoretical and procedural constraints still travel with the knowledge. See [source provenance](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#first-class-sources-and-atomic-provenance) and [template reuse](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md#different-presentations-of-one-knowledge-snapshot).
 
 ## 3. The originals remain indispensable
 
@@ -93,9 +155,11 @@ This prevents both false provenance and the multiplication of one origin into se
 
 ## 4. What atomization can and cannot preserve
 
-### 4.1. Extract meaning, not paragraph-shaped fragments
+<a id="41-extract-meaning-not-paragraph-shaped-fragments"></a>
 
-Atomization seeks reusable content grounded in a specified source scope. The existing **SAS / CIN / SPP** distinction is important:
+### 4.1. Extract knowledge, not paragraph-shaped fragments
+
+Atomization seeks reusable knowledge grounded in a specified source scope. Interpret the whole relevant context before deciding what knowledge is supported; atomization is not a conversion of each meaningful phrase to a record. The existing **SAS / CIN / SPP** distinction is important:
 
 - **SAS — source assertion:** what an exact source version asserts, with a recoverable evidential anchor.
 - **CIN — contextual interpretation:** what the assertion means in context, with cautiously resolved referents and semantic operators.
@@ -105,15 +169,25 @@ Useful extraction is not limited to isolated subject–predicate–object triple
 
 The three checks **semantic fidelity**, **source support**, and **epistemic warrant** remain separate. A faithful representation of what an author believed is not proof that the belief was correct.
 
-### 4.2. Not every piece of meaningful material is a factual proposition
+<a id="42-not-every-piece-of-meaningful-material-is-a-factual-proposition"></a>
 
-An original may contain questions, commands, wishes, metaphors, dialogue, speculation, a fictional narrator's voice, irony, persuasive devices, or an author's choice to delay an explanation. A universal semantic approach must recognize these forms without converting them into statements about the real world.
+### 4.2. Meaningful expression is not necessarily knowledge
 
-For example, “the minister said the project was safe” supports an attributed statement; it does not, without other evidence, support the proposition that the project was safe. In fiction, a character's claim can be represented as **an assertion within the fictional world**, not automatically a claim about reality.
+Interpret questions, dialogue, literary devices, attribution, irony, commands and other linguistic forms when needed to extract knowledge, not in order to encode every such expression. A rule, attributed belief, hypothesis or uncertainty may carry knowledge without being a verified fact; a rhetorical transition or poetic image does not require an atom solely because it has meaning.
 
-Some features should remain source-level annotations or interpretive descriptions rather than forced into a new atomic record class. Proposals for persistent new representations require examples showing why existing source spans, relations, qualifiers, and metadata are insufficient.
+For example, “the minister said the project was safe” can support the attributed statement, not the unconditional proposition that the project was safe. “But the day is past” may help establish a date or event ordering when a diary's surrounding entries warrant that interpretation. The knowledge is the supported date or temporal relation, not the isolated wording. Likewise, “the leaf is green on both sides” alone does not establish which leaf or class of leaves is being described. Resolve that scope from the source if possible; only then extract the supported property. A title, section heading or prior description may supply the missing referent. Retain the relevant evidence and context; do not invent a date or referent, generalize a local observation to all leaves, or create a standalone knowledge atom merely to record an unresolved expression.
+
+Source expressions, artistic form and other non-target material can remain in the source and be consulted as evidence. A valid source can yield zero knowledge atoms. An absence of extractable knowledge differs from unresolved interpretation, incomplete extraction or admission failure. See the [foundational distinction](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text).
+
+### 4.2a. A good converter is not the definition of the atom model
+
+Automatic disassembly should seek comprehensive, context-aware source knowledge, including independently useful secondary subjects. Do not discard supported knowledge because it is not relevant to a preselected article or current entity template. Preserve joint operands, roles, source standing and unresolved ambiguities material to that knowledge; surface knowledge candidates that need correction instead of inventing or silently omitting their content. Do not impose an atom count or convert non-knowledge expression into candidates merely for coverage.
+
+The target model must also support a contributor who identifies an omitted observation or intends a correction the converter did not propose. The contributor should be able to inspect the unit, edit its precise semantic content or add a new unit, give it appropriate support and standing, and obtain faithful readback without regenerating the entire source. Test corrected and unedited automatic routes separately. Correctability does not excuse careless extraction or automatic promotion of unsupported claims; it makes the quality of intake improvable without making the knowledge model depend on a particular converter.
 
 ### 4.3. Atomization is not lossless compression
+
+Knowledge reconstruction is the objective; loss of original literary or stylistic expression is not by itself loss of knowledge. Compactness should be measured over comparable knowledge and reconstruction inputs, with separately reported storage and audit overhead. Avoid repeated semantic content and service metadata unless needed for the task.
 
 The following generally cannot be recovered exactly from semantic atoms alone: original wording, stylistic rhythm, authorial voice, rhetorical force, formatting, dramatic timing, and every implication created by the work's complete arrangement.
 
@@ -131,7 +205,7 @@ Conceptually, extraction resembles a compiler front end **only to the extent tha
 
 ### 4.5. Context-aware decomposition and explicit semantic dependencies
 
-Atomization must be contextual before it is compact. A referent, assertion scope, event phase, or state interpretation may be established outside the sentence that contains it. Extract the target meaning with its evidence and dependencies, keeping supplied context distinct from the assertion itself. A context reference is not a license to add every nearby statement to the target or to assert an inferred causal connection. Preserve unresolved readings if the context does not settle them. Different language forms may express the same semantic content.
+Atomization must be contextual before it is compact. A referent, assertion scope, event phase, or state interpretation may be established outside the sentence that contains it. Extract the target meaning with its evidence and dependencies, keeping supplied context distinct from the assertion itself. For a selective operation establish the question and target meanings, distinguish target claims from semantic support and required technical dependencies, and preserve any inseparable expression whole. A context reference is not a license to add every nearby statement to the target, transfer modality through a shared object, or infer a causal connection. Excluded knowledge does not become false, absent or unknown. Preserve unresolved readings if the context does not settle them. Different language forms may express the same semantic content.
 
 Related work includes [Claimify](https://aclanthology.org/2025.acl-long.348/) and [DnDScore](https://aclanthology.org/2025.emnlp-main.1205/) on extraction and context, [MinIE](https://aclanthology.org/D17-1278/) on compact annotated extractions, [UMR](https://aclanthology.org/2024.lrec-main.229/) on document-level semantics, and [DisSim](https://aclanthology.org/W19-8662/) on linked context. These motivate controlled comparisons; they are not evidence of Noopedia's implementation.
 
@@ -185,9 +259,36 @@ An output template may use entity-template questions to assess coverage. A missi
 
 A request identifies the topic, intended audience, relevant time frame, perspective, evidence threshold, and desired representation. The system selects eligible, evidence-linked knowledge across sources and retains the reasons for selecting, withholding, or omitting material. **Priority in an output is not epistemic confidence; frequency of repetition is not independent corroboration.**
 
-### 7.2. Form context-dependent molecules
+<a id="72-form-context-dependent-molecules"></a>
 
-Select the roles needed to answer the question, not every nearby mention. Keep jointly required arguments together, along with their scope and evidence. A source comparison can be a semantic whole; placing that comparison beside a different finding is a presentation choice. A reusable molecule can be computed as a view; it need not be a permanent knowledge object. Distinguish purpose-dependent inclusion from strong evidence and from independent corroboration.
+### 7.2. Resolve semantic context and use optional molecules
+
+Select the roles needed to answer the question, not every nearby mention. Keep jointly required arguments together, along with their scope and evidence. A source comparison can be a semantic whole; placing that comparison beside a different finding is a presentation choice. An [intrinsic molecule](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md#intrinsic-organization-and-task-relative-composition) can be computed from exact knowledge links before a question is asked; it need not be a permanent object. A question selects whole or partial structures and may use additional full-graph knowledge. This task view does not change membership, merge observations, overwrite the source or turn repeated attestations into independent observations.
+
+Intrinsic organization is an emergent possibility, not a required stage of knowledge reconstruction. A complete direct atom/graph selection can be sufficient. Do not withhold otherwise available knowledge, force a main atom or materialize groups just to obtain a molecular representation. A molecule-specific study may require its own eligible examples; ordinary source-free reconstruction does not.
+
+<!-- BEGIN WORKSPACE-ONLY NOTES -->
+<details>
+<summary>Workspace-only cross-source lineage and readout notes (omit from public edition)</summary>
+
+**Research boundary (non-normative).** Reuse the CR‑02/08 evidence (internal) when a future cross-source task joins on an exported participant role: preserve the joint binding, evidence and assertion status, and require an identity license in the relevant scope. Track the declared query population apart from retrieved evidence and determined answers. The later lab diagnostic (internal) was reported after the freeze: disappearance from evidence enumeration is not an inferred negation or a returned `UNKNOWN`. Neither it nor the lab join establishes cross-source synthesis or changes the TS001 protocol.
+
+Exact references and eligible links may organize knowledge about an event, mechanism, period, explanation, argument or disagreement before any task. A single atom can be in overlapping intrinsic structures. A task may use their content for introductory context, explanation or a caveat, supplementing it from the full graph. Weight is a property of that selection, not the sum of an intrinsic structure's atom scores. Neither structure nor task view is a mandatory new permanent object.
+
+**Cross-source transfer limit (non-normative).** The CR‑05/06 closeout (internal) supports distinguishing an explicit source relation from the same answer derived from bound coordinates. The reported R11 guard is for an incompatible relation and coordinates within one source scope. It cannot be used to erase separately grounded disagreements across sources. A future synthesis must distinguish repeated from complementary assertions, keep each attestation's scope and evidence, and not infer independence from source count or identity of referents. These are questions for readiness assessment, not measured cross-source transfer. TS001 remains `PLANNED / NOT_RUN`.
+
+The separate AM002 cross-source preparation (internal) read four individual attestations from three versioned synthetic sources, preserving the exact reprint path and complementary content. Its lab operation derived incompatibility only for matching identity, measure and scope; still expose both reports, attach each basis and keep dependent/unknown origins distinct. No composer, actual perspectives, truth arbitration or TS001 run was involved.
+
+The real-dossier reconciliation (internal) uses three exact versions and differently segmented fixed readings (10 draft obligations and 32 units). Source coverage is not their count difference: separate newly warranted clauses (e.g. the Thomas refinements as cited) from split/grouped clauses and context. A task view must retain scope, attributed estimate-vs-state relation and exact separate grounds before any prose. This reconciliation did not itself run an assembly. In [separate RC1](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc1), a typed manual lowering survived S1/F1; the INT‑04 candidate preserved 65 citations but not time targets, holders, relation endpoints or provenance in its standalone blocks. A scoped LAB readout reached nine grounded obligations, without gold input or narrative generation. Citation-address correctness is not sufficient for a consumer to preserve joint semantic roles; as-cited Thomas estimates are not original Thomas evidence.
+
+**Prose transfer precedent, RC2.** Quote-free LAB consumer profile (internal) retains separate SPP, support records, SAS anchors, relation ends, scopes and origin on the exact readback. Both direct Sol articles use the same question and task; B sees no accepted answer, source paragraphs or RC1 readout. P1 checks the source windows and fixed obligations. P2 checks B's exact package and can disagree about a material omission: a field present in the package is still omissible in generation. Reconstructing from manually bound knowledge is not testing automated atomization or planning. [Results and costs](RESEARCH_TESTS_AND_RESULTS.md#real-cross-source-composition-rc2).
+
+**What actually survived prose.** [RC2 external reconciliation](RESEARCH_TESTS_AND_RESULTS.md#rc2-final-rc3-offline) localizes missing Daly attribution, named Naidu/Thomas method links and D03-specific observation context in realization, not transport. Conversely a source-stated purpose missing in the manual lowering returns in the article; the mechanism is unknown. Source warrant and packet-to-answer fidelity must be read separately. A goal names intended change, not achieved outcome: verify holder, action, target and attribution before any general representation change.
+
+**Materialized consumer views.** RC3 separates authoritative B, a reconstructible audit view, visible semantic bindings, program-resolved source handles, and exact expressions inserted only when permitted. The named and tabular projections keep semantics available without audit; the full hashes and coordinates are not required in prompt text. An exact citation or inverse cannot certify LLM interpretation of a local dictionary. The model stage is not run.
+
+</details>
+<!-- END WORKSPACE-ONLY NOTES -->
 
 ### 7.3. Plan explanatory order where useful
 
@@ -198,11 +299,10 @@ Source identities, exact versions, permitted evidence
                    ↓
 SAS → CIN → SPP, qualifiers and provenance
                    ↓
-Question / audience / output profile / template
-                   ↓
-Eligible knowledge selection + coverage obligations + gap checks
-                   ↓
-Molecule formation + dependency-aware relevance and ordering
+Versioned atomic knowledge ↔ human/AI inspection and correction
+                   |---- optional intrinsic grouping from exact links --|
+                   |---- direct graph access --------------------------+--> selection for question / audience / template
+                                                                             with closure, coverage and gap checks
                    ↓
 Structured presentation plan (sections, blocks, claim obligations)
                    ↓
@@ -215,7 +315,7 @@ This is a conceptual order of responsibilities, not a mandatory sequence of serv
 
 ### 7.4. Produce new language without producing new unsupported facts
 
-A language model or human writer may transform a plan into coherent prose, add transitions, explain why a section matters, or vary the level of detail. Such writing is allowed only insofar as it does **not** silently introduce:
+A language model or human writer may transform a plan into coherent prose, add transitions, explain why a section matters, or vary the level of detail. Strict reconstruction derives claims only from the authorized knowledge view, with supporting context used for the selected target. It can proceed directly without materializing a molecule; atomizer and reader choices are independent of the conceptual model. Compare the intended selection, the complete task actually supplied, and the resulting prose. Such writing is allowed only insofar as it does **not** silently introduce:
 
 - invented names, dates, events, causal links, motivations, estimates, or conclusions;
 - unwarranted certainty, altered referents, removed conditions, or lost negation;
@@ -249,7 +349,7 @@ The example demonstrates **presentation flexibility**, not a license to embellis
 
 ### 9.1. Descriptive and encyclopedic writing
 
-Descriptions often benefit from reusable section functions: identification, characteristics, parts, history, relationships, significance, disputes, and unanswered questions. These are template options, not a universal checklist. Output requirements must adapt to the evidence, object class, and audience. Where relevant, encyclopedia articles should include **the changing human understanding of the subject**, not merely its physical chronology or Noopedia's edit history.
+Encyclopedic writing (for example a Wikipedia article) is a structured description of knowledge, not a literary reconstruction target. Source sections can help disambiguate context; output sections organize recovered knowledge rather than reproduce the source structure. Descriptions often benefit from reusable section functions: identification, characteristics, parts, history, relationships, significance, disputes, and unanswered questions. These are template options, not a universal checklist. Output requirements must adapt to the evidence, object class, and audience. Where relevant, encyclopedia articles should include **the changing human understanding of the subject**, not merely its physical chronology or Noopedia's edit history.
 
 ### 9.2. Scientific and technical writing
 
@@ -263,9 +363,9 @@ The **history of understanding** is another distinct axis: how human views emerg
 
 ### 9.4. Literature, memoirs, interviews, and expressive works
 
-Atoms may describe characters, events, narrative claims, recurring motifs, locations, or relationships. They can support a synopsis, a chronology, a character study, or a comparison between interpretations. They do **not** reproduce the original literary experience, voice, suspense, humor, rhythm, or exact narration. Even a detailed plot outline is not a substitute for the book.
+These genres are possible sources of knowledge, not targets for converting literary expression into an atomic representation. Extract supported knowledge when present: a diary may document an event or date; an interview may establish an attributed observation; a work may support bibliographic or literary-historical knowledge. Read across passages to resolve context and temporal cues. Do not create atoms for plot narration, character speech, motifs, poetic expression or narrative transitions merely to preserve a work's semantic or artistic content. A description of a fictional work or its world is eligible when it is itself the intended knowledge about that work, with that scope explicit; it is not a claim about reality.
 
-Narration can be unreliable; dialogue may carry a character's belief rather than an authorial assertion; memoir and testimony may require explicit attribution. A translation is a separately identifiable expression, not proof that a quoted phrase occurs verbatim in every edition. If an exact passage matters, refer to or show the authorized original rather than generating a near-copy.
+Narration can be unreliable; dialogue may carry a speaker's belief rather than an authorial assertion; memoir and testimony may require explicit attribution. A translation is a separately identifiable expression, not proof that a quoted phrase occurs verbatim in every edition. Literary analysis or reconstruction of a work's artistic experience is not a primary Noopedia atomization objective. If an exact passage matters, refer to or show the authorized original rather than generating a near-copy.
 
 ### 9.5. Nontextual and mixed sources
 
@@ -334,32 +434,37 @@ Noopedia should test more than whether generated text reads naturally. Different
 
 | Dimension | What must be tested |
 | --- | --- |
-| **Extraction coverage** | Did the system capture the relevant supported content without ignoring secondary subjects, relations, modality, or discourse context? |
+| **Extraction coverage** | Did the system capture the relevant supported knowledge, including secondary subjects, relations, modality and context that establish or qualify it? Non-knowledge expression is not a required atom; distinguish justified non-extraction, missed knowledge and unsupported or redundant atoms. |
+| **Compactness** | At comparable grounded knowledge coverage, what are source size, semantic payload size, total stored size and actual composer input bytes/tokens? Are repeated wording, identifiers, metadata and intermediate views necessary? |
+| **Expressive completeness and correctability** | Can a faithful construction express the intended knowledge, and can a local correction or addition survive actual storage and readback without damaging unrelated valid knowledge? Separate AUTO, authored and edited evidence. |
+| **Representation-to-reader conservation** | Are the correctly encoded meanings, qualifications and dependencies available to the actual composer before selection and realization? |
 | **Semantic fidelity** | Were referents, attribution, negation, time, conditions, operator scope, and limitations preserved? |
 | **Evidence and citation integrity** | Can every material claim trace to the actual inspected source/version/passage? Are unavailable originals clearly flagged? |
 | **Epistemic restraint** | Were unsupported conclusions, circular corroboration, modality inflation, and false consensus avoided? |
-| **Molecular grouping** | Are explanatory groups coherent, useful, and faithful to relationships in the evidence? |
+| **Optional molecular grouping** | Where used, does grouping add measurable semantic or practical value over direct access to the same knowledge? No formation count or membership requirement substitutes for conservation. |
 | **Template sensitivity** | Do different tasks and audiences produce genuinely different useful compositions from substantially shared knowledge? |
 | **Coverage and diversity** | Are critical topics, contrary views, edge cases, and scoped gaps visible where required? |
 | **Narrative coherence** | Are sections, prerequisites, transitions, chronology, and causal explanations understandable without fabricating relationships? |
 | **Original-expression boundaries** | Does the output avoid passing off generated prose as a source quote and respect source-expression reuse limits? |
 | **Reproducibility and updates** | Can a selected output be traced to its inputs and recalculated when relevant sources or policies change? |
 
-Useful experiments include: (a) two output templates over one frozen source cohort; (b) two different genres with comparable epistemic checks; (c) changing one source and measuring affected outputs; (d) a citation to an unavailable primary source; (e) a source with essential argumentative dependencies; (f) an expressive work where a factual synopsis must be distinguished from the original text; and (g) an adversarial example in which two paraphrases of one source are falsely presented as independent confirmation.
+Useful experiments include: (a) two output templates over one frozen source cohort; (b) two different genres with comparable epistemic checks; (c) changing one source and measuring affected outputs; (d) a citation to an unavailable primary source; (e) a source with essential argumentative dependencies; (f) a short contextual example where an apparently non-informative phrase helps establish a knowledge unit, together with a source that legitimately yields no atoms; and (g) an adversarial example in which two paraphrases of one source are falsely presented as independent confirmation.
 
-A good baseline is a **source-reviewed reference set**, with explicit intended claims and material omissions. The first model's output must not become the reference truth simply because it is the first output. Independent checks can identify some errors, but agreement between models alone is not proof of fidelity or truth.
+A good baseline is a **source-reviewed reference set of knowledge obligations**, with explicit intended claims, their contextual evidence and material omissions. Do not count linguistic meaning alone as an obligation or duplicate a unit simply because it is restated. Existing frozen semantic-obligation denominators remain historical and must not be silently regraded. The first model's output must not become the reference truth simply because it is the first output. Independent checks can identify some errors, but agreement between models alone is not proof of fidelity or truth.
+
+For the present DEV research stage, qualified AI agents may act as authors, editors, composers and separately scoped semantic reviewers, with deterministic checks for mechanically decidable properties. No new human-reading prerequisite is imposed on such research. Actual contributor usability, independent human validation, existing formal validation requirements and publication review remain separate questions for later work.
 
 ## 14. Open research questions
 
 The following questions intentionally remain open:
 
-1. **What is the smallest meaningfully reusable unit?** When do relations, qualifiers, discourse structure, or source-level annotation carry information that a simple atom misses?
+1. **What is the smallest semantically sufficient reusable unit of knowledge?** Which relations, qualifiers or contextual evidence are indispensable, and which belong only to the source or supporting infrastructure?
 2. **How can narrative and argument dependencies be represented with minimal machinery?** Which are already expressible by existing SAS/CIN/SPP, source anchors, and relations?
 3. **How should a system detect coverage gaps?** Which questions follow from entity types or explanations without being mistaken for stored facts or global ignorance?
-4. **How can molecule formation be evaluated?** Can topic-specific relevance, explanatory importance, and coherence be measured independently of factual correctness?
+4. **How can formation and task use be evaluated separately?** Check eligible links and dependency closure for intrinsic structures, then assess selection relevance, explanatory importance and coherence separately from factual correctness.
 5. **What is the right degree of templating?** How can templates provide structure without making every article formulaic or forcing unsupported sections?
 6. **How can prose generation remain source-faithful?** What pre-generation plans and post-generation checks reduce invented transitions and causal stories?
-7. **How should authorial order be respected?** What is lost when a literary or scientific argument is represented as a flat set of claims?
+7. **How should knowledge-bearing dependencies be preserved?** What scientific, historical or technical knowledge would be lost if a context-dependent explanation were flattened into separate claims? Original artistic order remains in the source.
 8. **What level of source access is enough for verification?** How should unavailable editions, changed pages, citations to uninspected originals, and rights-restricted evidence be handled?
 9. **How should multiple languages interact?** How can cross-language semantic identity be tested without suppressing untranslatable concepts and edition-specific differences?
 10. **How should updates propagate?** Can relevance discovery and selective recompilation catch newly important material, not only invalidate already known dependencies?
@@ -375,8 +480,8 @@ This document extends the interpretation of Noopedia's existing disassembly/asse
 A sensible research progression is:
 
 1. Inventory the ordering and source-link information already retained by the current source registry, SAS/CIN/SPP, citation graph, and compiler planning flow.
-2. Construct a small, rights-cleared corpus spanning ordinary descriptions, argument-heavy texts, and expressive material; define source-reviewed reference cases and adversarial controls.
-3. Produce two or more substantially different output plans from the same validated knowledge set, without re-extracting it for each output.
+2. Construct a small, rights-cleared corpus spanning concise encyclopedic, scientific and technical knowledge descriptions, plus bounded contextual and no-knowledge controls; define source-reviewed knowledge reference cases and adversarial controls.
+3. Exercise faithful authored or local corrected versions as well as the unchanged automatic representation; test actual readback. Produce two or more substantially different output plans from the same eligible knowledge version, without re-extracting or editing it for each output.
 4. Inspect source-to-clause traceability, meaningful dependency preservation, coverage, and language quality; quantify misleading omissions and unsupported transitions.
 5. Test how a changed or newly added source affects selection, molecule formation, ordering, and older outputs.
 6. Consider new technical mechanisms only for failures the existing architecture cannot address economically and safely.
@@ -406,15 +511,19 @@ The ten registered subtests are `TS001.01` (corpus/input integrity), `TS001.02` 
 
 **Research boundary:** These are intended principles and evaluation directions, not a claim of implemented lossless atomization, complete source archiving, universally verified claims, or production-ready narrative generation.
 
+
 ## The knowledge unit and source structure (S02)
 
 **The unit of atomization is a unit of knowledge precisely defined by the source, not a sentence or an arbitrary text fragment.** Knowledge need not inherit the grammatical structure, sentence boundaries or exposition order of the original. One sentence may contain multiple semantic units; one unit may require context and evidence from several sentences, a table or a definition. Keep its source-grounded meaning, necessary operands, conditions, attribution, temporal binding and exact evidence traceable independently of the chosen presentation. Source-defined does not mean universally verified or necessarily unambiguous: where the source does not settle a reading, preserve or hold that uncertainty. Retain original sequence and its meaning-bearing effects as source information, but do not make that sequence an intrinsic order of the knowledge corpus. This clarifies §§4–5, without changing the existing atom model.
 
+
 ## Research note — contextual atomization (S04, proposal only)
 A processing block is not a knowledge unit. Investigate minimal sufficient context by resolving dependencies to earlier/later statements, definitions, table headers and attribution, rather than imposing a universal sentence window. The assertion and its disambiguating spans retain different roles; question framing is not evidence. Preserve source-defined meaning with inline qualifiers or mandatory resolvable references; do not discard unambiguous content merely because another component is unresolved. This is a proposed method, not a change to the extraction or storage contract.
 
+
 ## S08 research synthesis — source-defined units and faithful composition (non-normative)
 Text boundaries do not determine the boundaries of knowledge, but all source-defined semantic obligations must remain supported and interpretable. Claimify context and coverage, MinIE annotations, UMR scope, and [MATRES](https://aclanthology.org/P18-1122/) ordering motivate distinguishing the processing window, the knowledge unit, its evidence span, and its required context. Concision must not delete meaning or promote an embedded clause into an assertion. Preserve unresolved alternatives; do not assume missing time or author content. Matching final strings does not establish faithful internal representation.
+
 
 ## Real-text evidence: compilation and realization are different tests
 

@@ -1,8 +1,10 @@
 # Noopedia — Technical Foundations
 
+**Project direction and bounded implementation evidence — 9 December 2026.** [Atomic identity, classification and the input boundary](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) supersede any interpretation of object BLOB properties or lookup dictionaries as independent knowledge storage. The existing five forms carry names, classes, definitions and measured quantities. The ten templates and fourteen layers retain their conceptual roles in human inquiry and organization of knowledge. Templates/types additionally govern editor and display views; indexes, access controls, technical history, receipts and evidence custody implement those roles without constituting competing knowledge stores. [Layer framework](reference/NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md). [Isolated Python/SQLite prototype and resolver evidence](research/atomic-input-and-unit-objects-review-2026-12-09.md) do not establish native integration. Reuse existing exact numeric functions and deterministic validation; save invalid candidates outside admitted atoms and do not infer semantic truth from a pass.
+
 The technical work explores possible mechanisms for a wider philosophical aim: making the accumulated knowledge of humanity more interconnected, revisable, inspectable, and useful for further inquiry. This document describes **research and design foundations**, not a declaration that a complete end-to-end system is operating.
 
-**Storage proposal:** An object would hold a compressed JSON BLOB containing its properties and local atoms. Atoms would be addressed by `(object_id, local_atom_id)`, not by standalone SQL rows. An explicit link between two atoms would record reciprocal typed references (for example `CAUSE_TO` / `CAUSED_BY`), with history-backed integrity checks and reconciliation. These are design constraints, not confirmation of a running protocol.
+**Storage proposal:** An object would hold a compressed JSON BLOB containing its local atoms (including knowledge of its properties) and technical data. Atoms would be addressed by `(object_id, local_atom_id)`, not by standalone SQL rows. An explicit link between two atoms would record reciprocal typed references (for example `CAUSE_TO` / `CAUSED_BY`), with history-backed integrity checks and reconciliation. These are design constraints, not confirmation of a running protocol.
 
 ## Sources, interpretations, and propositions
 
@@ -23,16 +25,21 @@ The [initial atom model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) consolidates s
 ```text
 Permitted sources + evidence
           ↓
+Automatic converter or authored contribution
+          ↓
 Source assertions and contextual interpretation
           ↓
 Candidate atomic knowledge + provenance
           ↓
 Independent checks / review / controlled admission
           ↓
-Interconnected knowledge and revision history
-          ↓
-Contextual selection + molecular grouping
-          ↓
+Interconnected, versioned atomic knowledge
+          ↕  human/AI inspection, correction and supplementation
+          |---- optional intrinsic organization (no task) ----|
+          |---- direct atom/graph access ----------------------+
+                                                               ↓
+                                           Contextual template selection
+                                                               ↓
 Articles · MPOV · Noo-View · Noo Atlas · other presentations
           ↖  Questions, criticism, corrections, new research
 ```
@@ -43,7 +50,9 @@ Each stage is conceptual. A historical experiment or accepted local component do
 
 Atomization aims to preserve reusable units of meaning without erasing the original source wording or its semantic conditions. These units should be useful across many topics and presentations, not extracted solely to reproduce the section structure of one article.
 
-**Molecules** are task-dependent compositions of related atoms. Their grouping, selection, and priority depend on the research or presentation goal; there is no required permanent global rank for each atom. Both the inclusion and exclusion of important material should be explainable. See [Semantic and Epistemic Principles](SEMANTIC_AND_EPISTEMIC_PRINCIPLES.md) and [Template-Driven Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md). The proposed molecule layer is a derived, purpose-specific organization of existing knowledge, not a separately admitted fact store.
+Automatic conversion quality and knowledge-model adequacy are independent engineering and scientific concerns. The converter should preserve as much supported content as possible and expose uncertain or unrepresented candidates for correction. The structure must support deliberate, local, versioned authoring and editing of meaning, then preserve its roles, operators, evidence and dependencies through actual storage and readback. A correctly entered atom should be usable by any suitable template independently of its entry route. Do not make the limits of an extraction prompt, entity template or normalization adapter the expressive limits of the model. This is a design target; present components have not established universal expressibility or human editing usability.
+
+**Intrinsic molecules** are potentially overlapping structures derived from exact atom-internal references, bindings and eligible typed links. They do not depend on a question or template and are not a separate fact store. Task-relative selection uses atoms and exact constituent uses directly, optionally with molecular structures. The absence of a molecule does not block the ordinary composition route. Selection and priority depend on the task; explain inclusion and exclusion without assigning a permanent global rank to each atom. See the [composition model](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md#intrinsic-organization-and-task-relative-composition) and [template-driven assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md).
 
 **Design-evaluation criterion (ASTRA-R2):** verify that the actually exposed decomposition determines the required typed answers under declared contexts and updates. Preserve joint bindings, not just individual values; a resolvable pointer or valid record is not a semantic oracle. A direct typed query may produce the same task-specific composition as a snapshot or recipe. Retain the query/policy/data slice for historical reproduction and track selection-predicate dependencies for live invalidation. The [R2 review](research/astra-r2-review.md) supports these scoped safeguards, not new runtime fields.
 

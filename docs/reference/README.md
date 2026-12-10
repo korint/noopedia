@@ -1,6 +1,10 @@
 # Original Technical and Policy References
 
-For current terms, use the [Research Glossary](GLOSSARY.md). These historical references explain earlier proposals. They are not current policies, schemas, or production instructions.
+**Navigation:** Start with the [main thematic guide](../README.md). This index explains earlier specifications and points to updated sections; the date and scope of each section determine its authority.
+
+**Current precedence (9 December 2026):** [atomic classification and names](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification), [template/type profiles](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles) and [atomic layer interpretation](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md) supersede legacy template-specific storage, mandatory field allowlists and immutable classification where they conflict. The historical specifications remain available as records of earlier design and experiments.
+
+For current terms, use the [Research Glossary](GLOSSARY.md) and the [knowledge-first principle](../PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text). Earlier proposals concerning text, fiction, or universal semantic modeling do not expand the current atomization target beyond knowledge. These historical references explain earlier proposals. They are not current policies, schemas, or production instructions.
 
 This directory preserves original project specifications and conceptual contracts from the project archive. They document earlier designs and do not establish what is implemented or approved today.
 
@@ -14,6 +18,8 @@ Important reading cautions:
 - Historical references sometimes identify evidence that was not published. Use the [file index](../FILE_INDEX.md) and [source file map](../SOURCE_FILE_MAP.csv) for the documentation selection.
 
 ## Historical reading paths
+
+- [Article → atomic knowledge → article](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md) — English edition, retaining the existing public URL.
 
 - Architecture: [core architecture](NOOPEDIA_2_CORE_ARCHITECTURE_BRIEF_UPDATED.md), [layer model](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md), [project goal and knowledge flow](PROJECT_GOAL_AND_UNIFIED_KNOWLEDGE_FLOW.md).
 - Processing: [content pipeline](NOOPEDIA_2_CONTENT_PIPELINE_V2_1_UPDATED.md), [prompt flow](NOOPEDIA_2_PROMPT_FLOW_SCHEMES_V2_1_UPDATED.md), [entity template system](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md), [article–knowledge workflow](ARTICLE_FACT_ARTICLE_WORKFLOW_RU.md), [source registry and citation graph](ATOMIC_KNOWLEDGE_SOURCE_REGISTRY_AND_CITATION_GRAPH.md).
