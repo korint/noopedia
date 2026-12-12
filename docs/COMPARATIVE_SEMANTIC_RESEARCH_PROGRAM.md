@@ -2,7 +2,7 @@
 
 Historical mandates, work plans and acceptance records cited by study ID belong to the research archive. Their conclusions apply to the comparisons actually performed. [Evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
 
-The research program compares ways to preserve knowledge through extraction, atomic representation, accumulation, retrieval and reconstruction. A comparison should locate the first stage at which a required distinction disappears. The [R2 working specification](ATOM_SPECIFICATION.md) describes the current examples. [R2 EXP-01–20](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) and the earlier AM002 studies have separate identifiers, protocols and results.
+The research program compares ways to preserve knowledge through extraction, atomic representation, accumulation, retrieval and reconstruction. A comparison should locate the first stage at which a required distinction disappears. The [R2 working specification](ATOM_SPECIFICATION.md) describes the current examples. [R2 EXP-01–08](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) and the earlier AM002 studies have separate identifiers, protocols and results.
 
 **Small-study priorities, 9 December 2026.** The [fundamental review, input prototype and unit studies](research/atomic-input-and-unit-objects-review-2026-12-09.md) motivate tests of semantic boundaries, compact forms, input validation, component retrieval after revision, independent extraction across languages, classification, naming and typed references. Retaining raw content does not show that it was atomized. Structural admission does not establish documentary support. A reader may infer a missing binding from background knowledge.
 

@@ -1,6 +1,6 @@
 # Noopedia — Project Status
 
-The study identifiers below refer to dated experiments. The R2 replay package is public; most historical run ledgers and review receipts are not distributed. [Evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
+The study identifiers below refer to dated experiments. The [research register](RESEARCH_TESTS_AND_RESULTS.md) reports findings separately from the availability of the underlying records. [Evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
 
 **12 December 2026 · Research and prototypes.** Noopedia studies whether knowledge extracted from documentary sources can be accumulated, retrieved and reconstructed for different questions without losing its scope or evidence. Experiments cover parts of this cycle and several controlled end-to-end cases. The integrated design has not been validated for production. AM001 remains frozen, AM002 is open and [TS001](#ts001-cross-source-knowledge-to-narrative-assembly) has not run.
 
@@ -10,8 +10,8 @@ The study identifiers below refer to dated experiments. The R2 replay package is
 |---|---|---|
 | Can models reconstruct knowledge from atoms? | [AUTO-RECON-01, ARD-33](RESEARCH_TESTS_AND_RESULTS.md#auto-recon-01--r6-review-and-rc1-finalization) received scoped acceptance on 10 December. In a separate [Norven exercise](RESEARCH_TESTS_AND_RESULTS.md#atom-language-review), four R3 writers and four cross-model readers completed the task on one source using the older grammar. | RC1 is accepted for supervised experiments only. Autonomous encyclopedia generation and unattended interchange between models remain on hold. |
 | Which syntax applies? | The [working specification](ATOM_SPECIFICATION.md) uses five expression forms. One atom can contain several addressable observations. Contextual objects can have their own atoms; molecules are optional. | Named scalar constructors, `exactness` and the `atom` reference to a whole root at a pinned revision are proposals. The examples do not replace RC1. |
-| Do readers preserve meaning? | In the [R2 language studies](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), specialist readers recovered the intended answers on 505 prepared inputs in EXP-01–08. In the EXP-09–18 audit, reversing the first eligible root’s polarity left the entire reader output unchanged in 1,237 of 1,507 packets. | Deterministic readers and authored controls test particular distinctions, not model accuracy. The proposed [reader obligations](ATOM_SPECIFICATION.md#reading-contract) change neither prompts nor execution authority. |
-| What can be reproduced? | The [R2 EXP-09–20 package](../research/NOOPEDIA-R2-EXP-09-20/README.md) includes the offline scripts, inputs and recorded results. | Replay compares 15 files byte for byte. It does not rerun EXP-01–08 or independently validate the answer keys. |
+| Do readers preserve meaning? | In [R2 EXP-01–08](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), task-specific readers recovered the selected answers for 505 prepared inputs. | These comparisons test particular distinctions, not general model accuracy. The [proposed reading checks](ATOM_SPECIFICATION.md#reading-contract) change neither prompts nor execution authority. |
+| What can be checked independently? | The [registry tests](FILE_MAP.md#inventory-check) use synthetic fixtures. The [evidence table](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) distinguishes study summaries from original records. | A registry test does not reproduce an experiment. |
 
 ## Classification and scope
 

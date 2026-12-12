@@ -4,7 +4,7 @@ An article can follow a different order from its sources while preserving the re
 
 ## What reached the reader
 
-In the [R2 language studies](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), the cross-reader audit changed one eligible positive root per packet to negative, keeping the evidence fixed. Of 1,507 structurally admissible changes, 1,237 left the entire output unchanged. In a further 20 cases the structured answer changed but the sentence did not. These results identify two distinct losses in deterministic, task-specific readers. They do not estimate the error rate of an automatic writer.
+Compare the reconstructed statement with the evidence for the selected observation. In the [population example](ATOM_WORKED_EXAMPLES.md#population), a reader needs the association between each count and its date. Listing the counts and dates separately would leave that association unspecified.
 
 The [research direction of 9 December 2026](research/atomic-input-and-unit-objects-review-2026-12-09.md) gives priority to encyclopedic and scientific descriptions. A passage may yield no atoms, and extraction need not produce an intermediate paraphrase. Supported local names and classifications remain knowledge even if absent from the object template. Assess reconstruction from admitted atoms and their bindings, including across languages. In measuring coverage of a source version, distinguish extracted content, valid grounded atoms, RAW material and omissions. Neither atom counts nor fractions of text supply a denominator for knowledge coverage.
 

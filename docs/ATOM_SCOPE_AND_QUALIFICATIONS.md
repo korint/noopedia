@@ -20,12 +20,6 @@ Use the same terms when writing and reading. Extend the vocabulary only when an 
 
 This vocabulary draws on the common R3 terms and the later review. The examples introduce additional semantic terms in context. Their use illustrates the open vocabulary without establishing a domain ontology.
 
-### Reviewing proposed terms
-
-Compare the proposed definition, its allowed position, participants and boundary examples with existing meanings. The spelling `stop` has been used both for a visit on an itinerary and for an event of cessation. Give distinct meanings explicit definitions and distinct terms where an exchange would confuse them. A controlled alias can recover a spelling. The inverse alone cannot certify equivalence. In particular `roles.subject` remains mandatory on an ATTRIBUTE. Preserve a revision mapping for any changed record function that participates in references.
-
-When the only difference among counts is the class counted, prefer `count` plus `ctx.counted_entity` where that class would otherwise be absent. A specific established predicate may already convey it. In [R2 EXP-19](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) this convention handled twenty local count predicates while adding 19 bytes per tested packet. The experiment used an explicit equivalence table. A suffix such as `_count` does not authorize an automatic rewrite.
-
 ## 1. What an annotation qualifies
 
 A binding assigns a value to a semantic function in a particular claim. A stance concerns the claim made at that site. A role argument supplies a participant or an operand to another claim. A source attestation grounds the recorded reading. Binding, stance, argument and attestation each have distinct identities.
@@ -73,11 +67,9 @@ A collection that lists alternatives remains a group of bindings. To deny names 
 
 **Scope check.** Wrapping an ATTRIBUTE whose direct value is a collection in a single `NOT` leaves the same ambiguity as a common negative sign. In this profile a repeated-binding ATTRIBUTE occupies a root. For a premise, consequence or logical operand, express the actual proposition, for example two simple ATTRIBUTEs connected by `AND`. A collection as one argument of a review EVENT is different. The proposition concerns that one review and the collection supplies its participants.
 
-### Indirection and unresolved interpretations
+**Proposed scope check.** For a `part` reference, distinguish a selected member from the collection as a whole in the pinned view. If the intended scope remains ambiguous, do not infer it from the reference alone. The [structural probe](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) records unresolved cases.
 
-**Proposed scope check.** When a direct ATTRIBUTE value uses `part`, follow the value links in the pinned view. If the endpoint is a whole collection, apply the same scope test as for a collection written there directly. Hold a grouped negative, modal or logical operand whose intended commitment remains unclear. A reference selecting one member preserves that binding. A group passed as an argument can participate in one review event. An `atom` reference stops at the expression and retains its frame.
-
-A reader may consider two interpretations of one passage. Keep the competing CINs linked to their occurrence. Distinguish editorial uncertainty about a pronoun from a source explicitly claiming that one of two people acted. Only the latter supplies a source-level disjunction. R2 EXP-13 used a local `candidate_reading` convention for one ambiguity per view. This term has no general status in the shared mode vocabulary. With multiple ambiguities, track which readings compete, which are linked and which remain unavailable in the interpretation record. A single retrieved reading cannot establish that alternatives have been excluded.
+Keep alternative interpretations of a passage distinct from alternatives asserted by the source. An editor’s uncertainty about a pronoun does not establish that the source asserted a disjunction.
 
 ## 3. Modality, estimates and unspecified holders
 

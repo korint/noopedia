@@ -1,6 +1,6 @@
 # Worked examples for the atom specification
 
-The commission and scientific examples use the [R2 working grammar](ATOM_SPECIFICATION.md), including the proposed scalar spellings and whole-atom reference. The population case compares a teaching packet with historical R3 outputs. The final case tests an experimental reader. Resolve each handle in its own packet and snapshot: `a1` in another packet need not identify the same assertion.
+The commission and scientific examples use the [R2 working grammar](ATOM_SPECIFICATION.md), including the proposed scalar spellings and whole-atom reference. The population case compares a teaching packet with historical R3 outputs. Resolve each handle in its own packet and snapshot: `a1` in another packet need not identify the same assertion.
 
 <a id="committee"></a>
 
@@ -238,75 +238,3 @@ The six JSON blocks were decoded with duplicate-key rejection and checked offlin
 | Symbol | The π block preserves the Unicode character and its source-specified definition together |
 
 These are checks of illustrative values and exact arithmetic. End-to-end evidence admission, registry resolution and reader quality require separate measurements.
-
-<a id="modal-ownership"></a>
-
-## What did the source deny?
-
-A print archive illustrates how to check the scope of a denial. The following **controlled variants** use the same object bindings. Each belongs to a different authored source. In each source a second sentence also assigns another print to a series. That sentence must survive the change unchanged.
-
-| Content of the first sentence | Required interpretation |
-|---|---|
-| It is possible that Vera owns print P371. | Possible ownership |
-| It is possible that Vera does not own print P371. | Possible non-ownership |
-| It is not possible that Vera owns print P371. | Denial of possible ownership |
-| It is not possible that Vera does not own print P371. | Denial of possible non-ownership |
-
-The two excerpts below are first roots from different packets. The references denote Vera and print P371. The local marker `s1` belongs to the corresponding source version. Here is the second variant in the table, with a sign inside possibility.
-
-```json
-{
-  "id": "a1",
-  "form": "RELATION",
-  "p": "owns",
-  "roles": {
-    "owner": {
-      "ref": "re4ace1dfe147e6"
-    },
-    "property": {
-      "ref": "r3de8ab000c5469"
-    }
-  },
-  "mode": "possible",
-  "polarity": "negative",
-  "e": [
-    {
-      "at": "s1",
-      "text": "It is possible that Vera does not own print P371"
-    }
-  ]
-}
-```
-
-Here is the third variant. The complete possibility is the operand of `NOT`.
-
-```json
-{
-  "id": "a1",
-  "form": "COMPOUND",
-  "op": "NOT",
-  "args": [
-    {
-      "form": "RELATION",
-      "p": "owns",
-      "roles": {
-        "owner": {
-          "ref": "re4ace1dfe147e6"
-        },
-        "property": {
-          "ref": "r3de8ab000c5469"
-        }
-      },
-      "mode": "possible"
-    }
-  ],
-  "e": [
-    {
-      "at": "s1",
-      "text": "It is not possible that Vera owns print P371"
-    }
-  ]
-}
-```
-
-The original experimental reader recorded the inner denial but still generated the positive sentence. After a targeted repair it distinguished all four readings for each of twenty inputs. `results/scope_trial.json` in the [R2 experiment package](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) records the source, packet and output. The result concerns this reader on these inputs; the grammar is unchanged.

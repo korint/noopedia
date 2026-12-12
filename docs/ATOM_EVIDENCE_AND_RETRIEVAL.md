@@ -35,11 +35,7 @@ In a historical view containing both counts, if scope and identity have been che
 
 In a multi-source packet, resolve each local alias to versioned support, including the supported target and interpretation. Reuse the evidence lookup for this mapping. Two interpretations of the same occurrence may need distinct entries even when their document metadata is identical.
 
-### How many independent grounds support a claim?
-
-For each scoped commitment, distinguish deliveries, editions, occurrences and reviewed origins. Follow only documented credit links that preserve the claimed meaning. Start with independently established origins and propagate their identities along valid links until no edition acquires a further origin. Deduplicate origins at each step. On a finite snapshot each edition and origin pair can enter once. Keep the supporting route. A repeated citation or a closed circle adds no independent origin. A cycle can transmit evidence from an external origin. A missing antecedent or a changed number interrupts the route for the affected claim. Preserve the observed report and the unresolved dependence.
-
-On withdrawal re-evaluate reachability from the remaining grounds. Members of a cycle cannot support one another solely by retaining an earlier derived association. Separately assess occurrence, scope, testimony and the underlying fact. In [R2 EXP-17](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) counting versions overstated the stipulated independent grounds in 27 of 30 networks. Real independence needs review.
+In this example, the bulletin and register are two documents but the bulletin cites the register for the figure. The citations establish where the figure appears, not that anyone measured it twice. See [source independence](research/source-independence.md).
 
 ## 2. Validation, recovery and admission
 
@@ -70,11 +66,7 @@ For a series with 1,000 supported readings, an unresolved citation on a proposed
 
 A predecessor root without `e` may rely on valid coverage at every relevant value under its profile. A failed addition acquires no support by virtue of being attached to a previously supported root. On singleton growth, leave old binding-specific support with its historical member. Broader support requires positive warrant for every newly covered member.
 
-### Correction and related claims
-
-Recheck every material dependent use, including a reference to a review of a pair and an objection to that review. Distinguish current eligibility of the inputs from the historical fact that a review was issued. A historical question can still need that review and the old values. An answer restricted to currently supported inputs may need to withhold it. A new measurement cannot silently replace a target in the old decision. Record what was withheld and why. A second eligible witness can preserve one reading without restoring the warrant for every dependent assertion.
-
-Check the same scoped assertions and support after reorderings of an equivalent input set. Keep actual world times, issue order, supersession, retractions and interpretation history fixed. Processing order supplies no additional truth criterion. An exact replay of the same occurrence and interpretation adds no new evidence.
+A correction changes which readings have current support. It does not change what an earlier reviewer saw. In the [commission example](ATOM_WORKED_EXAMPLES.md#committee), the review still concerns the decision at its original revision.
 
 ## 3. Addressed retrieval
 
@@ -100,10 +92,6 @@ A read is **complete for the question** if it covers the declared search space a
 6. Dispatch using a consumer that understands the chosen view. A selective read must convey the task boundary, revision, exact selected paths, frames, co-target sets and which components serve as context. The reader needs to distinguish an excerpted collection from an original one-member collection. A trusted read envelope or equivalent caller-supplied scope can carry this distinction. Preserve the support trail even for a prose reader authorized to receive only semantic content. Read projections can omit documentary fields only at grammar-defined sites. A semantic record field named `e` stays content.
 
 The prior common prompt accepts a projection of complete roots. Use that route when appropriate to the consumer and budget. A new component-aware reader can instead receive a question-complete view. A selective projection has no source-admission authority. Feeding a pruned tree to an old reader without scope metadata could turn a single selected reading into a false complete series.
-
-### Answering from an excerpt
-
-A reported transfer on Monday and another on Friday can support an elapsed time when the dates and participants are identified. The pair supplies no cause by sequence alone. If the Monday transfer is missing from the view, withhold the interval. Report an explicit cause of the Friday transfer only if a supported link reaches that particular occurrence. If the view contains one transfer, limit any count to the visible scope until search coverage is established. Likewise, a single candidate interpretation flagged as uncertain can still give an incomplete account of a passage. Keep discovery limits with the answer.
 
 ### Worked reads
 

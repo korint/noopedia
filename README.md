@@ -31,19 +31,13 @@ A [population history](docs/ATOM_WORKED_EXAMPLES.md#population) illustrates a ha
 | What determines an atom's boundary? | [Structural model](docs/KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) and [meaning preservation](docs/research/meaning-preservation.md) |
 | How are values, qualifications and sources written? | [Five forms](docs/ATOM_SPECIFICATION.md) · [value constructors](docs/ATOM_VALUE_CONSTRUCTORS.md) · [scope](docs/ATOM_SCOPE_AND_QUALIFICATIONS.md) · [evidence and retrieval](docs/ATOM_EVIDENCE_AND_RETRIEVAL.md) |
 | Which choices are established or provisional? | [Decision record](docs/DOCUMENTATION_STATUS_AND_DECISIONS.md#atom-specification-review) · [project status](docs/PROJECT_STATUS.md) |
-| What has been measured? | [R2 studies](docs/RESEARCH_TESTS_AND_RESULTS.md#r2-studies) · [AM002 worked example](docs/WORKED_KNOWLEDGE_EXAMPLE.md) · [research notes](docs/research/README.md) |
+| What has been measured? | [R2 EXP-01–08](docs/RESEARCH_TESTS_AND_RESULTS.md#r2-studies) · [AM002 worked example](docs/WORKED_KNOWLEDGE_EXAMPLE.md) · [research notes](docs/research/README.md) |
 
-## Reproduction and limits
+## Research and implementation
 
-The [R2 EXP-09–20 package](research/NOOPEDIA-R2-EXP-09-20/README.md) implements deterministic studies with task-specific readers, controlled mutations and SQLite readback. With Python 3.12 and its standard library, run from the repository root:
+[R2 EXP-01–08](docs/RESEARCH_TESTS_AND_RESULTS.md#r2-studies) compared representations using readers written for specific tasks. The [AM002 investigations](docs/RESEARCH_TESTS_AND_RESULTS.md#am002-exp26-ext) separately compared authored and automatically extracted knowledge. These studies do not establish reliable automatic reconstruction or interchange between arbitrary models.
 
-```sh
-cd research/NOOPEDIA-R2-EXP-09-20
-sha256sum -c SHA256SUMS
-python3 -B -S run.py --verify
-```
-
-The replay compares 15 regenerated result files with the originals. In one polarity test the reader changed its structured answer but produced the same sentence. [Inspect the four readings](docs/ATOM_WORKED_EXAMPLES.md#modal-ownership). Reproducing the result establishes the behavior of that reader on those inputs, not general language-model interoperability. The [earlier AM002 work](docs/RESEARCH_TESTS_AND_RESULTS.md#am002-exp26-ext) separately tested authored and automatic representations. A production encyclopedia with reliable automatic reconstruction remains a research objective.
+The [file map](docs/FILE_MAP.md#inventory-check) explains how to run the registry tests. For the scope of each study and the materials available for inspection, see [evidence availability](docs/RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
 
 <a id="registered-research-direction-ts001"></a>
 

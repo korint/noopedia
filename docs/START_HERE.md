@@ -1,6 +1,6 @@
 # Noopedia in plain language
 
-[Documentation guide](README.md) · [A first atom](ATOM_SPECIFICATION.md) · [Research results](RESEARCH_TESTS_AND_RESULTS.md#r2-studies)
+[Documentation guide](README.md) · [A first atom](ATOM_SPECIFICATION.md) · [R2 EXP-01–08](RESEARCH_TESTS_AND_RESULTS.md#r2-studies)
 
 ## Why organize knowledge differently?
 

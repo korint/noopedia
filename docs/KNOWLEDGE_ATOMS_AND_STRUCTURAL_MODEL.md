@@ -231,11 +231,7 @@ This notation illustrates scoped roles, not a required payload. A later source t
 
 ## 5. Atomization: boundary and stopping rule
 
-### Testing a proposed boundary
-
-Keep the meaning, source and questions fixed and try two groupings. Check whether each preserves the same observations, asserted relationships, disagreements and paths through revisions. Then compare what must travel with the selected observation, what can be reused independently and what an edit obliges the editor to revisit. Start with one meaningful observation when its constituents must stay together. Repeated observations of the same function can share an atom when each keeps its own scope, support and stable address. An independently issued decision deserves its own root even when it concerns those same observations.
-
-In [R2 EXP-10](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), whole-document encoding minimized stored packet size. Separate facts minimized a single-capacity read. Topic grouping minimized selective transfer over the four questions together. Grouping by observation minimized aggregate transfer for readers requiring complete roots. All four carried the answers on the tested reports. Byte counts inform selection and editing policy after semantic adequacy is established.
+Test a proposed grouping against the knowledge it must preserve. In the [population example](ATOM_WORKED_EXAMPLES.md#population), each count must remain addressable with its date, subject and support whether it stands alone or belongs to a series.
 
 ### Applying the stopping rule
 

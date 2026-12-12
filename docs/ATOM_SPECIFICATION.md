@@ -102,13 +102,9 @@ Writers and readers use the same [semantic terms](ATOM_SCOPE_AND_QUALIFICATIONS.
 
 ## 6. Reading and checking a commitment
 
-**Working clarification from [R2 EXP-01–20](RESEARCH_TESTS_AND_RESULTS.md#r2-studies).** These are obligations on a reading or review. They add no fields to an atom.
+**Proposed reading checks.** Compare the answer with the cited observation in the requested revision. Preserve its participants, attribution, conditions and scope. Check which observations the supplied view covers before drawing a conclusion about the whole series. These checks concern interpretation; they add no fields to an atom.
 
-1. Establish the task and revision. Resolve each relevant object, expression, component and qualification with its actual function, roles, membership and scope. Check identifiers before display. If two people share a name, preserve their supported distinguishing context or say that the labels alone cannot distinguish them.
-2. Recover the complete binding. Read enclosing conditions, stance, logical parents, asserted order and material co-targets. Follow a value reference to its selected endpoint before deciding whether collection restrictions apply. Never transfer a sibling’s conditions or a referenced claim’s truth to the caller.
-3. Check what the selected reader can express. When a material combination falls outside its tested scope, provide a more capable reading or withhold the affected answer with a reason. Keep the candidate and original evidence. Silence about a sign, role or condition can invert a valid assertion.
-4. Distinguish what the source states, what follows under an identified rule, what is unresolved and what a supported counterexample contradicts. A missing match licenses no negative claim. A count over an excerpt needs an explicit coverage limit. Keep the derivation and the evidence for its premises available separately.
-5. Check the final text or other output against the recovered commitments. For an edited assertion test the intended change and everything meant to remain fixed. A system can recognize an inner denial in its data and still print a positive sentence. [Four controlled readings](ATOM_WORKED_EXAMPLES.md#modal-ownership)
+For example, the [population packet](ATOM_WORKED_EXAMPLES.md#population) associates each count with a year. A sentence that assigns the right count to the wrong year misrepresents the observation even when both numbers occur in the packet.
 
 Coverage, implementation capability, editorial grouping of possible interpretations and test outcomes stay outside the atom. The [support and retrieval contract](ATOM_EVIDENCE_AND_RETRIEVAL.md) describes the scope of a selective answer.
 

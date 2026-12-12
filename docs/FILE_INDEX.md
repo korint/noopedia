@@ -2,11 +2,11 @@
 
 For current examples, use the [R2 specification](ATOM_SPECIFICATION.md), [constructors](ATOM_VALUE_CONSTRUCTORS.md), [scope rules](ATOM_SCOPE_AND_QUALIFICATIONS.md) and [evidence rules](ATOM_EVIDENCE_AND_RETRIEVAL.md). See the [decision record](DOCUMENTATION_STATUS_AND_DECISIONS.md#atom-specification-review) for provisional choices.
 
-[Reproduce R2 EXP-09–20](FILE_MAP.md) · [Study results](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) · [Architecture diagrams](FILE_MAP.md#architecture-diagrams) · [Research notes](research/README.md)
+[Registry tests](FILE_MAP.md#inventory-check) · [R2 EXP-01–08](RESEARCH_TESTS_AND_RESULTS.md#r2-studies) · [Architecture diagrams](FILE_MAP.md#architecture-diagrams) · [Research notes](research/README.md)
 
 [Knowledge atoms and the city population example](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#worked-conceptual-example-city-population) · [Open object types and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) · [Atomic input and unit objects](research/atomic-input-and-unit-objects-review-2026-12-09.md) · [AUTO-RECON-01 accepted scope](RESEARCH_TESTS_AND_RESULTS.md#auto-recon-01--r6-review-and-rc1-finalization).
 
-**Core reading path:** [plain-language guide](START_HERE.md) → [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) → [Census source-to-article example](WORKED_KNOWLEDGE_EXAMPLE.md) → [architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#architecture-research-boundaries) → [research results](RESEARCH_TESTS_AND_RESULTS.md#am002-exp24-exp28). The earlier AM002 materials have different [availability limits](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) from the R2 language package.
+**Core reading path:** [plain-language guide](START_HERE.md) → [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md) → [Census source-to-article example](WORKED_KNOWLEDGE_EXAMPLE.md) → [architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#architecture-research-boundaries) → [research results](RESEARCH_TESTS_AND_RESULTS.md#am002-exp24-exp28). See [evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) for the scope of the historical records.
 
 | Subject | Maintained documents |
 | --- | --- |

@@ -1,10 +1,8 @@
 # Noopedia — Research Notes
 
-The [R2 language studies](../RESEARCH_TESTS_AND_RESULTS.md#r2-studies) test whether readers recover meaning from structured knowledge. Their numbers are independent of AM002 and the earlier ASTRA-R2 review. For EXP-09–20, use the [original research package](../../research/NOOPEDIA-R2-EXP-09-20/README.md), [file map and replay instructions](../FILE_MAP.md) and [casebook](../../research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_CASEBOOK.html).
+[R2 EXP-01–08](../RESEARCH_TESTS_AND_RESULTS.md#r2-studies) compared how task-specific readers interpreted different representations. These identifiers are separate from AM002 and the earlier ASTRA-R2 review. The [working specification](../ATOM_SPECIFICATION.md) defines the notation used in current examples.
 
-**Sources.** EXP-09 reuses 46 normalized measurements from 20 [selections with source URLs and locators](../../research/NOOPEDIA-R2-EXP-09-20/exp09_inputs.json): US Census Bureau QuickFacts, NASA Science, USGS, ESA, the Metropolitan Museum of Art, WMO, the UK Met Office and BIPM. These are experimental inputs, not publisher page snapshots. The [study review](../../research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_REVIEW.md) describes the comparisons and their limits.
-
-The [9 December input and unit prototype](atomic-input-and-unit-objects-review-2026-12-09.md) used an earlier profile. Its 49 intake and 10 resolver tests covered a different question from the R2 reading experiments.
+The [9 December input and unit prototype](atomic-input-and-unit-objects-review-2026-12-09.md) used an earlier profile. Its 49 intake and 10 resolver tests covered different questions from R2 EXP-01–08.
 
 - [EKE-03 results and limitations](../RESEARCH_TESTS_AND_RESULTS.md#eke-03-scientific-closeout) and [AUTO-RECON-01 review](../RESEARCH_TESTS_AND_RESULTS.md#auto-recon-01--r6-review-and-rc1-finalization).
 
@@ -34,7 +32,7 @@ The [9 December input and unit prototype](atomic-input-and-unit-objects-review-2
 
 ## How to read these notes
 
-**Evidence availability:** R2 EXP-09–20 includes the complete offline package. For earlier studies, a methods note or an independent review does not supply the original captures, reference tables or evaluation records. See the [evidence availability table](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
+**Evidence availability:** A methods note or an independent review does not supply the original captures, reference tables or evaluation records. See the [evidence availability table](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
 
 - **Scoped results are narrow.** A `PASS_SCOPED` means "this measured behavior held on this corpus with these denominators" — not a general capability.
 - **Negative results are findings.** Zero certified origins, 5/26 full recall, 1/9 judge false positives, and 16 un-replayed runs are reported with the same care as successes.

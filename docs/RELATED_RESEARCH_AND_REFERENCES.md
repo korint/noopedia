@@ -883,7 +883,7 @@ International Image Interoperability Framework Consortium, version 3.0, 3 June 2
 
 ## ASTRA-R2 external comparison (28 November 2026)
 
-The external ASTRA-R2 study, distinct from the [R2 language studies](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (internal), bibliographic registry (internal) and comparison matrix (internal) retain its local citation IDs, version and access scope. The reading assessments are those of ASTRA-R2. They do not revise the independent LR identifiers or statuses.
+The external ASTRA-R2 study, distinct from the [R2 EXP-01–08 comparisons](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (internal), bibliographic registry (internal) and comparison matrix (internal) retain its local citation IDs, version and access scope. The reading assessments are those of ASTRA-R2. They do not revise the independent LR identifiers or statuses.
 
 | Research family and R2 local IDs | Transfer to Noopedia and limitation |
 | --- | --- |

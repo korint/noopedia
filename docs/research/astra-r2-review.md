@@ -1,6 +1,6 @@
 # ASTRA-R2 — integration of the external scientific review
 
-**Review:** ASTRA-R2 R2.0, 28 November 2026. **Documentation integration:** 30 November 2026. The external review combined mathematical analysis with bounded computational experiments. The original Russian materials remain in the private delivery under `research/ASTRA-R2/`. ASTRA-R2 is distinct from internal AM002 round R2 and the later [R2 language studies](../RESEARCH_TESTS_AND_RESULTS.md#r2-studies). It established no new runtime contract.
+**Review:** ASTRA-R2 R2.0, 28 November 2026. **Documentation integration:** 30 November 2026. The external review combined mathematical analysis with bounded computational experiments. The original Russian materials remain in the private delivery under `research/ASTRA-R2/`. ASTRA-R2 is distinct from internal AM002 round R2 and the later [R2 EXP-01–08 comparisons](../RESEARCH_TESTS_AND_RESULTS.md#r2-studies). It established no new runtime contract.
 
 For later comparisons, see [EXP-33 and ARCH-01](am002-exp33-arch01-consolidated-findings.md). The 2026-12-04 advisory Astra 6.2 package is a separate review, not ASTRA-R2. The later studies revisit occurrence/binding, evidence dependencies and question-relative determinacy; they neither originate these distinctions nor close the open ASTRA-R2 questions in general.
 

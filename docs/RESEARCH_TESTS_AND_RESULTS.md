@@ -1,6 +1,6 @@
 # Noopedia — Research Tests and Recorded Results
 
-The R2 EXP-09–20 files are included. References to AM002 reports, model transcripts, handoffs and review records identify internal evidence unless a public copy is linked. [Evidence availability](#evidence-availability).
+References to AM002 reports, model transcripts, handoffs and review records identify internal evidence unless a public copy is linked. [Evidence availability](#evidence-availability).
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Noopedia investigates whether knowledge can be separated from the order of its s
 
 | Evidence | What it tests |
 |---|---|
-| [R2 language studies, EXP-01–20](#r2-studies) · [replay EXP-09–20](../research/NOOPEDIA-R2-EXP-09-20/README.md) | Deterministic readers, alternative encodings, minimal changes, provenance and revisions. No model calls. |
+| [R2 baseline and EXP-01–08](#r2-studies) | Structural checks, source readings and comparisons of alternative representations using task-specific readers. |
 | [Earlier value research](#atom-language-review) · [AUTO-RECON-01](#auto-recon-01--r6-review-and-rc1-finalization) | Archived model outputs, cross-model reconstruction and separate offline tests of the working syntax. |
 | [AM002 reconstruction](#rt-recon-04) · [EXP-24–28](#am002-exp24-exp28) · [EXP-33 and ARCH-01 synthesis](research/am002-exp33-arch01-consolidated-findings.md) | Source coverage, packet availability, readback and fidelity of generated text under particular experimental contracts. |
 | [ASTRA-R2](#astra-r2-results) · [proposed follow-up tests](research/astra-r2-followup-tests.md) | A separate November review and a research plan, not the December language series. |
@@ -38,7 +38,7 @@ Can writers represent related observations in one atom while preserving the addr
 
 The second review on 12 December verified 142 checksums in the original collection, 12 in the VG1 manifest and 17 in the 11 December consolidation. The VG1 driver in a disposable directory reproduced the 85-check result file and its 72 control packets byte for byte. The earlier review script reproduced the 176-check result file byte for byte. Its controls include expected failures. Neither script exercised the proposed `atom` reference.
 
-The archived R3 writer responses and component readbacks agree on 12 roots and 16 distinct addressed reads across four packets. Four original reconstruction texts survive. Each writer preserved the subject, name, class and both dated counts, but the four writers chose different population keys. The archived requests establish the source seen by the writers; a separate source file referenced by the review was absent from the export. These original requests, readbacks and model outputs are not distributed with the R2 study scripts.
+The archived R3 writer responses and component readbacks agree on 12 roots and 16 distinct addressed reads across four packets. Four original reconstruction texts survive. Each writer preserved the subject, name, class and both dated counts, but the four writers chose different population keys. The archived requests establish the source seen by the writers; a separate source file referenced by the review was absent from the export. These original requests, readbacks and model outputs are not included in this edition.
 
 Converting the four archived writers to the teaching packet gives the same bindings after retaining a key correspondence. In the first edition's isolated comparison, holding the group layout constant while changing scalar syntax reduced each 636-byte compact rendering to 554 bytes. Individually marked exact and approximate quantities grew by 12 bytes. Earlier disposable checks of the constructors, 34 scope checks and 26 support and retrieval checks reproduced their saved outputs. A historical reader used “reported population”. Whether removing that cue would affect subsequent readings remains untested.
 
@@ -75,21 +75,11 @@ The tests use authored examples with stipulated support and object identities. T
 
 <a id="r2-studies"></a>
 
-## R2 atom language · EXP-01–20 · 12 December 2026
+## R2 atom language · baseline and EXP-01–08 · 12 December 2026
 
 **Question.** When two expressions convey the same knowledge, can a reader recover the same answer? When one role, target, condition or source changes, does the answer change in the right place and only there?
 
-**Method.** The R2 language series used deterministic, task-specific writers and readers, prepared answer keys and simulated revisions. No language model ran. The test families, grammars and answer keys were designed together. Results concern those tasks, not unconstrained extraction or interoperability. EXP numbers in this section belong to R2, not to AM002.
-
-**Reproduction.** The [EXP-09–20 research package](../research/NOOPEDIA-R2-EXP-09-20/README.md) includes the [study review](../research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_REVIEW.md), [offline casebook](../research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_CASEBOOK.html) and [recorded summaries](../research/NOOPEDIA-R2-EXP-09-20/results/summary.json). With CPython 3.12, its standard library including SQLite and a UTF-8 environment, run from the project root:
-
-```sh
-cd research/NOOPEDIA-R2-EXP-09-20
-sha256sum -c SHA256SUMS
-python3 -B -S run.py --verify
-```
-
-The first check verifies the recorded files. The second regenerates 15 result files in temporary storage and compares them byte for byte. The replay uses a saved baseline of 710 earlier packets and views; it does not rerun EXP-01–08. The archived validator observation in the package concerns the documentation snapshot available to that study, not the current registry.
+**Scope.** The comparisons below used prepared inputs, answer keys and deterministic readers for specific tasks. They do not measure unrestricted extraction or interchange between language models. The experiment numbers here belong to R2, not AM002.
 
 ### Starting evidence
 
@@ -114,43 +104,7 @@ The designated specialist reader for each task recovered the selected answers fo
 
 For the New York population comparison only three of nine original writer and reader combinations were complete. A common adapter for that measurement family gave nine of nine. Including four additional cities, the twelve original self-readings succeeded and none of eighteen crossed readings was complete before adaptation. In a separate test, 259 of 426 mechanically accepted changes to a negative assertion yielded identical data and text. Two more changed the data alone.
 
-### R2 EXP-09–20
-
-EXP-09 reused 20 public-source selections and added 30 authored texts. The later controlled narratives and interventions were authored. Readers received semantic views without the source passages; network and revision tasks also used stipulated credit or eligibility records. The vocabulary census counts retained occurrences, including earlier material, rather than distinct documents. The removal trials start from hand-authored pairs.
-
-| Study | Material | Result and limitation |
-|---|---|---|
-| [09 · Questions after extraction](../research/NOOPEDIA-R2-EXP-09-20/exp09.md) | 50 documents, 500 questions | All 205 explicit, 150 derived, 95 unavailable and 50 false-premise answers matched. Removing the first root changed 225 answers: 192 abstentions and 33 different derivations. Only 19 of 150 derivations survived. Questions used frozen readings and predefined operations |
-| [10 · Boundaries](../research/NOOPEDIA-R2-EXP-09-20/exp10.md) | 30 reports in four layouts | Each layout preserved 939 fields; all 960 reads matched. For four queries, grouping by topic minimized selective transfer, while grouping by observation minimized aggregate whole-root transfer. All 120 wrong-target substitutions passed syntax and failed answer checks |
-| [11 · Paraphrase](../research/NOOPEDIA-R2-EXP-09-20/exp11.md) | 100 items, five versions each (three English, one French, one Russian) | All 1,000 within-item comparisons agreed on scoped answers. Only 600 ordered views matched. Six of nine additional syntactic variants were refused |
-| [12 · Minimal changes](../research/NOOPEDIA-R2-EXP-09-20/exp12.md) | 200 pairs across 20 distinctions | All 200 intended changes and 1,530 unchanged field positions matched. Target-only scoring missed 200 extra edits. Ten different-ID same-name pairs collapsed in prose |
-| [13 · Ambiguity](../research/NOOPEDIA-R2-EXP-09-20/exp13.md) | 50 ambiguous and 50 clarified passages | Each ambiguous passage retained two authored interpretations. A guess agreed with 25 clarifications but none of the guesses was warranted by the original. A one-candidate excerpt missed coverage in every case |
-| [14 · Repeated reconstruction](../research/NOOPEDIA-R2-EXP-09-20/exp14.md) | 30 sets, 20 passes per arm | The clean arm retained 210 commitments. A single scripted change per set left 180. Repeated scripted losses left 38. All 1,800 transitions reparsed prose |
-| [15 · Input order](../research/NOOPEDIA-R2-EXP-09-20/exp15.md) | 20 sets of five reports, 120 orders per set | All 2,400 permutations recovered the expected scoped support under stipulated matching. Overwriting lost support or meaning in every order and changed the winning claim with order in 19 sets. The unit of evidence is the set |
-| [16 · Correction](../research/NOOPEDIA-R2-EXP-09-20/exp16.md) | 50 scenarios, 220 snapshots | Every selected answer replayed. A flat eligibility filter left dependencies unresolved in 108 snapshots. Follow-up checks caught 233 actor-display mutations and 233 actor-reference mutations on reused views that the initial score missed |
-| [17 · Evidence dependence](../research/NOOPEDIA-R2-EXP-09-20/exp17.md) | 30 networks, 125 editions | Edition counts overstated verified origins in 27 networks. Of 36 claims, seven had multiple declared independent origins and eight had none verified |
-| [18 · Fictional world](../research/NOOPEDIA-R2-EXP-09-20/exp18.md) | 100 objects, 1,000 documented commitments | All 1,000 survived controlled reading, plus 100 queries crossing three documents. Two compatible worlds differed in 240 hidden facts. Removing attribution introduced 200 unsupported claims. A new passive construction failed on all 100 routes |
-| [19 · Vocabulary](../research/NOOPEDIA-R2-EXP-09-20/exp19.md) | 2,687 retained packet occurrences, 8,086 roots | 470 strings served 511 position-specific terms. Twenty count predicates could share one predicate and an explicit counted class in 225 packets, costing 19 more bytes each |
-| [20 · Removal tests](../research/NOOPEDIA-R2-EXP-09-20/exp20.md) | Nine alternatives, 18 primary witnesses | All nine shortcuts collapsed a selected distinction. All nine constructive alternatives recovered the chosen answers with extra conventions. One needed an external claim binding and one a different expression grammar |
-
-### What passed syntax and failed reading
-
-A separate [readback audit](../research/NOOPEDIA-R2-EXP-09-20/results/audit.json) stored the roots in SQLite, reopened the database and matched all 2,687 projected views. For EXP-09–18, reversing the insertion order of JSON object keys changed 57 renderings without changing any compared structured answer. Ordered lists remained intact.
-
-The audit then negated one positive root at a time, starting from the original packet and retaining only structurally admissible changes. It left the evidence untouched: the intervention tests reader sensitivity, not whether the original evidence supports the negation. Of 1,675 original packets, 168 lacked an eligible root.
-
-| Sampling rule | Trials | Entire output identical | Data changed, sentence unchanged | Other observable change |
-|---|---:|---:|---:|---:|
-| First eligible root per packet | 1,507 | 1,237 | 20 | 250 |
-| Each remaining eligible root, separately | 3,115 | 3,016 | 0 | 99 |
-
-The second sample gives more weight to packets with many eligible roots. In these complete-reading tasks a missing distinction is a failure; an answer to an unrelated narrow question could legitimately stay unchanged. A change alone does not establish correctness.
-
-A retrospective screen admitted all 1,675 original views but withheld 1,257 first trials and 3,016 further trials. It was designed after observing the failures and covers only selected negative root constructions. Withholding is not recovery. A [separate reader repair](../research/NOOPEDIA-R2-EXP-09-20/results/scope_trial.json) distinguished four scopes in each of 20 modal ownership examples and preserved the unrelated clause in all 80 readbacks. See the [worked contrast](ATOM_WORKED_EXAMPLES.md#modal-ownership).
-
-**Architectural implication.** These studies support retaining the five forms and existing constructor inventory for further testing. The [working reading contract](ATOM_SPECIFICATION.md#reading-contract) calls for checking target identity, support lineage, scope, coverage and final prose against the capabilities of the actual reader. A reversible renaming cannot establish semantic equivalence. Neither minimality nor completeness of the language was demonstrated. Reproducible execution is not a decision to adopt the proposed syntax.
-
-**Provenance.** The earlier archives are `NOOPEDIA_ATOM_R2_OFFLINE_TESTS.zip`, `NOOPEDIA_R2_REAL_KNOWLEDGE_CYCLE.zip` and `NOOPEDIA_R2_EXP_01_08.zip`. They are needed for a separate comparison against the original baseline, not for the ordinary [NOOPEDIA_R2_EXP_09_20.zip replay](../research/NOOPEDIA-R2-EXP-09-20/README.md). The language studies do not change production code or the standing of any AM002 result.
+Further studies of knowledge atoms remain under review. The experimental materials have been withdrawn from the current distribution while the atom structure is being settled.
 
 ## AUTO-RECON-01 — R6 review and RC1 finalization
 
@@ -541,13 +495,13 @@ EXP‑22 (internal): complete selected-content AUTO extraction and separate auth
 
 ## Evidence availability
 
-The [R2 EXP-09–20 package](../research/NOOPEDIA-R2-EXP-09-20/README.md) supports offline replay. Elsewhere, a citation to an internal report identifies the source of a finding; it does not imply that the underlying data are distributed. Missing evidence limits verification, whereas a negative result records an observation.
+A citation to an internal report identifies the source of a finding; it does not imply that the underlying data are distributed. Missing evidence limits verification, whereas a negative result records an observation.
 
 Internal provenance for the later historical rounds includes the R8 execution report, R9 retrieval report, R10 acceptance record and R11 independent examination. The run sections also name the underlying tests and review packages kept in the full project.
 
 | Material | Available in the public edition | Outside that edition |
 | --- | --- | --- |
-| R2 language studies | [EXP-01–20 summaries](#r2-studies), the EXP-09–20 study reports, scripts, saved baseline, casebook, result rows and verification manifest. | The three earlier archives used for the optional comparison of the baseline with its sources. |
+| R2 baseline and EXP-01–08 | [Methods, selected comparisons and limitations](#r2-studies) | The original archives for the structural probe, public-source study and eight comparisons. |
 | External scientific work | [Bibliography](RELATED_RESEARCH_AND_REFERENCES.md) with primary citations, versions and scoped access notes. | Publisher copies, redistribution rights, and uninspected datasets or code. A link does not confer rights. |
 | Historical Noopedia experiments | [Research notes](research/README.md) with study IDs, methods, denominators, limitations, and names of underlying records. | Source captures, annotations, model requests and outputs, evaluation workbooks, and replay bundles. The WP6 independent re-audit totals are attributed to the archived acceptance summary; its original audit report was not located in the evidence available for this review. |
 | AM001/AM002 | Study and case IDs, comparisons, negative findings, and dispositions below; the [comparative program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) explains the research questions. | Frozen runtime data, row-level evidence, verification and blind-review packets, and prototype implementation bundles. References marked *internal* identify the underlying records, not public downloads. |
