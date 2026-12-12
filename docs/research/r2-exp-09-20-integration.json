@@ -1,0 +1,33 @@
+{
+  "schema_version": "scientific-closeout-receipt/3",
+  "research_id": "NOOPEDIA-R2-EXP-09-20",
+  "studies": ["R2-EXP-09", "R2-EXP-10", "R2-EXP-11", "R2-EXP-12", "R2-EXP-13", "R2-EXP-14", "R2-EXP-15", "R2-EXP-16", "R2-EXP-17", "R2-EXP-18", "R2-EXP-19", "R2-EXP-20"],
+  "execution_status": "All twelve supplied deterministic studies completed and reproduced locally. This is not an AM002 run.",
+  "scientific_acceptance_status": "PENDING: no separate scientific lead disposition supplied for these studies.",
+  "decision": null,
+  "updated_documentation_paths": ["docs/ATOM_EVIDENCE_AND_RETRIEVAL.md", "docs/ATOM_SCOPE_AND_QUALIFICATIONS.md", "docs/ATOM_SPECIFICATION.md", "docs/ATOM_VALUE_CONSTRUCTORS.md", "docs/ATOM_WORKED_EXAMPLES.md", "docs/DOCUMENTATION_STATUS_AND_DECISIONS.md", "docs/FILE_INDEX.md", "docs/FILE_MAP.md", "docs/KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md", "docs/PROJECT_STATUS.md", "docs/README.md", "docs/RESEARCH_TESTS_AND_RESULTS.md", "docs/research/README.md"],
+  "updated_registries": ["docs/FILE_REGISTRY.json: seven current-page digests and five pinned material interfaces in scope r2_language_09_20", "TASKS.md: NOO-R2-LANGUAGE-09-20"],
+  "definition_change_inventory": {"added": [], "modified": [], "deprecated": [], "removed": [], "scope": "No change to the working atom grammar, canonical machine definitions, accepted implementation or acceptance rules. Reader guidance, examples and ontology/removal alternatives are interpretations and research proposals, not new fields or mandatory gates. The added file-registry scope catalogs evidence only."},
+  "evidence_manifest": {
+    "research_archive": {"name": "NOOPEDIA_R2_EXP_09_20.zip", "sha256": "99c96c67bd2b667a630fc13caa10cc2f3d7dfe9aeba963f6e7ebf46128e9360e", "files": 65},
+    "documentation_delta": {"name": "NOOPEDIA_DOCS_EXP_09_20_DELTA.zip", "sha256": "cf8bdbf2ace8df393b4b21b75cfbc93e3f87db59a42e8029a0032af3721d8889", "files": 14},
+    "previous_r2_archive_sha256": "36819a4473288b9bb0ff1f922401560cde1d7a8d185d5ddc8a5658a89adfbe1c",
+    "integrated_root": "research/NOOPEDIA-R2-EXP-09-20",
+    "manifest": "research/NOOPEDIA-R2-EXP-09-20/SHA256SUMS",
+    "manifest_sha256": "bce56d51118775ec53d2b7b90f8431649f1ea6b70d8d77bc542e869b2c158757",
+    "summary": "research/NOOPEDIA-R2-EXP-09-20/results/summary.json",
+    "review": "research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_REVIEW.md",
+    "delivery": "Original package retained in its entirety; no repackaging or publication."
+  },
+  "verification": {
+    "runtime": "CPython 3.12.3, local standard library including SQLite; no model, external calls or production data.",
+    "in_extracted_and_integrated_roots": {"python3 -B -S run.py --verify": "exit 0; identical bytes for all 15 result JSON files, including the audit and separate scope trial", "sha256sum -c SHA256SUMS": "exit 0; 64 of 64 members match the pinned manifest"},
+    "compatibility": "prepare_docs.py exited 1 on FILE_MAP.md as expected. Compared the declared preimages and postimages against the R2 baseline and actual tree. Three-way merged the map; patched only the seven named current-page pins on the repaired registry before registering the new research scope. Historical snapshots and all existing dependencies retained.",
+    "project_root": {"python3 -B docs/architecture/validate_registry.py --structure-only": "exit 0; 1181 entries and 88 scopes", "python3 -B docs/architecture/validate_registry.py": "exit 0; 917 workspace files, 731 workspace pins, 106 archives, 151 member pins", "python3 -B -m unittest discover -s tests -p test_file_registry.py -v": "exit 0; 10 offline registry regression tests"},
+    "documentation_checks": "All 22 new delta link occurrences retained; 1912 internal occurrences checked (345 fragments), no new failures. All 19 fenced JSON examples, 57 inline literals and the registry parsed. The 14-file baseline already had five links to four missing historical artifacts, one stale roadmap anchor and three renderer-dependent anchor warnings. These are not missing registered materials or failures of the R2 replay.",
+    "limitations": "Scope is the prepared questions, readers, historical views and source fixtures. Positive syntax and SQLite readback do not establish meaning or independent evidence. The first-root audit separates 1,237 identical complete outputs from 20 changed structured outputs with identical prose. The 80 successful modal readbacks belong to a separate repair. No model interoperability, production reader, general ontology migration or grammar minimality was tested. Earlier R2 studies were not rerun here."
+  },
+  "unresolved_issues": ["No independent generalization measurement or scientific acceptance decision; neither is required for this documentation merge."],
+  "next_handoff": null,
+  "closeout": {"stage_a": "Offline research integrated, replayed and registered with negative controls and frozen outputs retained.", "stage_b": "Documentation reconciled; scientific acceptance not asserted. Historical AM002 and RC1 decisions are unchanged."}
+}

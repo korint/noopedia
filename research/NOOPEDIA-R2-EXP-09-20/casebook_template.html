@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Noopedia • R2 research casebook</title>
+<style>
+:root{--ink:#122f34;--muted:#52666b;--green:#006656;--line:#cbd7d3;--sand:#f5f5ee;--foam:#e6f4ee;--rust:#8b3c18;--peach:#fff1df;--paper:#fff;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--sand);font:16px/1.53 "Segoe UI",system-ui,sans-serif}
+body,button,input,select{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+a{color:var(--green);text-underline-offset:.2em}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #aebeb8;padding:.5rem .72rem;border-radius:6px;max-width:100%}
+button,select,summary{cursor:pointer}
+button:hover,a:hover,summary:hover{color:#00473e;background:#e8f4ec}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:3px solid #b65b0c;outline-offset:3px}
+#skip{position:absolute;top:-200px;left:1em;background:white;z-index:6;padding:.6rem}#skip:focus{top:1em}
+header{background:#102f32;color:white}
+.head{max-width:1600px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:15px clamp(16px,3vw,48px);gap:10px}
+.brand,nav,.flex,.tools,.pager,.title,.pick{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-size:26px;letter-spacing:-.03em}
+.brand small{color:#c3dfd6;font:500 13px/1.3 system-ui;letter-spacing:.01em;border-left:1px solid #617c7d;padding-left:14px}
+nav a{font-size:14px;font-weight:600;color:#d9ebe4;text-decoration:none;padding:8px 14px;border-radius:6px}
+nav a[aria-current=page]{background:#e5f4ed;color:var(--ink)}
+.shell{display:grid;grid-template-columns:clamp(240px,22vw,318px) minmax(0,1fr);gap:clamp(18px,2.4vw,36px);max-width:1600px;margin:auto;padding:26px clamp(16px,3vw,48px) 48px;align-items:start}
+aside{min-width:0;position:sticky;top:15px;display:flex;flex-direction:column;max-height:calc(100vh - 40px);padding:0 2px}
+label,.label,.eyebrow{display:block;color:var(--green);font:700 12px/1.35 system-ui;text-transform:uppercase;letter-spacing:.11em}
+label{color:var(--ink);margin-bottom:6px}
+select,input{font-size:14px;min-height:42px;width:100%}
+.tools{flex-wrap:nowrap;gap:7px;margin-bottom:12px}
+#tally{font-size:13px;color:var(--muted);margin:12px 0 6px}
+#rows{overflow:auto;scrollbar-width:thin;padding:0 2px 6px;margin:0 -2px;min-height:84px;overscroll-behavior:contain}
+#rows a{display:block;border-top:1px solid var(--line);padding:9px 10px 10px;text-decoration:none;color:var(--ink);font-size:14px;line-height:1.35}
+#rows a[aria-current=true]{background:#d8eee4;box-shadow:inset 4px 0 var(--green);font-weight:620}
+#rows small{display:block;color:var(--green);font:12px var(--mono);margin-bottom:4px}
+#mobilecases{display:none}
+main{min-width:0}
+article,section.panel{border:1px solid var(--line);border-radius:11px;background:white;overflow:hidden}
+.intro{margin:0 0 14px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(30px,3vw,40px);margin:6px 0 9px}
+h2{font-size:clamp(24px,2vw,31px);margin:5px 0}
+h3{font-size:18px;line-height:1.35;margin-bottom:9px}
+.lede{color:#42595c;max-width:80ch;font-size:15px}
+.title{justify-content:space-between;align-items:flex-start}
+.pager{gap:6px}
+.pager button,.pick button,.pick a{font-size:13px;text-decoration:none;font-weight:600;border:1px solid var(--line);background:white;border-radius:6px;padding:7px 10px}
+.pager button:hover,.pick a:hover{background:var(--foam)}
+.pick{gap:7px;margin-top:12px}
+.pick a[aria-current=true]{background:var(--ink);color:white}
+.casehead,.block,.pane{padding:clamp(15px,1.7vw,23px)}
+.casehead{padding-bottom:17px}
+.code{font:600 13px var(--mono);color:var(--green)}
+.note,.tiny{color:var(--muted);font-size:14px;line-height:1.5}
+.tiny{font-size:13px}
+.split{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line)}
+.pane{min-width:0;background:#f8faf8}
+.pane+.pane{border-left:1px solid var(--line);background:#eff8f2}
+.plain{font:16px/1.55 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;max-height:345px;overflow:auto;margin-top:9px}
+.source{margin:12px 0 6px}
+.single{padding:8px 0;border-bottom:1px dotted #bdcfca}
+.single:last-child{border:0}
+.single .plain{margin-top:3px}
+.block+.block{border-top:1px solid var(--line)}
+.details{padding-top:12px;padding-bottom:12px}
+details{margin:0}
+details+details{border-top:1px solid #deebe6}
+summary{font-size:14px;color:var(--green);font-weight:650;padding:9px 2px}
+pre{margin:0 0 12px;padding:15px;font:13px/1.5 var(--mono);overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#102e33;color:#d9f1e6;border-radius:7px;max-height:470px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}
+.chip{display:inline-flex;background:var(--foam);color:#185346;border-radius:5px;padding:5px 9px;font-size:13px;gap:5px}
+.warn{color:var(--rust);background:var(--peach)}
+.box{padding:14px 16px;border-radius:7px;margin:12px 0}
+.box p+p{margin-top:6px}
+.scroll{overflow:auto;margin:13px 0 4px;border:1px solid var(--line);border-radius:7px}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-size:14px;line-height:1.46;text-align:left}
+th{background:#f0f5f3;color:#355451;font-weight:650;font-size:13px}
+td,th{padding:10px 12px;border-bottom:1px solid #e1e9e5;vertical-align:top;overflow-wrap:anywhere}
+tr:last-child td{border-bottom:0}
+.num td:not(:first-child),.num th:not(:first-child){text-align:right}
+.num tr:last-child{background:#edf5ee;font-weight:bold}
+#polarity{max-width:1220px;margin:0 auto;padding:30px clamp(16px,3vw,48px)}
+#polarity article{margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:15px 0}
+.stat{background:#e5f3ed;color:var(--green);border-radius:7px;padding:13px 15px;font-size:13px}
+.stat.warn{background:var(--peach);color:var(--rust)}
+.stat b{font:normal clamp(23px,2.4vw,32px) Georgia;display:block}
+.track{display:flex;gap:4px;align-items:end;height:108px;padding-top:10px;border-bottom:1px solid var(--line)}
+.track button{display:flex;flex-direction:column;align-items:center;justify-content:end;align-self:stretch;flex:auto;width:4%;padding:0;border:0;border-radius:3px;font:12px var(--mono);color:var(--ink)}
+.track button[aria-pressed=true]{background:#d9ede3;box-shadow:inset 0 0 0 2px #255b54}
+.track i{display:block;background:#18826e;width:60%;border-radius:3px 3px 0 0}
+.track span{padding:4px 0}
+#arm{width:auto}
+#cycle{accent-color:var(--green);cursor:pointer;padding:0}
+#steps{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-top:9px}
+#step{font-weight:bold;font-size:14px;color:var(--green)}
+#loaded{margin:0 auto;max-width:900px;padding:32px}
+#end{padding:14px 0 0;font-size:13px;color:var(--muted)}
+@media(max-width:980px){
+ .split{display:block}.pane+.pane{border-left:0;border-top:1px solid var(--line)}
+ .head{padding-block:12px}.brand{font-size:22px}
+ .num{min-width:640px}
+}
+@media(max-width:760px){
+ .shell{display:block;padding-top:14px}.head{flex-wrap:wrap}
+ aside{position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;column-gap:9px;align-items:end;margin-bottom:18px}
+ .tools{margin:0}aside>label{grid-row:1}
+ #rows{display:none}#mobilecases{display:block;grid-column:span 2}
+ #tally{grid-column:span 2;margin:5px 0}
+ #filter,#query{font-size:16px;padding:6px}
+ .stats{gap:6px}.stat{padding:9px;font-size:12px}
+ nav{gap:4px}nav a{padding:6px 10px}
+ .pager{gap:5px}.track{gap:2px}.track button{font-size:10px}
+ .scroll table{min-width:520px}.scroll table.num{min-width:645px}
+ #steps{gap:6px}.plain{max-height:295px}.brand small{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head>
+<body>
+<a id="skip" href="#content">Skip to results</a>
+<header><div class="head"><div class="brand">
+<svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><g fill="none" stroke="#addccb" stroke-width="1.5"><path d="M5 10 18 3l13 7v16l-13 7-13-7ZM5 10l13 8 13-8M18 18v15"/><circle cx="18" cy="18" r="4" fill="#cae9cf"/></g></svg>Noopedia<small>R2 research casebook</small></div>
+<nav aria-label="View"><a id="browse" href="#09-001">Cases</a><a id="aud" href="#audit">Polarity audit</a></nav></div></header>
+<div id="loaded" role="status">Opening the offline results…<noscript> This local viewer requires JavaScript.</noscript></div>
+<div class="shell" id="shell" hidden>
+<aside aria-label="Case selection">
+<label for="filter">Study</label><div class="tools"><select id="filter"></select></div>
+<label for="query">Search cases</label><input id="query" type="search" placeholder="ID, title or text" autocomplete="off">
+<div id="tally" aria-live="polite"></div><select id="mobilecases" aria-label="Matching cases"></select>
+<div id="rows" aria-label="Matching cases"></div>
+</aside>
+<main id="content" tabindex="-1"></main>
+</div>
+<main id="polarity" hidden tabindex="-1"></main>
+<script id="data" type="application/octet-stream">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const titles={
+ '09':['Questions after atomization','A structured evaluator answered 500 questions across 50 documents. Removing the first root left every shortened packet structurally valid but cost 225 answers.'],
+ '10':['Inventory boundaries','Compare four ways to group the same observations. A section per atom minimized transfer for the selective reader. Whole-root readers usually favored one observation per atom.'],
+ '11':['Five ways to say it','Five wordings of each item preserved the same meaning in this controlled grammar. Swapping the participants in the first version changed the roles despite retaining the same names.'],
+ '12':['One change in meaning','Compare both sides of each pair. The check tests the intended difference and every field expected to remain fixed. A second edit challenges that distinction.'],
+ '13':['Unresolved readings','An ambiguous text can support two readings. A clarification selects one. A forced choice lost the unresolved status in all 50 ambiguous cases.'],
+ '14':['Repeated reconstruction','Each pass rewrites a source-free view in controlled English and parses that English again. One early error persisted for 19 clean passes. The adverse edits are scripted.'],
+ '15':['Order of arrival','Five reports arrive in all 120 possible orders. The combined answer preserves distinct claims and their support. Choosing the last report loses content or support in every order.'],
+ '16':['Corrections and withdrawals','Follow the versioned evidence. The final answer keeps only commitments whose required targets still have support. Simple eligibility filtering left dangling references in 108 of 220 snapshots.'],
+ '17':['Independent grounds','Trace each edition to its declared independent origins. Duplicate deliveries and copied reports can inflate apparent support. A citation cycle alone cannot supply an origin.'],
+ '18':['The Tide Archives','A fictional archive network tests what can be reconstructed from disclosed claims. Route questions require joins across documents. Reverse the links or remove a seal to test dependence.'],
+ '19':['Vocabulary in context','Sixteen authored term cards distinguish aliases, definitions and near neighbors. The rewrite trial tracked each term by its role in the structure across 2,687 packets.'],
+ '20':['Removing a distinction','Each shortcut made two distinct readings indistinguishable. A more explicit substitute recovered the selected pair, sometimes at the cost of a new convention or grammar change.']
+};
+const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=x=>typeof x==='number'?x.toLocaleString('en-US'):x;
+const txt=x=>x===null?'No answer':typeof x==='object'?JSON.stringify(x):String(x);
+const neat=x=>E(String(x).replaceAll('_',' '));
+const title=(t)=>'<h3>'+E(t)+'</h3>';
+const note=t=>'<p class="note">'+E(t)+'</p>';
+const plain=t=>'<div class="plain" tabindex="0">'+E(t)+'</div>';
+const section=t=>'<section class="block">'+t+'</section>';
+const big=(num,label,alert=false)=>'<div class="stat '+(alert?'warn':'')+'"><b>'+E(fmt(num))+'</b>'+E(label)+'</div>';
+const stats=(...items)=>'<div class="stats">'+items.join('')+'</div>';
+const detail=(label,obj)=>obj===undefined?'':'<details><summary>'+E(label)+'</summary><pre tabindex="0">'+E(JSON.stringify(obj,null,2))+'</pre></details>';
+const flag=(a,b)=>'<span class="chip '+(b?'warn':'')+'">'+E(a)+'</span>';
+const label=a=>'<div class="label">'+E(a)+'</div>';
+const block=(a,s)=>'<div class="pane">'+label(a)+s+'</div>';
+const box=s=>'<div class="box warn">'+s+'</div>';
+function table(headers,rows,numeric=false){
+ return '<div class="scroll" tabindex="0"><table class="'+(numeric?'num':'')+'"><thead><tr>'+headers.map(h=>'<th scope="col">'+E(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+let D,A,all,filtered,current,studyKeys;
+const at=(r,caption)=>'<a href="#'+r.id+'"'+(r.id===current?.id?' aria-current="true"':'')+'>'+E(caption)+'</a>';
+function source(s){
+ if(typeof s==='string')return plain(s);
+ if(s.rows && s.subject)return '<div class="source"><b>'+E(s.subject)+'</b>'+s.rows.map(x=>'<div class="single">'+neat(x.measure)+' · <b>'+(x.approximate?'about ':x.exact?'exactly ':'')+E(x.amount)+(x.uncertainty?' ± '+E(x.uncertainty):'')+' '+E(x.unit)+'</b>'+note(Object.entries(x.context||{}).map(([k,v])=>k.replaceAll('_',' ')+' = '+v).join(' · '))+'</div>').join('')+'</div>'+detail('Original source cells',s);
+ if(s.work)return '<div class="single"><span class="code">'+E(s.work)+' · '+E(s.edition)+'</span>'+plain([s.credit,s.text,...(s.entries||[])].filter(Boolean).join('\n'))+'</div>';
+ return plain(JSON.stringify(s,null,2));
+}
+function compare(r,n){
+ const multi=!!r.inputs,ans=r.reading;
+ let left=multi?r.inputs.map((i,j)=>source(i.source)+detail('Input '+(j+1)+' · packet',i.packet)+detail('Input '+(j+1)+' · reader view',i.view)).join(''):source(r.source);
+ if(r.url)left+=detail('Recorded source reference',{kind:r.kind,previous:r.previous,locator:r.locator,url:r.url});
+ let right=plain(ans.text||JSON.stringify(ans,null,2));
+ if(multi)right+=detail('Combined reader view',r.answer_view)+detail('Claims and support',r.answer||r.claims);
+ const full=multi?'Combined answer'+(n==='16'?' · final snapshot':''):'Restored meaning'+(n==='14'?' · clean pass one':'');
+ const meta=(multi?'':detail('Input packet · '+r.packet.atoms.length+(r.packet.atoms.length===1?' root':' roots'),r.packet)+detail('Source-free view',r.view))+
+ detail('Structured reading',ans)+detail('Expected result',r.oracle??r.gold??r.expected)+detail('Evidence markers',r.markers&&!multi?r.markers:undefined);
+ return '<div class="split">'+block(multi?r.inputs.length+' source editions':'Source'+(r.kind?' · '+r.kind:''),left)+block(full,right)+'</div><div class="block details">'+meta+'</div>';
+}
+function companions(r,n,d){
+ const field=({10:'document',11:'group',12:'pair',13:'pair'})[n];
+ if(!field)return '';
+ const peers=d.rows.filter(x=>x[field]===r[field]);
+ return '<div class="pick">'+peers.map(p=>at(p,p.arm||p.variant||p.side||p.title.split(' · ').pop())).join('')+'</div>';
+}
+function quiz(r){
+ return title('Ten questions')+note('The last column shows the result after deleting a1. Highlighted answers diverge from the original key. Each check includes both the answer and its status.')+
+ table(['Question','Original answer','After removing a1'],r.questions.map(q=>{
+ const [status,val]=q.after_erasure,bad=status!==q.gold_status||txt(val)!==txt(q.expected);
+ return [E(q.text),flag(q.status,false)+'<br>'+E(txt(q.answer)),flag(status+(bad?' · changed':''),bad)+'<br>'+E(txt(val))];
+ }))+detail('Questions, expected values and operations',r.questions);
+}
+function drift(){
+ return title('Follow the reconstruction')+note('Choose a writing rule and a pass. Bar height shows the number of original claims still present. An edited claim can count as both missing and unmatched.')+
+ '<div class="flex" style="margin-top:13px"><label for="arm">Writing rule</label><select id="arm"><option value="canonical">Clean wording</option><option value="one_loss">One edit on pass 1</option><option value="successive_loss" selected>Repeated edits</option></select></div><div class="track" id="bars"></div><div id="steps"><label id="step" for="cycle">Pass 1 of 20</label><input type="range" id="cycle" min="1" max="20" value="3"></div><div id="state"></div>';
+}
+function step(redraw){
+ const r=current,arm=$('arm').value,t=r.traces[arm],i=+$('cycle').value-1,s=t[i],state=r.states[s.output_packet];
+ $('step').textContent='Pass '+s.cycle+' of 20';
+ if(redraw){
+ $('bars').innerHTML=t.map((v,k)=>'<button data-idx="'+k+'" title="Pass '+v.cycle+' • '+v.retained+' retained" aria-label="Pass '+v.cycle+', '+v.retained+' retained"><i style="height:'+Math.round(75*v.retained/r.oracle.length)+'%"></i><span>'+v.cycle+'</span></button>').join('');
+ $('bars').querySelectorAll('button').forEach((b,k)=>b.onclick=()=>{$('cycle').value=k+1;step(false)});
+ }
+ $('bars').querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ $('state').innerHTML='<div aria-live="polite">'+stats(big(s.retained+' / '+r.oracle.length,'Original claims retained'),big(s.lost,'Original claims missing',!!s.lost),big(s.invented,'Unmatched claims',!!s.invented))+
+ note(s.edit==='none'?'No scripted edit on this pass.':'Applied edit • '+s.edit.replaceAll('_',' '))+note(s.same_text_as_previous?'The text matches the preceding input.':'The text differs from the preceding input.')+'</div>'+
+ plain(state.text)+detail('Missing original commitments',state.lost)+detail('Unmatched output commitments',state.invented)+detail('Reparsed packet at this pass',state.packet)+detail('Pass hashes and checks',s);
+}
+function special(r,n,d){
+ switch(n){
+ case '09':return quiz(r);
+ case '10':return title('Retrieval cost in bytes')+table(['Task','Selected fields','Whole roots'],Object.keys(r.queries.selected).map(k=>[E(k),fmt(r.queries.selected[k].bytes),fmt(r.queries.whole[k].bytes)]))+box('A valid link to capacity displaced a link to the count. The structural check admitted the substitution. The expected reading exposed it.')+detail('Incorrect benchmark target',r.adverse)+detail('Opening count and capacity corrections',r.edits)+detail('Complete query results',r.queries);
+ case '11':{
+ const c=d.swapped_roles.find(x=>d.rows.find(y=>y.id===x.base)?.group===r.group);
+ return title('Role reversal')+note('Control on the first wording in this group • '+c.base)+box(E(c.reading.text||txt(c.reading)))+detail('Swapped roles and packet',c)+detail('Additional grammar probes',d.grammar_probes);
+ }
+ case '12':{
+ const a=d.rows.filter(x=>x.pair===r.pair),b=d.collateral_controls.find(x=>x.pair===r.pair);
+ const fixes=d.scope_trial[r.id];
+ const panel=fixes?title('A focused repair · four scopes')+note('The original reader recognized a denial in its data and omitted it in prose. This separate trial re-encoded the source for each scope and preserved the companion sentence.')+table(['Outer NOT','Inner denial','Repaired reading'],fixes.map(x=>[x.reading.outer_not?'Yes':'No',x.reading.inner_negative?'Yes':'No',E(x.reading.text)]))+detail('Four packets and their readings',fixes):'';
+ return panel+title('Check the other fields')+table(['Version','Text'],a.map(x=>[E(x.side),E(x.source)]).concat([['Extra edit',E(b.source)]]))+box('The intended change was present. A second change affected '+E(b.comparison.observed_change.filter(x=>!r.comparison.observed_change.includes(x)).join(', '))+'.')+detail('Original comparison',r.comparison)+detail('Additional edit',b)+detail('Namesake controls',d.namesake_controls);
+ }
+ case '13':return title('Challenge the interpretation')+box('<b>'+neat(r.control.change)+'</b>'+plain(r.control.reading.text))+detail('Control and assessment',r.control)+detail('Truncated view result',r.partial_reading);
+ case '14':return drift();
+ case '15':return title('All arrival orders')+stats(big(r.outcomes.length,'Orders tried'),big(r.outcomes.filter(x=>x.matches).length,'Matched the answer key'),big(r.distinct_overwrite_meanings,'Meanings with last report only',true))+detail('Order-by-order digests and overwrites',r.outcomes);
+ case '16':return title('Revision history')+note('Each step recomputes which statements still have their required evidence. Held statements remain outside the combined answer.')+table(['Step','Action','Supported answer','Held'],r.revision_history.map(v=>[v.step,E(v.action),E(v.reading.text),E(Object.keys(v.held).join(', ')||'None')]))+note('Q is the joint check, E the assessment and H the comment. X and Y are original counts, B is backup support and C the corrected count.')+detail('Correction and failed staging',r.correction)+detail('Same path in the wrong edition',r.stale_read)+detail('Evidence catalog',r.catalog)+detail('Snapshot details and actor checks',r.revision_history);
+ case '17':return title('Grounds for each claim')+table(['Count','Editions','Verified origins'],r.claims.map(v=>[E(v.claim.count),E(v.editions.join(', ')),E(v.origins.join(', ')||'None')]))+note('Edition overcount • '+r.edition_overcount)+detail('Citation paths and warnings',{direct:r.direct,dependencies:r.dependencies,paths:r.paths,warnings:r.warnings,cycles:r.cycle_members})+detail('Origin withdrawals',r.withdrawals);
+ case '18':return title('Follow the copy links')+table(['Question','Recovered route and seal','Seal after reversal'],r.queries.map(v=>[E(v.question),E(v.recovered.path.join(' → ')),E(txt(v.reversed_seal))]))+detail('Route queries and withheld seals',r.queries)+detail('Removal tests across the study',d.summary.controls);
+ case '19':return title('Keep the contrast distinct')+box('<b>'+E(r.contrast)+'</b> · '+E(r.detail))+note(fmt(r.affected_occurrences_including_paths)+' occurrences affected, including paths.')+detail('Generic count trial',d.count_trial)+detail('Terms shared across namespaces',d.homographs);
+ case '20':return title('Shortcut and replacement')+box('<b>'+E(r.shortcut)+'</b> Both cases then have the same source-free view.')+note('Contrasting source')+plain(r.contrast.source)+plain(r.contrast.reading.text)+detail('Contrasting input packet',r.contrast.packet)+table(['Encoding','Packet bytes','Probe'],[['Original',r.cost.packet_bytes,'PASS'],['Shortcut',r.naive.cost.packet_bytes,E(r.naive.r2_probe)],['Substitute',r.substitute.cost.packet_bytes,E(r.substitute.r2_probe)]] )+note('Substitute • '+r.strategy)+detail('Shortcut',r.naive)+detail('Substitute and recovered text',r.substitute)+detail('Boundary test',r.boundary)+detail('Additional rules',r.additional_rules);
+ }
+}
+function outcomeName(k){return ({unchanged:'Identical output',unchanged_text:'Same prose, changed data',changed:'Visible response',exception:'Exception'})[k]||k}
+function polarity(r,n){
+ if(!A.by_study[n])return '';
+ const series=A.outcomes.filter(x=>x.change==='negative'&&x.case.split('/')[0]===r.id);
+ return section(title('Reader response to negation')+
+ (series.length?table(['Input','Root','Trial','Reader','Screen'],series.map(x=>[E(x.case),E(x.target),x.series==='first'?'Primary':'Extra',flag(outcomeName(x.result),x.result!=='changed'),E(x.screen)]))+
+ note('Each trial negates one positive root. A visible response alone cannot establish that the negation was interpreted correctly. The screen is a retrospective rule.'):note('No eligible root in this case passed the structural check after negation.'))+
+ '<p class="tiny"><a href="#audit">Compare all readers</a></p>');
+}
+function showCase(r){
+ current=r;
+ const n=r.id.slice(0,2),d=D[n],p=filtered.indexOf(r);
+ $('browse').href='#'+r.id;
+ $('content').innerHTML='<div class="intro">'+label('Experiment '+n+'  ·  '+d.rows.length+' cases')+'<h1>'+E(titles[n][0])+'</h1><p class="lede">'+E(titles[n][1])+'</p></div>'+
+ '<article><div class="casehead"><div class="title"><div><div class="code">'+E(r.id)+'</div><h2>'+E(r.title)+'</h2></div><div class="pager"><button id="prev"'+(p<=0?' disabled':'')+'>← Previous</button><button id="next"'+(p===filtered.length-1?' disabled':'')+'>Next →</button></div></div>'+note(r.detail)+companions(r,n,d)+'</div>'+
+ compare(r,n)+section(special(r,n,d))+
+ section(title('Recorded checks')+'<div class="chips">'+Object.entries(r.checks).map(([k,v])=>'<span class="chip '+(v?'':'warn')+'">'+(v?'✓':'×')+' '+neat(k)+'</span>').join('')+'</div>')+polarity(r,n)+
+ section(detail('Complete case record',r)+detail('Study totals',d.summary))+'</article><div id="end">Offline research records · The controlled readers and stress tests do not estimate general language accuracy.</div>';
+ $('prev').onclick=()=>go(filtered[p-1]);$('next').onclick=()=>go(filtered[p+1]);
+ if(n==='14'){$('cycle').oninput=()=>step(false);$('arm').onchange=()=>step(true);step(true)}
+ $('mobilecases').value=r.id;
+ $('rows').querySelectorAll('[aria-current=true]').forEach(x=>x.removeAttribute('aria-current'));
+ const entry=$('entry'+r.id);
+ if(entry){
+ entry.setAttribute('aria-current','true');
+ const area=$('rows'),rect=entry.getBoundingClientRect(),ar=area.getBoundingClientRect();
+ if(rect.top<ar.top||rect.bottom>ar.bottom)area.scrollTop+=rect.top-ar.top-area.clientHeight/3;
+ }
+}
+function renderAudit(){
+ const a=A.summary;
+ function totals(prefix){
+ const fields=['eligible','unchanged','unchanged_text','changed','hold','forward'];
+ const rows=Object.entries(A.by_study).sort(([x],[y])=>x.localeCompare(y)).map(([n,v])=>['<a href="#'+D[n].rows[0].id+'">EXP-'+n+'</a>',...fields.map(k=>fmt(v[prefix+k]||0))]);
+ return table(['Study','Eligible','Identical','Same prose only','Visible response','Held','Forwarded'],[...rows,['All',...fields.map(k=>fmt(a[prefix+k]||0))]],true);
+ }
+ function samples(group){
+ return group.map(s=>'<details><summary>'+E(s.case)+' · '+E(s.slot)+' · '+(s.series==='first'?'primary':'extra')+' · '+outcomeName(s.kind)+'</summary><a href="#'+s.case.split('/')[0]+'">Open source case</a><div class="split">'+block('Original',plain(s.first.text||txt(s.first)))+block('Negated',plain(s.second.text||txt(s.second)))+'</div>'+detail('Compare structured results',s)+'</details>').join('');
+ }
+ $('polarity').innerHTML=label('Cross-reader audit · EXP-09 to EXP-18')+'<h1>Did the reader notice negation?</h1><p class="lede">Each trial changed a single positive root to negative and retained only structurally admitted packets. A reader can recover the original examples yet silently ignore a new sign. These targeted trials measure response to that edit.</p>'+
+ stats(big(a.rechecked,'Source packets rechecked'),big(a.eligible,'Primary trials'),big(a.unchanged+a.unchanged_text,'Primary trials without visible change',true))+
+ '<article>'+section(title('Primary trials')+note('One trial for the first eligible root in each input packet. '+a.no_eligible_root+' packets had no eligible root. Experiments 15–17 contribute one input per source edition.')+
+ totals('')+box('Identical means the entire returned value stayed the same. In 20 further cases, structured data changed while prose stayed identical. A visible response indicates a changed reading or changed prose. It does not prove correct negation.'))+
+ section(title('Extra trials')+note('Each remaining eligible root was negated separately, starting from the original packet. These trials share inputs with the primary series. Larger packets contribute more trials.')+totals('extra_')+
+ note('Held and forwarded describe the retrospective capability screen. The rule was tailored to these readers after inspection. Its fit here provides no estimate of performance on new material.'))+
+ section(title('A focused repair')+box('A separate controlled reader preserved all four scopes for each of 20 modal ownership cases. <a href="#12-141">Compare the trial on case 12-141</a>.'))+
+ section(title('Inspect the paired readings')+note('The first example of each observed outcome per study and series is shown. A slash after the case ID selects an input edition.')+
+ samples(A.samples))+'</article>';
+}
+function setMode(audit){
+ $('shell').hidden=audit;$('polarity').hidden=!audit;
+ $('skip').href=audit?'#polarity':'#content';
+ for(const item of ['browse','aud'])$(item).removeAttribute('aria-current');
+ $(audit?'aud':'browse').setAttribute('aria-current','page');
+ if(audit&&!$('polarity').innerHTML)renderAudit();
+}
+function chooseRows(){
+ const term=$('query').value.trim().toLowerCase(),f=$('filter').value;
+ filtered=all.filter(r=>(!f||r.id.startsWith(f+'-'))&&(!term||r.lookup.includes(term)));
+ $('tally').textContent=fmt(filtered.length)+' matching '+(filtered.length===1?'case':'cases')+' · '+fmt(all.length)+' total';
+ $('rows').innerHTML=filtered.map(r=>'<a id="entry'+r.id+'" href="#'+r.id+'"><small>'+r.id+'</small>'+E(r.title)+'</a>').join('');
+ $('mobilecases').innerHTML=filtered.map(r=>'<option value="'+r.id+'">'+E(r.id+' · '+r.title)+'</option>').join('');
+ $('mobilecases').disabled=!filtered.length;
+}
+function go(r,scroll=true){
+ if(!r)return;
+ const pagerFocus=['prev','next'].includes(document.activeElement.id)?document.activeElement.id:'';
+ setMode(false);
+ if(!filtered.includes(r)){
+ $('query').value='';$('filter').value=r.id.slice(0,2);chooseRows();
+ }
+ if(location.hash!=='#'+r.id)history.replaceState(null,'','#'+r.id);
+ showCase(r);
+ if(pagerFocus)($(pagerFocus).disabled?$('content'):$(pagerFocus)).focus({preventScroll:true});
+ if(scroll)window.scrollTo(0,0);
+}
+function filter(){
+ chooseRows();
+ if(filtered.length)go(filtered[0],false);
+ else $('content').innerHTML='<article class="block"><h2>No matching cases</h2>'+note('Try a different phrase or select all studies.')+'<button id="reset">Show all cases</button></article>';
+ if(!filtered.length)$('reset').onclick=()=>{$('filter').value='';$('query').value='';filter()};
+}
+function route(){
+ const id=location.hash.slice(1);
+ if(['content','polarity'].includes(id))return;
+ if(id==='audit'){setMode(true);window.scrollTo(0,0);return}
+ go(all.find(r=>r.id===id)||all[0]);
+}
+async function start(){
+ const data=atob($('data').textContent.trim());
+ const bytes=Uint8Array.from(data,c=>c.charCodeAt(0));
+ const result=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ D=result.studies;A=result.audit;
+ studyKeys=Object.keys(D).sort();
+ all=studyKeys.flatMap(k=>D[k].rows);
+ for(const r of all)Object.defineProperty(r,'lookup',{value:[r.id,r.title,r.detail,txt(r.reading),...(r.inputs||[r]).map(i=>txt(i.source))].join(' ').toLowerCase()});
+ $('filter').innerHTML='<option value="">All studies · '+fmt(all.length)+'</option>'+studyKeys.map(n=>'<option value="'+n+'">'+n+' · '+E(titles[n][0])+' ('+D[n].rows.length+')</option>').join('');
+ $('filter').value='';
+ $('filter').onchange=()=>{$('query').value='';filter()};
+ $('query').oninput=filter;
+ $('query').onkeydown=e=>{if(e.key==='Enter'&&filtered.length){go(filtered[0]);$('content').focus()}};
+ $('mobilecases').onchange=()=>go(filtered.find(r=>r.id===$('mobilecases').value));
+ chooseRows();window.addEventListener('hashchange',route);
+ if(['#content','#polarity'].includes(location.hash))location.hash=location.hash==='#polarity'?'audit':'09-001';
+ route();
+ $('loaded').hidden=true;
+}
+start().catch(e=>{$('loaded').hidden=false;$('loaded').textContent='The records could not be opened. Use a current browser with local gzip decoding. '+String(e);console.error(e)});
+</script>
+</body></html>

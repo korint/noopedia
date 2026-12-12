@@ -1,0 +1,129 @@
+{
+  "overlay": "NOOPEDIA_DOCS_EXP_09_20_DELTA.zip",
+  "baseline_archive": "NOOPEDIA_ATOM_DOCUMENTATION_REVIEW_2026-12-12_R2.zip",
+  "baseline_sha256": "36819a4473288b9bb0ff1f922401560cde1d7a8d185d5ddc8a5658a89adfbe1c",
+  "overlay_sha256": "cf8bdbf2ace8df393b4b21b75cfbc93e3f87db59a42e8029a0032af3721d8889",
+  "baseline_file_count": 138,
+  "changed_files": 14,
+  "files": [
+    {
+      "path": "docs/ATOM_EVIDENCE_AND_RETRIEVAL.md",
+      "before": "af739dad764c55e1776b3b7a69f19559e09d1f9d1b51702dbf0fa633b9af2ad1",
+      "after": "90d4c325333852f5b9c92cdeea83fd9b3624f03d38f9d2e01dd40633546da440"
+    },
+    {
+      "path": "docs/ATOM_SCOPE_AND_QUALIFICATIONS.md",
+      "before": "97b7d90494d8f0a5edef2123096f2cda2829b5efc13022008528f9b760775675",
+      "after": "7d843fa0f1d9d58ed8ff50692baa281a118d380e7830201f4d46aec2b4d9d015"
+    },
+    {
+      "path": "docs/ATOM_SPECIFICATION.md",
+      "before": "de48d8106383408bdadd5413cb13e481a9faf0531aee07abf869aafa33028264",
+      "after": "d25d2f6de7c6f35464928b9124ae77556c87e0ef1181f74b3a7876fbf2c5f7c5"
+    },
+    {
+      "path": "docs/ATOM_VALUE_CONSTRUCTORS.md",
+      "before": "a4cd83ada9299547c272b6c91b9d2a69399141fa39562efffa82c319b82c7b56",
+      "after": "21f588ab2cc98a4329e70039e930967f041297783aabddf46c0c9cba9f0bc925"
+    },
+    {
+      "path": "docs/ATOM_WORKED_EXAMPLES.md",
+      "before": "a9e25b0f7e28d3ff4e5fc84b0c06e57d82010316d879caa334352a0f8cf5b9d8",
+      "after": "5be7c3097a519836c533663468c60d5112bd30db6859a22f40228143062aeda9"
+    },
+    {
+      "path": "docs/DOCUMENTATION_STATUS_AND_DECISIONS.md",
+      "before": "0709f75623c502a0a90b6f4035a158cf24457bddd0cbf9581911f95b861d794e",
+      "after": "db647d5b375c572e335b146b7c55c085d31c4f9268759441457106bbff021ff4"
+    },
+    {
+      "path": "docs/FILE_INDEX.md",
+      "before": "bb00f87a654b1b6741f9fc18e4c291d2690f81eed46a6aaaedb0fbdd1803186b",
+      "after": "4eb129419cadf2e1b0e0265ace7d9f0b96a481173ed7a78208bc62bfd3e7b104"
+    },
+    {
+      "path": "docs/FILE_MAP.md",
+      "before": "0fc13e92bc8f2780647aeaa6974a2c505d64009f2d637f61bf609e00b1d25961",
+      "after": "b354869b81622ee4d1af5964a24d5eaa5367933ef675a7f92cb3fb4e5fb0a4de"
+    },
+    {
+      "path": "docs/FILE_REGISTRY.json",
+      "before": "b99847f5d549e49db3dfe1ed67c788d118fab1b38b0ea553bfdbf5538afccc06",
+      "after": "c9685dd06193f8c57fc366925d47668d6c43ddcf1b552f8e5d889695078b158b"
+    },
+    {
+      "path": "docs/KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md",
+      "before": "1b37bf60ba828e78227d4361f7686d022006f07ed3836b021d21e8c9c33abbf7",
+      "after": "a3f62e20e3a56d1d24e416fb9638ef84068a5a381761c63e985506cd109c45c3"
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "before": "048feaaf0db3db6dfa18b72c9f859f97f04c442568d36356f34d895a29a9f353",
+      "after": "3ee8ba6d40c91a14dc20e30af0907cc6706b4916b7d78b50c4f392721b55219d"
+    },
+    {
+      "path": "docs/README.md",
+      "before": "1d241532f59395d6e3c6f70f81fef1f8f1f5aa6ea75f10f25f880733abe9f0fd",
+      "after": "09568da09b10c64003bef67bd91a2075e1efa47f37a94cad82d8287c6035887f"
+    },
+    {
+      "path": "docs/RESEARCH_TESTS_AND_RESULTS.md",
+      "before": "d99555f84099fedb7f3b14cc297c32ee92dfa6098fc968c17551f4ed16b3c346",
+      "after": "32d632e4893990c051cb57fc4e2fb37f016bf915c5e20eeeea8b1ba80dede9d0"
+    },
+    {
+      "path": "docs/research/README.md",
+      "before": "258a7c93a19d8fe1565e322ed587ad86f30e081ec2c7b5fd0dcea3c94f0d25a3",
+      "after": "246e35432a01a8a0a615abad82730b8c1ca7bbd27a87b6621127431e821a0ada"
+    }
+  ],
+  "registry_rows": [
+    {
+      "id": "docs.strong_api_routing_20261207",
+      "path": "docs/DOCUMENTATION_STATUS_AND_DECISIONS.md",
+      "before": "0709f75623c502a0a90b6f4035a158cf24457bddd0cbf9581911f95b861d794e",
+      "after": "db647d5b375c572e335b146b7c55c085d31c4f9268759441457106bbff021ff4"
+    },
+    {
+      "id": "docs.thematic_guide",
+      "path": "docs/README.md",
+      "before": "1d241532f59395d6e3c6f70f81fef1f8f1f5aa6ea75f10f25f880733abe9f0fd",
+      "after": "09568da09b10c64003bef67bd91a2075e1efa47f37a94cad82d8287c6035887f"
+    },
+    {
+      "id": "docs.atom_specification",
+      "path": "docs/ATOM_SPECIFICATION.md",
+      "before": "de48d8106383408bdadd5413cb13e481a9faf0531aee07abf869aafa33028264",
+      "after": "d25d2f6de7c6f35464928b9124ae77556c87e0ef1181f74b3a7876fbf2c5f7c5"
+    },
+    {
+      "id": "docs.atom_value_constructors",
+      "path": "docs/ATOM_VALUE_CONSTRUCTORS.md",
+      "before": "a4cd83ada9299547c272b6c91b9d2a69399141fa39562efffa82c319b82c7b56",
+      "after": "21f588ab2cc98a4329e70039e930967f041297783aabddf46c0c9cba9f0bc925"
+    },
+    {
+      "id": "docs.atom_scope_and_qualifications",
+      "path": "docs/ATOM_SCOPE_AND_QUALIFICATIONS.md",
+      "before": "97b7d90494d8f0a5edef2123096f2cda2829b5efc13022008528f9b760775675",
+      "after": "7d843fa0f1d9d58ed8ff50692baa281a118d380e7830201f4d46aec2b4d9d015"
+    },
+    {
+      "id": "docs.atom_evidence_and_retrieval",
+      "path": "docs/ATOM_EVIDENCE_AND_RETRIEVAL.md",
+      "before": "af739dad764c55e1776b3b7a69f19559e09d1f9d1b51702dbf0fa633b9af2ad1",
+      "after": "90d4c325333852f5b9c92cdeea83fd9b3624f03d38f9d2e01dd40633546da440"
+    },
+    {
+      "id": "docs.atom_worked_examples",
+      "path": "docs/ATOM_WORKED_EXAMPLES.md",
+      "before": "a9e25b0f7e28d3ff4e5fc84b0c06e57d82010316d879caa334352a0f8cf5b9d8",
+      "after": "5be7c3097a519836c533663468c60d5112bd30db6859a22f40228143062aeda9"
+    }
+  ],
+  "registry_ids": 1176,
+  "baseline_unresolved_internal_links": 0,
+  "new_broken_links": 0,
+  "new_link_occurrences": 22,
+  "decoded_json_fences": 19
+}

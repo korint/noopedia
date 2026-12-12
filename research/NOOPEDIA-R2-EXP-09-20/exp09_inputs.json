@@ -1,0 +1,528 @@
+[
+  {
+    "previous": "C01",
+    "subject": "New York city, New York",
+    "url": "https://www.census.gov/quickfacts/fact/table/newyorkcitynewyork/POP010210",
+    "locator": "Population rows, V2025 table",
+    "rows": [
+      {
+        "measure": "population",
+        "amount": "8175133",
+        "unit": "people",
+        "context": {
+          "applies": "2010-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "8804190",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "8805594",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "estimates base",
+          "vintage": "V2025"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C02",
+    "subject": "Boston city, Massachusetts",
+    "url": "https://www.census.gov/quickfacts/bostoncitymassachusetts",
+    "locator": "Population rows, V2025 table",
+    "rows": [
+      {
+        "measure": "population",
+        "amount": "617594",
+        "unit": "people",
+        "context": {
+          "applies": "2010-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "675647",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "678617",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "estimates base",
+          "vintage": "V2025"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C03",
+    "subject": "Chicago city, Illinois",
+    "url": "https://www.census.gov/quickfacts/chicagocityillinois",
+    "locator": "Population rows, V2025 table",
+    "rows": [
+      {
+        "measure": "population",
+        "amount": "2695598",
+        "unit": "people",
+        "context": {
+          "applies": "2010-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "2746388",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "2748333",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "estimates base",
+          "vintage": "V2025"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "T01",
+    "subject": "Seattle city, Washington",
+    "url": "https://www.census.gov/quickfacts/fact/table/seattlecitywashington/POP010210",
+    "locator": "Population rows, V2025 table",
+    "rows": [
+      {
+        "measure": "population",
+        "amount": "608660",
+        "unit": "people",
+        "context": {
+          "applies": "2010-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "737015",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "737103",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "estimates base",
+          "vintage": "V2025"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "T02",
+    "subject": "Austin city, Texas",
+    "url": "https://www.census.gov/quickfacts/fact/table/austincitytexas/POP010220",
+    "locator": "Population rows, V2025 table",
+    "rows": [
+      {
+        "measure": "population",
+        "amount": "790390",
+        "unit": "people",
+        "context": {
+          "applies": "2010-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "961855",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "census count"
+        }
+      },
+      {
+        "measure": "population",
+        "amount": "958151",
+        "unit": "people",
+        "context": {
+          "applies": "2020-04-01",
+          "basis": "estimates base",
+          "vintage": "V2025"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C07",
+    "subject": "Venus",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/venus-express/venus-compared-to-earth",
+    "locator": "Comparison table, Venus column, 15 April 2003",
+    "rows": [
+      {
+        "measure": "rotation_period",
+        "amount": "243",
+        "unit": "Earth days",
+        "context": {
+          "direction": "retrograde"
+        }
+      },
+      {
+        "measure": "orbital_period",
+        "amount": "224.7",
+        "unit": "Earth days"
+      }
+    ]
+  },
+  {
+    "previous": "C08",
+    "subject": "Venus",
+    "url": "https://science.nasa.gov/venus/venus-facts/",
+    "locator": "Orbit and Rotation, day, orbit and sunrise to sunset",
+    "rows": [
+      {
+        "measure": "rotation_period",
+        "amount": "243",
+        "unit": "Earth days"
+      },
+      {
+        "measure": "orbital_period",
+        "amount": "225",
+        "unit": "Earth days"
+      },
+      {
+        "measure": "daylight_duration",
+        "amount": "117",
+        "unit": "Earth days"
+      }
+    ]
+  },
+  {
+    "previous": "C09",
+    "subject": "Mercury",
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "locator": "Orbit and Rotation, Moons, Rings",
+    "rows": [
+      {
+        "measure": "rotation_period",
+        "amount": "59",
+        "unit": "Earth days"
+      },
+      {
+        "measure": "solar_day",
+        "amount": "176",
+        "unit": "Earth days"
+      }
+    ]
+  },
+  {
+    "previous": "C10",
+    "subject": "Neptune",
+    "url": "https://science.nasa.gov/neptune/neptune-facts/",
+    "locator": "Orbit and Rotation, rotational hours and orbital years only",
+    "rows": [
+      {
+        "measure": "rotation_period",
+        "amount": "16",
+        "unit": "hours",
+        "approximate": true
+      },
+      {
+        "measure": "orbital_period",
+        "amount": "165",
+        "unit": "Earth years",
+        "approximate": true
+      }
+    ]
+  },
+  {
+    "previous": "C16",
+    "subject": "Metropolitan Museum of Art object 1993.132",
+    "url": "https://www.metmuseum.org/art/collection/search/436535",
+    "locator": "Object information, selected columns and metric dimensions in listed order",
+    "rows": [
+      {
+        "measure": "dimensions",
+        "amount": "73.2",
+        "unit": "cm",
+        "context": {
+          "position": "first"
+        }
+      },
+      {
+        "measure": "dimensions",
+        "amount": "93.4",
+        "unit": "cm",
+        "context": {
+          "position": "second"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "T09",
+    "subject": "Metropolitan Museum of Art object 58.187",
+    "url": "https://www.metmuseum.org/art/collection/search/436528",
+    "locator": "Object information, metric pair in source order, multiplication sign normalized",
+    "rows": [
+      {
+        "measure": "dimensions",
+        "amount": "73.7",
+        "unit": "cm",
+        "context": {
+          "position": "first"
+        }
+      },
+      {
+        "measure": "dimensions",
+        "amount": "92.1",
+        "unit": "cm",
+        "context": {
+          "position": "second"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C17",
+    "subject": "Global mean near-surface temperature",
+    "url": "https://wmo.int/sites/default/files/2025-03/WMO-1368-2024_en.pdf",
+    "locator": "WMO 1368, global mean near-surface temperature, key messages, p. 7",
+    "rows": [
+      {
+        "measure": "temperature_anomaly",
+        "amount": "1.55",
+        "unit": "°C",
+        "uncertainty": "0.13",
+        "context": {
+          "applies": "2024",
+          "baseline": "above 1850–1900 mean"
+        }
+      },
+      {
+        "measure": "temperature_anomaly",
+        "amount": "1.45",
+        "unit": "°C",
+        "uncertainty": "0.12",
+        "context": {
+          "applies": "2023",
+          "baseline": "above 1850–1900 mean"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C18",
+    "subject": "United Kingdom",
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/health-wellbeing/hot-weather-and-its-impacts",
+    "locator": "Highest daily maximum temperature records, comparison of two records",
+    "rows": [
+      {
+        "measure": "maximum_temperature",
+        "amount": "40.3",
+        "unit": "°C",
+        "context": {
+          "applies": "2022-07-19",
+          "location": "Coningsby, Lincolnshire",
+          "status": "record"
+        }
+      },
+      {
+        "measure": "maximum_temperature",
+        "amount": "38.7",
+        "unit": "°C",
+        "context": {
+          "applies": "2019-07-25",
+          "location": "Cambridge University Botanic Garden",
+          "status": "previous"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C19",
+    "subject": "Valdivia earthquake",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official19600522191120_30/origin/magnitude?code=iscgem879136&source=us",
+    "locator": "Event summary, official19600522191120_30",
+    "rows": [
+      {
+        "measure": "magnitude",
+        "amount": "9.5",
+        "unit": "dimensionless",
+        "context": {
+          "applies": "1960-05-22"
+        }
+      },
+      {
+        "measure": "depth",
+        "amount": "25.0",
+        "unit": "km",
+        "context": {
+          "applies": "1960-05-22"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C20",
+    "subject": "Prince William Sound earthquake",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official19640328033616_30/executive",
+    "locator": "Event summary, official19640328033616_30",
+    "rows": [
+      {
+        "measure": "magnitude",
+        "amount": "9.2",
+        "unit": "dimensionless",
+        "context": {
+          "applies": "1964-03-28"
+        }
+      },
+      {
+        "measure": "depth",
+        "amount": "25.0",
+        "unit": "km",
+        "context": {
+          "applies": "1964-03-28"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "T03",
+    "subject": "2011 Great Tohoku Earthquake, Japan",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30",
+    "locator": "Event summary header, not the tectonic summary",
+    "rows": [
+      {
+        "measure": "magnitude",
+        "amount": "9.1",
+        "unit": "dimensionless",
+        "context": {
+          "applies": "2011-03-11"
+        }
+      },
+      {
+        "measure": "depth",
+        "amount": "29.0",
+        "unit": "km",
+        "context": {
+          "applies": "2011-03-11"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "T05",
+    "subject": "Jupiter",
+    "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "locator": "Orbit and Rotation, parentheticals omitted",
+    "rows": [
+      {
+        "measure": "rotation_period",
+        "amount": "9.9",
+        "unit": "hours"
+      },
+      {
+        "measure": "orbital_period",
+        "amount": "12",
+        "unit": "Earth years",
+        "approximate": true
+      }
+    ]
+  },
+  {
+    "previous": "T06",
+    "subject": "Saturn",
+    "url": "https://science.nasa.gov/saturn/facts/",
+    "locator": "Orbit and Rotation, parentheticals omitted",
+    "rows": [
+      {
+        "measure": "rotation_period",
+        "amount": "10.7",
+        "unit": "hours"
+      },
+      {
+        "measure": "orbital_period",
+        "amount": "29.4",
+        "unit": "Earth years",
+        "approximate": true
+      }
+    ]
+  },
+  {
+    "previous": "C32",
+    "subject": "Lake Tahoe",
+    "url": "https://www.usgs.gov/centers/nevada-water-science-center/science/lake-tahoe-tributary-monitoring",
+    "locator": "Lake Tahoe Hydro Mapper, depth statistics only",
+    "rows": [
+      {
+        "measure": "depth",
+        "amount": "1645",
+        "unit": "feet",
+        "context": {
+          "statistic": "maximum"
+        }
+      },
+      {
+        "measure": "depth",
+        "amount": "1000",
+        "unit": "feet",
+        "context": {
+          "statistic": "average"
+        }
+      }
+    ]
+  },
+  {
+    "previous": "C04",
+    "subject": "SI defining constants",
+    "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+    "locator": "Defining constants c and h, exact numerical values",
+    "rows": [
+      {
+        "measure": "speed_of_light_in_vacuum",
+        "amount": "299792458",
+        "unit": "m/s",
+        "context": {
+          "symbol": "c"
+        },
+        "exact": true
+      },
+      {
+        "measure": "planck_constant",
+        "amount": "6.62607015e-34",
+        "unit": "J s",
+        "context": {
+          "symbol": "h"
+        },
+        "exact": true
+      }
+    ]
+  }
+]
