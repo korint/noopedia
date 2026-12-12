@@ -1,8 +1,8 @@
 # Noopedia — Open Object Types and the Knowledge Tree
 
-**Status (9 December 2026, documentation revision R5):** conceptual development of the owner-approved ten-template and fourteen-layer framework. The owner requires a preliminary open set of concrete object types and asks that the Knowledge Tree be considered as knowledge represented by atoms linking objects to knowledge-domain objects. The catalog, example predicates, domain classification and navigation rules below are provisional design proposals, not a closed ontology, admitted dataset, executable schema, or newly tested result. `TECH / measurement_unit` for Celsius is an explicit project decision. The five reference atom forms, ten broad templates and fourteen layers are retained unchanged.
+**Design status · 9 December 2026 · R5.** The [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) retains five atom forms, ten [broad templates](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles) and fourteen [conceptual layers](reference/NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md). It classifies the degree Celsius as `TECH / measurement_unit`. The remaining type assignments, the classification of knowledge domains, the example predicates and the navigation rules are proposals.
 
-Read with [the structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification), [the template framework](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles) and [the layer framework](reference/NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md). The primary research goal remains knowledge → atomization → reconstruction of knowledge, not the conversion of text or the construction of an exhaustive taxonomy.
+A type describes what an object is. A domain identifies a field in which it is studied. Representing domain membership as a relation between objects would allow the Knowledge Tree to reuse the same assertions, evidence and revision history as other views.
 
 ## 1. Complementary dimensions of organization
 
@@ -15,11 +15,11 @@ Read with [the structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-
 | Atom form | How is an individual unit of knowledge structured? | ATTRIBUTE for a name; RELATION for unit magnitude |
 | Fourteen layers | Along which dimensions is knowledge situated, interpreted, accessed and explored? | Temporal naming history; related units; scientific evidence; localized names |
 
-These are complementary, not competing classifications. The ten templates retain their conceptual logic as meaningful subjects of human inquiry; the fourteen layers retain their original roles. The open concrete types specialize the templates without creating separate storage grammars. The Knowledge Tree organizes cross-disciplinary exploration; it is not an eleventh template or a fifteenth layer.
+A concrete type specializes a template without changing the grammar used to store knowledge. The Knowledge Tree supports cross-disciplinary navigation without adding a template or layer.
 
 ## 2. Preliminary open catalog of concrete object types
 
-The following seed catalog is deliberately non-exhaustive. Identifiers are proposed stable English logical labels, not display names. They illustrate possible types and their default broad-template association. Except for the owner-fixed Celsius classification, the list is not a set of approved assignments for all instances. A type is a classification of a referent, not an atom form, a property name, an article section, a domain, or a new storage schema.
+The seed catalog pairs possible types with default templates. Its English labels are candidate identifiers, distinct from localized display names. A default association does not establish the classification of any particular instance.
 
 | Template | Preliminary concrete types |
 |---|---|
@@ -38,7 +38,9 @@ The catalog is a starting point for research, not a mandate to populate every ty
 
 ### 2.1 Classification and admission
 
-An admitted knowledge object has mandatory broad-template and specific-type classification atoms under the [owner's existing decision](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification). A materialized `template` or `type` is a projection of the selected admitted atoms, not a competing editable statement. Specific type objects may themselves carry ordinary naming, classification, definition and relationship atoms. A local declaration supports scoped reference, not complete canonical registration of an object or its type. Registered units are ordinary typed knowledge objects. For example, Celsius retains the separate template and type classifications TECH and measurement_unit. The exact type-object bootstrap, authoritative classification selection and global identifier policy remain open; the seed list is not proof that those objects have been registered.
+[Object admission](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) requires separate classification atoms for the broad template and the specific type. A materialized `template` or `type` projects the selected admitted atoms; editing the projection would create a competing assertion. A packet-local declaration only makes a referent addressable within that scope.
+
+Registered units are ordinary typed objects. Type objects can themselves have names, classifications, definitions and relationships expressed as atoms. How to register the initial types, select authoritative classifications and assign global identifiers remains open. The seed catalog records no registrations.
 
 New concrete types may be registered when actual objects or research questions warrant them. Use the general object registration and typed-reference mechanism being investigated for UNITS; do not silently create a new type while editing an ordinary atom or accepting model output. Unresolved or ambiguous candidates retain their source and RAW representation. Adding a concrete type does not by itself require adding a template, layer, atom form, or domain-specific atom grammar.
 
@@ -61,7 +63,7 @@ These are illustrative profiles, not implemented editors or required per-type fi
 
 | Referent | Example profile |
 |---|---|
-| Degree Celsius, the unit | `TECH / measurement_unit` (owner-approved) |
+| Degree Celsius, the unit | `TECH / measurement_unit` (established classification) |
 | Celsius temperature scale | `TECH / measurement_scale` |
 | Thermometer as a device kind | `TECH / device_type` |
 | A particular historical thermometer | `ARTIFACT / scientific_instrument` |
@@ -75,13 +77,15 @@ The example profiles other than the unit itself are provisional. Related facts m
 
 The original architecture envisages a **14-Domain Knowledge Tree** for Noo-View, distinct from the **fourteen layers**. References survive in the [Core Architecture Brief](reference/NOOPEDIA_2_CORE_ARCHITECTURE_BRIEF_UPDATED.md) and [Template System](reference/NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md). The complete original domain taxonomy is not present in the R4 documentation snapshot used for this revision. Preserve that historical reference and recover its actual domain list before deciding on a seed hierarchy. The number fourteen in the original Knowledge Tree is not evidence that the domains correspond to the fourteen layers, or that no further disciplines can be added.
 
-The proposed development is to represent knowledge domains as ordinary knowledge objects, provisionally `LOGOS / knowledge_domain`. A domain can have its own atomic names in several languages, classification, definition, subject of study, history and relationships to other domains. The same domain identity can be used from all object templates. There is no separate authoritative editable tree of semantic facts alongside these atoms.
+Under the proposal a knowledge domain is an ordinary object, provisionally `LOGOS / knowledge_domain`. Its multilingual names, classification, definition, subject of study, history and relationships can be expressed as atoms. Objects of any template can refer to the same domain.
 
-The association of a referent with a knowledge domain is itself a unit of knowledge and may be represented by an ordinary RELATION atom. The domain is an identified object, not an unrestricted text tag. Relations among domains are likewise atomic knowledge. A selected navigation tree or domain index may be generated from these relations. No separate atom form is needed.
+A RELATION atom can associate a referent with a domain or one domain with another. A navigation tree or index projects selected relations. The atoms remain authoritative for the underlying claims.
 
 ### 3.1 Illustrative worked atoms
 
-The following examples use the experimental `p`, `roles` and `e` notation for readability. All IDs, role/predicate labels and evidence selectors are illustrative; `s_domain_1`, `s_domain_2` and `s_domain_3` stand for evidence in a properly identified source version or documented classification basis. They are not actual source records or registered semantic signatures. The examples have not been admitted or run through a validator. No binding to a new canonical wire format is implied.
+These examples are individual roots in the [common profile](ATOM_SPECIFICATION.md). Assume the object identifiers used below resolve in the supplied context and each cited marker supports its own domain link. Classification predicates `template` and `type` have a separate function. `parent` below names the broader discipline in a particular taxonomy.
+
+`s_domain_1`, `s_domain_2` and `s_domain_3` stand for illustrative evidence in a specified version. Mechanical checks here cover structure only. These illustrations confer no actual registration or admission.
 
 **A relation from the Celsius object to a field of knowledge:**
 
@@ -117,7 +121,7 @@ The following examples use the experimental `p`, `roles` and `e` notation for re
 
 ```json
 {
-  "id": "d1",
+  "id": "a14",
   "form": "RELATION",
   "p": "subdomain_of",
   "roles": {
@@ -128,7 +132,7 @@ The following examples use the experimental `p`, `roles` and `e` notation for re
 }
 ```
 
-The links express different knowledge: a field that studies a referent, and a disciplinary subdivision. Neither is identical to `instance_of` for the concrete object type. A connection to a subject does not automatically make that subject a knowledge domain. A generated topic recommendation is not yet a supported domain association. The exact predicates, admission rules and whether classification should be required for every object remain to be tested. The mandatory template and type atoms do not depend on a domain assignment being available.
+The links express different knowledge: a field that studies a referent, and a disciplinary subdivision. Neither is identical to `instance_of` for the concrete object type. A connection to a subject does not automatically make that subject a knowledge domain. A generated topic recommendation is not yet a supported domain association. The domain predicates and the rules for accepting a domain assignment are under consideration. Every admitted object requires supported template and type atoms. Its domain assignment may be absent.
 
 ### 3.2 A graph with tree-shaped navigation
 
@@ -149,7 +153,7 @@ Thermodynamics ┘
 Biophysics ── interdisciplinary links to Biology and Physics
 ```
 
-A selected hierarchy can be rendered as a tree; the underlying knowledge can remain a graph. Only hierarchical relations selected for a navigation view should determine parent/child placement. Related-field links are not automatically parent links. Whether and how ancestor membership is inferred is a separate, explicit projection policy; an inherited navigation membership is not necessarily a directly sourced assertion. A navigation view must handle multi-parent paths and cycles without deleting or rewriting the underlying knowledge. The precise relation semantics and traversal policy are open, not newly ratified.
+A tree view selects hierarchical relations from the graph. Related fields need not be parents. If a view infers membership through an ancestor, distinguish that inference from directly sourced membership. The view must accommodate multiple parents and cycles without rewriting the underlying claims. The relation semantics and traversal policy remain open.
 
 ### 3.3 Knowledge Tree across all ten templates
 
@@ -164,4 +168,4 @@ The original Noo-View concept emphasizes LOGOS and TECH. Exploring domain associ
 - Test a small set of ordinary classification and domain-relation atoms, typed reference validation, localized display, multi-parent navigation and preservation of contradictory or revised domain assignments. Establish a separate explicit basis for editorial classification where it is not a claim made by the extracted source.
 - Decide whether domain assignment is mandatory, optional, or derived for particular uses. Do not treat a missing domain as a failed atomization or discard knowledge merely because the classification is unresolved.
 
-No new tests, code, registry of live knowledge objects, production UI, ontology or wire contract are implemented by this documentation revision. Preserve the historical evidence and distinguish future empirical findings from the design examples above.
+These examples illustrate classification and navigation. They provide no empirical test of the taxonomy or of a deployed editor.

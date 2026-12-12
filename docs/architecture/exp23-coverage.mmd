@@ -1,0 +1,36 @@
+%%{init: {'theme':'neutral','flowchart':{'htmlLabels':false},'themeVariables':{'fontFamily':'DejaVu Sans'}}}%%
+flowchart LR
+    accTitle: EXP23 whole source and connected knowledge
+    accDescr: Exact source ranges feed whole and partitioned extraction, optional linking, packet-only composition and separate review.
+    S["EXP22 pinned V / H / E<br/>original CP and UTF-8"]
+    R["EXP23 ranges23.corpus / select<br/>43 / 11 / 12 neutral ranges"]
+    A0["A0 · whole source<br/>3 sealed T1 requests"]
+    A1["A1 · technical parts<br/>4 / 2 / 2 T1 requests"]
+    X["project23 · loss-preserving LAB bridge<br/>5 forms, exact roles, refusals"]
+    U["A1PRE · append-only namespaced union<br/>no identity merge"]
+    L["B · source + actual union<br/>3 additive link passes"]
+    P["Two actual packet routes<br/>A0 and A1PRE + B"]
+    C["5 new articles · common COMPOSE<br/>no source prose / key / REF"]
+    D["E A0 parse refusal<br/>preserved raw; no C"]
+    T["246 source obligations × stage lanes<br/>Trace / P1 / P2, not issuance"]
+    S --> R
+    R --> A0
+    R --> A1
+    A0 --> X
+    A1 --> X
+    A0 -.-> D
+    X --> U
+    U --> L
+    S -.-> L
+    U --> P
+    L --> P
+    X --> P
+    P --> C
+    C --> T
+    P -.-> T
+    classDef dev fill:#dcecff,stroke:#294d72,color:#113355
+    classDef held fill:#ffead8,stroke:#966127,color:#542d08
+    classDef audit fill:#eee5fd,stroke:#765397,color:#402551
+    class S,R,A0,A1,X,U,L,P,C dev
+    class D held
+    class T audit

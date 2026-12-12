@@ -7,7 +7,7 @@
 
 ## Question
 
-The cited A4 reconstruction work is **one-source**: a frozen article was decomposed into atoms and recompiled (see [articles from atoms](articles-from-atoms.md)). Earlier work and the AM002 pilots do not satisfy the TS001 protocol. The central, still-untested claim is stronger: can the system build a coherent, substantively accurate, traceable text from **unordered atoms that come from different sources** — without reconstructing some original article, without flattening contradictions, and without importing meaning the sources do not contain? TS001 is designed to test that question. This page describes the plan only. **It is a research plan, not a completed experiment, and it contains no results.**
+TS001 would test whether unordered atoms from different sources can support a coherent, accurate account whose claims remain traceable. The account must preserve contradictions and avoid unsupported additions. Unlike [A4](articles-from-atoms.md), which reconstructed each article from one source, TS001 has no single original article to recover. Neither A4 nor the AM002 pilots satisfy the TS001 protocol.
 
 ## Method (as planned)
 

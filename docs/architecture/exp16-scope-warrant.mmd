@@ -1,0 +1,43 @@
+flowchart TD
+  accTitle: Aligned scope and admission to native reading in EXP-16
+  accDescr: Late diagnosis separate from new contract and native reading; model only after gate and evaluator only after fixation.
+  OLD["Closed EXP-15 and original lead<br/>exp16.lead"]
+  DIAG["Exact diagnosis without rescoring<br/>diagnose16 / compound16"]
+  PROMPT["Aligned scope · verified example only<br/>prompt16 / exp16.scope"]
+  KERNEL["Scope, sign, modality, source<br/>isolated scope16.admit"]
+  BIND["Warrant: proof + rule + exact address<br/>handoff16 / exp16.handoff"]
+  PG["PostgreSQL 16.15 · typed read<br/>exp16.native"]
+  CUR["Current chain, components, refusal<br/>exact ASS / CIN / SPP / SUP"]
+  LIFE["Withdrawal of act, content and relation<br/>history for audit only"]
+  GATE["§13: alignment, controls, full path<br/>exp16.gate"]
+  SOURCE["Six new exact windows<br/>exp16.sources"]
+  MODEL["Qwen 27B S0 · one closed series<br/>exp16.transport"]
+  WIRE["Strict: relation scope ≠ target scope<br/>scope16.adapt"]
+  OP["Operational result · SHA and first boundary<br/>exp16.operation"]
+  EVAL["Evaluation only after SHA<br/>exp16.evaluator"]
+  KEY["Independent pre-pinned key<br/>not operational input"]
+  STOP["Incomplete warrant or mapping<br/>stop issuance without REF"]
+  OLD --> DIAG
+  DIAG --> PROMPT
+  PROMPT --> KERNEL
+  KERNEL --> BIND
+  BIND --> PG
+  PG --> CUR
+  PG --> LIFE
+  PROMPT --> GATE
+  CUR --> GATE
+  SOURCE --> MODEL
+  GATE -->|"PASS only"| MODEL
+  MODEL --> WIRE
+  WIRE -->|"originating act / target / path separately"| KERNEL
+  KERNEL --> STOP
+  WIRE --> OP
+  STOP --> OP
+  OP --> EVAL
+  KEY --> EVAL
+  classDef old fill:#dbeafe,stroke:#1d4ed8,color:#0c1e39
+  classDef gate fill:#ede9fe,stroke:#6d28d9,color:#1e1239
+  classDef hold fill:#fff3dc,stroke:#b45309,color:#402100
+  class OLD,SOURCE,KEY old
+  class PROMPT,WIRE,KERNEL,GATE,EVAL gate
+  class STOP,LIFE hold

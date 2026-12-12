@@ -1,15 +1,12 @@
 # Noopedia — MPOV: Multiple Perspectives on Shared Knowledge
 
-**Document role:** enduring conceptual and editorial description of MPOV (*Multiple Points of View*).  
-**Status:** target behavior and validation criteria; does not imply a production-ready perspective engine or authorize new persistent structures.
+**Design and evaluation criteria.** The proposed projections have not been validated as a production system.
 
 ## 1. What MPOV means
 
-**MPOV is the ability to examine the same subject through different, explicitly identified perspectives or projections of a shared knowledge structure.** It is a central distinction of Noopedia, alongside knowledge atomization, the history of changing understanding, and semantic/spatial visualization.
+Multiple Points of View (MPOV) lets a reader compare accounts of the same subject from explicitly identified perspectives. A perspective describes a position from which someone examines the subject. A projection is the selection and arrangement of shared knowledge for that perspective.
 
-A perspective can be associated with a state, society, culture, institution, school of thought, disciplinary tradition, geographic position, or historical period. It can shape **which parts of the subject are emphasized, which questions are asked, which interpretations are presented, and how an account is organized**. It need not imply that the perspectives are mutually exclusive or that there is any dispute at all.
-
-**MPOV is not a catalog of conspiracy theories, fringe claims, or mutually incompatible “alternative facts.”** Such materials may occasionally be relevant as attributed historical objects of study, but they do not define the idea. The ordinary, important case is that competent observers or participants approach a common subject from different positions and interests.
+An institution, discipline, community, place or historical period can shape the questions an account asks. Two observers may agree on an event and its date yet emphasize different causes, consequences or evidence. An account of a disputed belief can document who expressed it and why it mattered without endorsing its content.
 
 ## 2. An illustrative comparison: the USSR and the United States
 
@@ -19,15 +16,11 @@ Consider an article about a historical episode of the space race or the Cold War
 - A **US perspective** may foreground corresponding American institutions, strategic concerns, political debates, scientific priorities, and contemporary interpretations, again supported by identified sources.
 - A **comparative projection** may place these emphases alongside each other, identify shared empirical anchors, and explain meaningful differences of attention, framing, and interpretation.
 
-These are **illustrative ways to organize evidence**, not permission to assume that all people in a country shared a single belief, to attribute a statement to a state without a source, or to insert stereotyped narratives. The relevant actor, organization, author, date, audience, and kind of source must be specified where possible.
-
-Crucially, the underlying event identity, chronology, measurements, citations, and provenance do not become separate incompatible databases when the reader switches perspectives. Where the historical record itself is contested, the disagreement remains visible and evidence-linked across projections.
+These examples are hypothetical. Identify the actor, organization, author, date, audience and type of source where possible. One official statement cannot establish what an entire population believed. A change of projection preserves the event identity, chronology, measurements and evidence paths, including any documented dispute about the historical record.
 
 ## 3. Projection, not a parallel truth store
 
-Noopedia should seek to reuse **one interrelated knowledge substrate** for different MPOV projections. A projection is an explicit **selection, filtering, contextual grouping, ordering, and presentation policy**, not a license to rewrite the canonical meaning of knowledge atoms.
-
-A perspective should be inspectable:
+A projection can filter, group and order atoms or particular observations within them. Each selected observation retains its applicable conditions, stance and evidence. A reader should be able to inspect how the account was assembled:
 
 - **Whose view?** The actor, publication, institution, school, or carefully delimited group, with its temporal and geographic context.
 - **Which sources?** Exact source passages, provenance, versions, and possible source dependencies.
@@ -42,7 +35,9 @@ The underlying claims are not created by the projection. A single historical sou
 
 ## 4. Relationship to interpretation and verification
 
-MPOV represents **how subjects are seen and explained by situated observers**, not a voting procedure for deciding truth. The existence of two narratives does not mean they deserve identical evidential weight. Likewise, a shared factual core does not erase differences in values, aims, methods, experiences, or interpretations.
+In the [commission example](ATOM_WORKED_EXAMPLES.md#committee), agreement about the measurements coexists with disagreement about the rule. A projection that assigns the objection to the measurements changes the reviewer’s position. The [R2 working specification](ATOM_SPECIFICATION.md) distinguishes a reference to a value or binding (`part`) from the proposed reference to an entire root expression (`atom`). In either case, citing the target conveys no endorsement.
+
+Assess evidential weight for each claim. Count neither the number of views nor the number of publishers as a proxy for independent corroboration.
 
 Preserve at least the distinctions between:
 
@@ -64,7 +59,7 @@ For example, a reader could compare Soviet and US perspectives on one period, th
 
 ## 6. MPOV in articles and visualizations
 
-A Noopedia encyclopedia article might offer a balanced subject overview *and* inspectable perspective projections: contrasting passages, parallel timelines, thematic filters, comparative tables, source lists, or selected sections. The use of different perspectives is **not limited to controversial subjects**. Every rendering must continue to distinguish source claims, interpretations, and warranted facts.
+An article can pair a common account with contrasting passages, parallel timelines, thematic filters, comparative tables or source lists. Each rendering should distinguish source claims, interpretations and independently supported conclusions.
 
 The same perspective definitions could inform Noo-View's graph, radial, spherical, and temporal modes and geographically grounded Noo Atlas views. These views present relations, positions, and contrasts: their appearance is not itself evidence of a factual connection.
 
@@ -81,7 +76,7 @@ A functional MPOV implementation should pass independent cases in which:
 5. **The comparison spans several periods.** A chosen perspective and the development of that perspective over time can be shown separately and together.
 6. **Source coverage is asymmetric.** The system identifies missing coverage rather than implying that a missing perspective is empty or that one side's record has been disproved.
 
-No new table, independent narrative engine, mandatory source-school taxonomy, or runtime change follows automatically from this document. Use existing **SAS/CIN/SPP**, provenance, perspective, template, and view components where they can support the intended behavior. New mechanisms require concrete counterexamples and tests.
+These tests concern what a reader can recover. They can be applied to the [SAS/CIN/SPP processing model](TECHNICAL_FOUNDATIONS.md) and existing provenance, template and view components without assuming a fixed taxonomy of schools or a particular storage layout.
 
 See also [Project Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md) and [Vernadsky and the Common Scientific Apparatus](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md).
 
@@ -92,7 +87,7 @@ A text may admit multiple interpretations before any contextual perspective is s
 
 ## S07 research observation — competing readings and rule applicability (non-normative)
 
-The LegalRuleML standard, §4.2.4 and Annex F examples 11–12, represent competing formal interpretations and their source associations. Two readings of one passage need not be two attributed perspectives. Keep source occurrence, CIN reading and SPP content distinct; do not invent an interpreter, merge incompatible readings, or use a generic context link as evidence of equivalence. A qualified exception or a priority between applicable rules is not inherently a disagreement between perspectives. The MPOV presentation should expose the scope and provenance of each grounded interpretation, not arbitrate legal validity. This is a comparison with a formalism, not a change to the MPOV contract.
+LegalRuleML §4.2.4 and Annex F, examples 11–12, associate competing formal interpretations with their sources. A priority between applicable rules or a qualified exception can explain a different outcome without any disagreement between interpreters. In such a case the projection should show the applicable rule and its scope. The comparison supplies no criterion for adjudicating legal validity.
 
 ## Cross-source preparation (non-normative)
 

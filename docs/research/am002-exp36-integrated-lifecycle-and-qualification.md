@@ -1,6 +1,6 @@
 # AM002 EXP-36 / R1 — Integrated lifecycle and qualified semantic context
 
-**Evidence availability:** This public edition reports findings and their limits. The underlying source captures, private review records, experimental code and replay archives are not included.
+[Evidence available for this AM002 study](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability)
 
 **EXP-36: PARTIAL / STRUCTURAL_A_EXECUTED / ACCEPT_SCOPED.** The lead decision (internal) independently verified the exact incremental and 27 dependencies / five prior releases; the server's full archive was not independently replayed. It accepted structural automatic lifecycle, exact simulated edition switch and historical access, 33 raw/28 admitted, 63/70 modeled proposed endpoints, 15 technical references and identical ordered F/M packets in all 12 comparisons. No semantic licenses by prospective policy (not an empirical error rate); both retrieval arms score the complete local roster (no scanning, token or efficiency claim). The 48 deterministic layouts were not a model-based free-form composition experiment. Neither the old archive nor the frozen program synthesis (internal) is changed.
 

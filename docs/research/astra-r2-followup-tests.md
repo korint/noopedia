@@ -1,13 +1,13 @@
 # ASTRA-R2 follow-up — actionable research and test proposals
 
-**30 November 2026 · proposal / NOT_RUN.** This is a planning supplement to the [standing comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up), not a new run, authorization, accepted schema, or replacement for any historical outcome. The identifiers T1–T10 below are local planning labels, not registered experiment IDs. Reconcile against current repository evidence and documented approvals before registering a run. The original recommended studies (internal) and open questions (internal) remain unchanged.
+**30 November 2026 · proposal / NOT_RUN.** T1–T10 label proposed tests in the [comparative research program](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up). They are local planning labels, not registered experiment IDs. Any future study would need to account for existing evidence and applicable authorizations. The proposals leave the schema and historical results unchanged. The original recommended studies (internal) and open questions (internal) remain unchanged.
 
 ## 1. Adopt the principle; test the mechanism
 
-R2 provides formal criteria and scoped experiments. The table separates immediate documentation/review principles from implementation choices requiring evidence. “Apply” below means use as an evaluation rule and design requirement within the declared question contract; not assert the runtime satisfies it.
+[ASTRA-R2](astra-r2-review.md) supplies formal criteria and bounded experiments. “Apply” denotes an evaluation rule or design requirement for a declared set of questions. Whether an implementation satisfies it requires separate evidence.
 
 | Use now in design and scientific review | Research choice not yet settled |
-|---|---|
+| --- | --- |
 | Question-relative determinacy and counterexample-based stopping; check what is actually delivered to the consumer. | Which observable questions cover a domain adequately, and how to select them before seeing results. |
 | Preserve joint roles, times, uncertainty, source support and correlated alternatives; never infer missing combinations. | Whether existing type/role/CIN mechanisms suffice without new mandatory data. |
 | Separate assertion act, proposition, source warrant, carrier availability and realized answer. | Independent author/reader agreement and context-qualified substitution. |
@@ -21,7 +21,7 @@ R2 provides formal criteria and scoped experiments. The table separates immediat
 P0 = foundation; P1 = architecture/evidence; P2 = efficiency or expanded applicability. These priorities are proposals, not an approved schedule. Start with T1–T3; T4 may be prepared independently. T5–T10 should reuse successful existing components and explicit negative outcomes.
 
 | Case | Route / priority | Closest recorded evidence and residual |
-|---|---|---|
+| --- | --- | --- |
 | T1 Observation contract and first-loss attribution | CR-01/02/06/07/08/10 · P0 | [M05, EXP-02 and D14–17](../RESEARCH_TESTS_AND_RESULTS.md), [RC3 model R1](../RESEARCH_TESTS_AND_RESULTS.md#am002-rc3-model-r1): distinguish source warrant, carrier/readout and realized answer; predeclare questions independently of output. |
 | T2 Independent context/ambiguity exchange | CR-02/08; CR-06/07 · P0 | H1/H2; [R10, R13](../RESEARCH_TESTS_AND_RESULTS.md), H-S/B remains NOT_MEASURED. R13-B full repeat is explicitly excluded by the recorded closeout decision. No reopening: propose a distinct smaller residual only if independence and intake can be demonstrated. |
 | T3 Grouped grounds, origin and withdrawal | CR-05/07/08/11 · P0 | H3; [source independence](source-independence.md), EXP-05 historical/current proof and authority observations. Residual: query-specific sufficient sets and actual-method distinction across retraction. |

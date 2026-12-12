@@ -1,6 +1,6 @@
 # ASTRA-R2 — integration of the external scientific review
 
-**Review:** ASTRA-R2 R2.0, 28 November 2026. **Documentation integration:** 30 November 2026. **Scope:** externally supplied mathematical and bounded computational study; original Russian artifacts are retained in the private delivery under `research/ASTRA-R2/`. This is not a new accepted runtime contract or an internal AM002 round R2.
+**Review:** ASTRA-R2 R2.0, 28 November 2026. **Documentation integration:** 30 November 2026. The external review combined mathematical analysis with bounded computational experiments. The original Russian materials remain in the private delivery under `research/ASTRA-R2/`. ASTRA-R2 is distinct from internal AM002 round R2 and the later [R2 language studies](../RESEARCH_TESTS_AND_RESULTS.md#r2-studies). It established no new runtime contract.
 
 For later comparisons, see [EXP-33 and ARCH-01](am002-exp33-arch01-consolidated-findings.md). The 2026-12-04 advisory Astra 6.2 package is a separate review, not ASTRA-R2. The later studies revisit occurrence/binding, evidence dependencies and question-relative determinacy; they neither originate these distinctions nor close the open ASTRA-R2 questions in general.
 
@@ -11,7 +11,7 @@ The mathematical condition underlying knowledge preservation is determinacy rela
 The important failure mode is **loss of joint bindings even when each local value is right**: event roles, correlated CIN readings, source-to-instance support, grouped premises and numerical table coordinates. Retain exactly the dependencies necessary for the declared observations, or retain the joint expression. This is independent of the physical record count.
 
 | Design topic | Editorial conclusion | Not established |
-|---|---|---|
+| --- | --- | --- |
 | Atom forms | Keep ATTRIBUTE, RELATION, EVENT, CONDITIONAL, COMPOUND as editor/representation profiles; typed Pred/Op and applicative alternatives are research comparisons. | General expressivity or advantage of migration. |
 | SAS/CIN/SPP | Retain assertion, contextual reading and normalized content separately; preserve correlated alternatives, occurrence scope and source/instance binding. | Sufficiency of current fields for every independent reader or extractor. |
 | Scope and identity | Substitution is context-qualified; capture-free binding, root/mention status and versioned role-path resolution matter. | Mandatory global occurrence IDs or a new type. |
@@ -32,8 +32,8 @@ R2 used finite synthetic models and a limited manually transcribed published-tab
 
 ## What remains open
 
-For a developer- and reviewer-oriented operationalization of these residuals, see the [ten proposed follow-up tests](astra-r2-followup-tests.md). The priority, controls and decision conditions are editorial proposals derived from R2 and the current results registry; they are not additional results. The [teaching example](../WORKED_KNOWLEDGE_EXAMPLE.md) illustrates the entire source/interpretation/reuse/withdrawal path without making an implementation claim.
+The [ten proposed follow-up tests](astra-r2-followup-tests.md) translate the unresolved questions into comparisons for developers and reviewers. The priority, controls and decision conditions are editorial proposals derived from R2 and the current results registry; they are not additional results. The [teaching example](../WORKED_KNOWLEDGE_EXAMPLE.md) illustrates the entire source/interpretation/reuse/withdrawal path without making an implementation claim.
 
 Open questions (internal) and recommended experiments (internal) are routed into the [standing comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#astra-r2-follow-up). First reuse existing evidence; test independent authors/readers, full typed fragments, grouped grounds and actual history, fair molecule baselines, original media selectors and conditional vector profiles on new cases. R2 does not settle the coverage of human knowledge, novelty of individual mechanisms or overall scientific/engineering benefit of Noopedia. The latter remains a testable system-level hypothesis.
 
-No schema, source code, frozen profile, runtime enum, historic run result or acceptance gate was changed. The private archive includes original research materials for audit, not permission to publish them. See [decision authority](../DOCUMENTATION_STATUS_AND_DECISIONS.md) and the Russian delivery journal (internal).
+No schema, source code, frozen profile, runtime enum, historic run result or acceptance gate was changed. The private archive includes original research materials for audit, not permission to publish them. See [decision authority](../DOCUMENTATION_STATUS_AND_DECISIONS.md) and the archived delivery journal (internal), member `ASTRA_R2_INTEGRATION_RU.md`.

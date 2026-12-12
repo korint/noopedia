@@ -1,0 +1,30 @@
+---
+config:
+  deterministicIds: true
+  deterministicIDSeed: noo-semantic-model
+  theme: neutral
+  fontFamily: DejaVu Sans
+---
+flowchart TD
+  accTitle: Semantic roles and their checked storage crosswalk
+  accDescr: SAS is the source assertion; the native ass record anchors it to an exact source occurrence. That anchor is neither a support edge nor a normalized proposition. A support row links CIN and SPP with stance and policy. Atom and wider molecule views are not new storage kinds.
+  SRC["Source version → SRC representation<br/>and exact selector/digest"]:::actual
+  SAS["SAS · Source Assertion<br/>what this source states, not world truth"]:::concept
+  ASS["SAS anchor · native ass<br/>representation + span + quote digest + context"]:::actual
+  CA["Native cin_ass<br/>CIN ↔ SAS anchor"]:::actual
+  CIN["CIN · Contextual Interpretation<br/>roles, attribution, scope, force, time"]:::actual
+  SPP["SPP · Normalized Proposition<br/>comparable content + identity policy"]:::actual
+  SUP["SUP · native support<br/>CIN ↔ SPP; stance + policy"]:::actual
+  BIND["Selection → obligation → output binding<br/>SPP + support + SAS anchor; premise SRC"]:::actual
+  ATOM["Logical atom read view<br/>reusable meaning, not new record kind"]:::concept
+  MOL["General molecule and narrative assembly<br/>proposed; no fundamental molecule in EXP-13"]:::proposal
+  SRC --> ASS --> CA --> CIN --> SUP --> SPP
+  SAS -.->|source-anchor crosswalk| ASS
+  ASS --> BIND
+  SUP --> BIND
+  SPP --> BIND
+  CIN -.-> ATOM
+  SPP -.-> ATOM -.-> MOL
+  classDef actual fill:#e8f4ec,stroke:#246547,color:#102a20
+  classDef concept fill:#f2f4f7,stroke:#565d69,color:#20252d
+  classDef proposal fill:#f5eef9,stroke:#73518c,color:#30213b

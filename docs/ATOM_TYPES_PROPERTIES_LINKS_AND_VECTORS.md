@@ -1,24 +1,18 @@
 # Noopedia — Atom Types, Properties, Links, and Vectors
 
-The [open object-type catalog and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) distinguishes concrete object types, knowledge-domain relations and the five forms of atoms. `studied_in` and `subdomain_of` there are illustrative predicate labels requiring review before semantic signature registration; they are not introduced as new executable operators.
+**Architectural distinction · 9 December 2026.** An atom’s `form` describes the structure of knowledge. An object’s `template` and `type` classify its referent for research, editing and display. For the degree Celsius these are `TECH` and `measurement_unit`. [Admitted objects](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) require both classifications as atoms. Names and symbols are also atomic knowledge; indexes project them for lookup. The `type` tag in the [historical value profile](research/atomic-input-and-unit-objects-review-2026-12-09.md) instead described a value.
 
-**Current project decision — 9 December 2026.** The five forms describe the structure of knowledge. The ten templates and the more specific object types classify referents for research, editor controls and default rendering. Both classifications are mandatory atoms of admitted knowledge objects; names and symbols are atoms too. Neither template nor type is a separate storage schema or an exhaustive taxonomy. `Celsius = TECH / measurement_unit`. A derived field/index may accelerate lookup, not serve as a second authority. Distinguish object type from value `type` and atom `form`. See [classification](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [candidate input profile](research/atomic-input-and-unit-objects-review-2026-12-09.md).
-
-A statement form, its predicate and arguments, its evidence, and its presentation do different jobs. This audit-derived taxonomy describes what each can carry, not what the runtime already implements. Start with [the five planes](#1-five-different-planes-must-remain-separate) and [the form baseline](#2-proposed-statement-form-taxonomy).
+The [open object-type catalog and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) illustrates domain relations with `studied_in` and `subdomain_of`. These proposed predicates neither add to the ten templates nor extend the [five expression forms](ATOM_SPECIFICATION.md#1-five-fixed-shapes). Their semantic signatures remain unregistered.
 
 ## Comparative semantics — research boundary
 
-Context can resolve the meaning of a sentence by referring to several surrounding statements. Distinguish the date of an event, the validity of a state, the duration of its validity, and the time of observation/reporting. Distinguish modality and operator scope from field presence. External models (LegalRuleML, AMR/UMR, MinIE, OWL-Time) provide comparison material, not governing contracts. No new property, vector kind or mandatory form is adopted by this note.
+Surrounding statements may establish whether a date describes an occurrence, a state’s validity, an observation or a report. A duration is distinct from the interval it measures. Modality and scope likewise require interpretation in context. LegalRuleML, AMR/UMR, MinIE and OWL-Time supply comparisons, not rules for the Noopedia grammar.
 
 ## Purpose and evidence status
 
-This document proposes a **minimal, explicit logical model of knowledge atoms** for Noopedia. Its immediate purpose is to make the types of statements, their properties, their links, and their possible vector representations intelligible **before** using them as assumptions in TS001 or changing the running extractor.
+This research taxonomy compares the [five planes](#1-five-different-planes-must-remain-separate) with the historical implementation examined in [Atom Model Reconstruction R1](#11-source-traceability-and-limits). The field inventories and YAML are design sketches. Use the [R2 specification](ATOM_SPECIFICATION.md) for new examples.
 
-**Status: initial research specification, not an accepted runtime contract.** A structural proposal in this document is not a claim that a table, field, validator, or operation already exists. Statements about the current implementation are based on the *Atom Model Reconstruction R1* reports and their cited code paths; those source files were not independently rerun as part of preparing this document. The R1 reports state that 49 selected offline factory tests passed; they do **not** establish general correctness of atomization, integrated SAS/CIN/SPP processing, or TS001.
-
-Use the smallest semantically sufficient construction for the task, not the fewest records or a fixed quota. Remove duplication only when required distinctions and source dependencies remain recoverable.
-
-The taxonomy describes the intended durable knowledge representation, not a list of outputs an automatic extractor must always produce correctly. A good converter is required, but a contributor must be able to encode and correct any supported meaning independently of the extractor and the intended article. Assess whether the existing forms, typed values, exact roles and relations can express and expose the intended knowledge before blaming the form model for an extraction or reader defect. See [representation and converter](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#representation-and-converter).
+The criterion for a compact representation is whether readers can recover the intended distinctions and their source dependencies. An omitted role may reflect a converter error, a limitation of the representation or a reader defect. Test these [separately](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#representation-and-converter), including whether an editor can correct the omission.
 
 ### What R1 actually found
 
@@ -31,9 +25,9 @@ The taxonomy describes the intended durable knowledge representation, not a list
 | `proposition_relation` | `TEMPORAL_UPDATE` and `CONTRADICTION` in the examined S1 path | A complete catalog of semantic, causal, logical, or interpretive relations |
 | V5.4-C `semantic` envelope | Executed **experimental** fields for subject, predicate, object, polarity, modality, attribution, time bindings, qualifiers | A production schema; V5.5 did not integrate it |
 
-R1 counted six programmatically distinguishable **shapes or link kinds**, not six mutually exclusive semantic atom types. The ten templates `BIO`, `CHRONOS`, `TOPO`, `LOGOS`, `TECH`, `ART`, `ORG`, `ETHNOS`, `PHENOMENON`, and `ARTIFACT` classify **described entities**, not atoms. `attribute_code` and `relation_type` currently accept free strings in the factory; a complete master predicate/attribute dictionary was not found.
+R1 counted six distinguishable record shapes or link kinds, not six semantic atom forms. The ten templates `BIO`, `CHRONOS`, `TOPO`, `LOGOS`, `TECH`, `ART`, `ORG`, `ETHNOS`, `PHENOMENON` and `ARTIFACT` classified the described entities. The examined Factory accepted free strings for `attribute_code` and `relation_type`; R1 found no complete predicate or attribute dictionary.
 
-The V5.4 comparison is also a design constraint: its structured-envelope arm C preserved 71.6% of the 210 inventoried source propositions on average, versus 78.9% for improved-prompt arm B; arm C also had more polarity, modality, and attribution errors and a 3.1% unsupported-record rate. Therefore **do not paste the V5.4-C envelope into production merely because it appears more structured**. The proposed logical view below is a research description to be mapped and evaluated, not a new extraction mandate.
+In the V5.4 comparison, structured-envelope arm C preserved 71.6% of 210 inventoried source propositions on average, versus 78.9% for improved-prompt arm B. Arm C also had more polarity, modality and attribution errors and a 3.1% unsupported-record rate. Additional structure did not improve preservation in this comparison.
 
 ---
 
@@ -41,7 +35,7 @@ The V5.4 comparison is also a design constraint: its structured-envelope arm C p
 
 1. **Statement form:** what shape of proposition is being expressed (attribute, relation, event, rule, composition).
 2. **Predicate and argument roles:** which property or relationship is asserted, and which entity/value fills each role.
-3. **Semantic operators and scope:** negation, modality, attribution, time, conditions, quantities, comparators, and uncertainty.
+3. **Scope and qualification:** which expressions negation, modality and attribution govern; which time, conditions, comparison basis or uncertainty apply to a binding.
 4. **Evidence and proposition links:** which source version supports what, how interpretations and propositions are connected, and which typed semantic vectors relate scoped claims.
 5. **Coordinates, embeddings and projections:** spatial or temporal values, optional learned retrieval indexes, graph layout, and perspective-specific renderings. These are not semantic vectors; none establishes truth.
 
@@ -49,21 +43,21 @@ A single atom can carry several operators, have multiple source attestations, pa
 
 ## 2. Proposed statement-form taxonomy
 
-These five logical profiles are the frozen AM001 reference and a scientific starting hypothesis, not a closed taxonomy or a decision about runtime record types. The implementation column describes the historical R1 inspection, not the state of AM001 or production. Add or simplify a form only against a distinguishing semantic case; first try the typed predicates, qualifiers and bindings already available.
+The [five forms](ATOM_SPECIFICATION.md#1-five-fixed-shapes) retain the AM001 baseline. Their sufficiency across domains remains an empirical question. The table pairs their working fields with historical R1 observations. The latter describe earlier capabilities, not R2 implementation status.
 
-| ID | Form | Essential meaning | Minimum roles | Existing implementation relation |
+| Form | Structure | Essential meaning | Working fields beyond `form`, root ID and evidence | Historical R1 observation |
 | --- | --- | --- | --- | --- |
-| `ATTRIBUTE` | Basic | Property, measurement, classification, or temporally bounded state | `subject`, `property`, `value` | Approx. factory `template_data`; S1 can hold an attribute-like proposition |
-| `RELATION` | Basic | Relation between independently identified participants | `predicate`, participant roles, direction | Factory `graph_edges` is **binary**; secondary–secondary edges can be demoted; S1 can hold relational propositions |
-| `EVENT` | Basic (proposed) | Occurrence, action, change, or process | `event_type` and typed roles; a distinct `event_ref` when reuse or disambiguation requires it; time as warranted | `CHRONOS`/`PHENOMENON` are **entity** templates; no distinct claim-level event form was found |
-| `CONDITIONAL` | Composed (proposed) | A conditional statement without asserting either component occurred | `antecedent`, `consequent`, conditional force/scope | Not structurally implemented; V5.4-C's `modality=conditional` was only a label |
-| `COMPOUND` | Composed (proposed) | A conjunction, disjunction, or other explicit logical composition | `operator`, `component_claim_refs`, scope | No claim-level structured representation found |
+| `ATTRIBUTE` | Basic | Property, measurement, classification or state | `p`, `roles` including `subject`, one `v` | Factory `template_data` approximated this shape; S1 could store an attribute-like proposition |
+| `RELATION` | Basic | Relation with directed or symmetric participant roles | `p`, `roles` | Factory `graph_edges` was binary; edges between secondary entities could be demoted. S1 could store relational propositions |
+| `EVENT` | Basic | Occurrence, action, change or process | `p`, `roles` | `CHRONOS` and `PHENOMENON` were entity templates; no distinct claim-level event form was found |
+| `CONDITIONAL` | Composed | A dependency that does not independently assert either branch | `if`, `then` | V5.4-C’s `modality=conditional` label did not encode the structure |
+| `COMPOUND` | Composed | Conjunction, inclusive disjunction or negation | `op`, `args` containing nested expressions | No claim-level structured representation was found |
 
 ### 2.1 ATTRIBUTE
 
 Examples: “The bridge is approximately 340 metres long”; “The laboratory was closed in 1990”; “The material is steel.”
 
-**Semantics:** subject → predicate → typed value, retaining units, approximate/exact/uncertain status, and any time interval or comparison basis. A state is an attribute-like claim when it does not require separate event structure. Changing a property's value does **not** automatically supersede an older value: it may refer to another date, another measurement method, or an intentionally multivalued attribute.
+A property binds a subject to a value, including any units, applicability interval and comparison basis. Preserve stated exactness or approximation separately from measurement uncertainty and reported precision. A state can be a property when it requires no separate event structure. A second value may reflect another date, measurement method or legitimate alternative rather than a correction.
 
 ### 2.2 RELATION
 
@@ -77,9 +71,9 @@ Examples: “A is located in B”; “X translated work Y”; “School A influe
 
 Examples: “Organization A built bridge B from year X to year Y”; “A council announced a possible reopening”; “A person moved from city P to city Q.”
 
-**Semantics:** an event referent with type, participant roles (`agent`, `patient`, `instrument`, `location`, etc.), temporal bounds and phases or results when supported. `EVENT` is proposed as a **logical shorthand**; it may be implemented using existing entities and linked propositions rather than a new storage record. A **process** is an event-like occurrence with duration/continuity; a **change** may be the relation between two states. Neither is required to be a new atom type.
+`EVENT` represents an occurrence with named roles, such as `agent`, `patient`, `instrument` or `location`. Preserve temporal bounds, phases and results where supported. The occurrence can also have a separate object identity. A process can be an occurrence with duration; a change can relate two states. Neither requires another expression form.
 
-An announcement of a future event is not evidence that the predicted event happened. When necessary, model **the announcement event** and **the reported possible event** separately, connected by an attributed-content link.
+For an announcement about a possible future event, distinguish the announcement from its content. Preserve the attribution and possibility without asserting that the predicted event occurred.
 
 ### 2.4 CONDITIONAL
 
@@ -91,20 +85,20 @@ Example: “If rainfall exceeds the threshold, the gates are closed.”
 
 Examples: “Either A or B”; “Both A and B”; “Not (A and B)” versus “(Not A) and B.”
 
-**Semantics:** a small expression tree of proposition references and scope-bearing logical operators. The purpose is to prevent splitting complex source expressions into **stronger or different** claims. A compound expression may contain independently reusable subclaims, but they are not independently source-supported merely because the compound was found. In the strict sense of atomicity, this is an **expression form**, not proof that its components or the composite must become separate durable atoms.
+**Semantics.** A COMPOUND contains nested expressions and their logical operator. A source can assert a disjunction without asserting either alternative separately. In the current writing profile the operands are expressions. A link to an earlier claim can be a semantic argument in one of those expressions.
 
 ### 2.6 Not fundamental statement types
 
 - `UNMAPPED` / `AUXILIARY`: **processing state** for a meaningful claim not yet safely mapped. Preserve the original claim, evidence, and any known endpoints; do not treat it as a permanent semantic class.
-- `NEGATED`, `POSSIBLE`, `REPORTED`, `APPROXIMATE`, `CONTESTED`: operators or assessment properties, not separate base types.
+- Denial, possibility, reporting, approximation and disagreement have separate meanings. Use scoped polarity or logic, modality, a report event when warranted, numeric qualification or a separately supported challenge as appropriate.
 - `DERIVED`: **derivation provenance**; any resulting claim still has one of the ordinary statement forms.
-- `QUESTION` / `UNKNOWN`: a scoped research gap or inquiry record, **not** a world-fact assertion that some value is false or null.
+- A research question records an information need. An explicit source statement that a value is unknown can use the proposed `{"unknown":true}` in an ordinary ATTRIBUTE. An absent assertion leaves that slot unfilled.
 - `BIO`, `ARTIFACT`, `CHRONOS`, etc.: entity or topic templates, not atom forms.
 - `SPP`: durable normalized-proposition role in the examined S1 line, not a sixth semantic form.
 
 ### 2.7 Expression families: coverage checklist, not additional storage kinds
 
-The five proposed forms should be evaluated against at least these **18 expression families**. A family may be implemented by a predicate or operator rather than a new statement form.
+The historical checklist groups 18 families by the distinctions a reader must recover. Its feature labels describe conceptual options, not additional R2 operators.
 
 | Family | Primary form / feature |
 | --- | --- |
@@ -131,7 +125,9 @@ This table is a **test of coverage**, not a claim that the design already handle
 
 ### 2.8 Short examples of the remaining forms
 
-The following **synthetic** sketches are about *logical meaning*, not accepted storage schema. All references are local to the illustration; provenance is abbreviated but is mandatory for claims extracted from real sources.
+The earlier taxonomy described conceptual roles with names such as `property`, `predicate`, `event_type`, `event_ref`, `antecedent`, `consequent`, `operator` and `component_claim_refs`. These labels describe the older design, not required packet keys.
+
+These synthetic sketches use historical YAML notation and local references. The abbreviated provenance illustrates where real source claims need support. For current syntax, including nested `args` rather than `components`, see the [worked R2 examples](ATOM_WORKED_EXAMPLES.md).
 
 ```yaml
 # RELATION: both endpoints are secondary entities of an unrelated article.
@@ -185,9 +181,9 @@ In a future implementation, `PROPOSITION_REF` in an `EVENT`, `CONDITIONAL`, or `
 
 **Literal content and use (proposal).** `TEXT` can be exact only with a bound representation; `STRUCTURED_VALUE` is a profiled formal/normalized value, not a byte-preserving claim; `QUANTITY` keeps typed magnitude, unit and uncertainty apart from its source spelling. Bind content/representation/evidence and exactness on the use, not by allocating a new atom or vector type per format. Keep HASH32/HASH64 as optional packed byte guards under the candidate exact expression profile, not logical atom properties that confer identity.
 
-An atom's properties are grouped, not assumed to be one flat database row. The following fields describe a **candidate logical view**. They are not asserted as production keys.
+The candidate view groups properties by function. A group can describe the assertion, its evidence, an assessment or a derived view; the field names are not R2 keys.
 
-| Group | Proposed conceptual fields | Mandatory rule |
+| Group | Proposed conceptual fields | Distinction to preserve |
 | --- | --- | --- |
 | Identity | `local_atom_ref`, `form`, `schema_policy`, `normalization_state` | Preserve candidate identity separately from normalized proposition identity; never fabricate a canonical ID |
 | Predicate | `predicate_id` or unresolved `predicate_surface`, predicate registry status | Do not normalize unknown synonyms by string similarity |
@@ -208,6 +204,8 @@ An atom's properties are grouped, not assumed to be one flat database row. The f
 
 ### 3.1 Typed value vocabulary (initial proposal)
 
+For writing, use [the constructor table](ATOM_SPECIFICATION.md#2-values). Quantities take decimal strings, date detail follows the validated date, and grouped observations use records and collections. A bare string remains literal even when it resembles a number. `type` as a classification predicate stays separate from the historical scalar tag.
+
 `ENTITY_REF`, `PROPOSITION_REF`, `EVENT_REF`, `TEXT(language, text)`, `BOOLEAN`, `NUMBER`, `QUANTITY(value, unit, precision, approximation, uncertainty)`, `RANGE(min, max, inclusivity, unit)`, `DATE/TIME`, `INTERVAL`, `GEO_POINT`, `GEO_GEOMETRY`, `CATEGORY_REF`, `COLLECTION`, and `STRUCTURED_VALUE`. No single type must be required where the source does not justify it.
 
 For quantities, **the number alone is not the fact**: 340, “340 m”, “about 340 m”, and “340 ± 5 m” have different meanings. If a source only supports a prose value, preserve the prose and mark the numeric parse unresolved rather than inventing precision.
@@ -222,12 +220,14 @@ The role catalog is a **candidate vocabulary**, not an assertion that all roles 
 
 ### 3.3 Polarity, modality, and source stance are not interchangeable
 
-- **Polarity:** whether a *proposition* is affirmed or negated; preserve scope (“not all” ≠ “none”). Production factory mostly represents this lexically (`does_not_*`), while S1 has a structural `polarity` slot (fixtures use `pos`). V5.4-C used `affirmed|negated`; there is no implemented shared mapping.
-- **Modality:** asserted, possible, alleged, reported, counterfactual, obligatory, etc. The V5.4-C enum is **experimental**; S2.1 currently hardcodes `asserted` in one path.
-- **Source stance:** the source's relationship to a proposition — S1 currently permits `SUPPORTS|CONTRADICTS|REPORTS`. `REPORTS` must not become `SUPPORTS`, and `SUPPORTS` does not establish world truth.
+- **Polarity:** whether a proposition is affirmed or denied, with its scope (“not all” ≠ “none”). R1 observed mainly lexical Factory encodings (`does_not_*`), a structural S1 `polarity` slot (`pos` in fixtures) and V5.4-C’s `affirmed|negated`. It found no shared mapping.
+- In the historical V5.4-C and S2.1 experiments modality labels included such readings as `asserted` and `reported`. Use the [working stance rules](ATOM_SCOPE_AND_QUALIFICATIONS.md#3-modality-estimates-and-unspecified-holders) for new examples.
+- **Source stance:** the source’s relationship to a proposition. The examined S1 contract permitted `SUPPORTS|CONTRADICTS|REPORTS`. `REPORTS` must not become `SUPPORTS`, and `SUPPORTS` does not establish world truth.
 - **Assessment status:** the evaluator's view of source entailment, admission and independent origins; it is a separate set of decisions, not a modal operator in the source.
 
 ### 3.4 A minimal conceptual atom instance
+
+This historical YAML sketch separates assessment from attribution. Its numeric `value`, operators and `null` placeholders are not R2 value syntax.
 
 ```yaml
 # SYNTHETIC research illustration — NOT a factory/S1 runtime schema.
@@ -319,7 +319,7 @@ The word *link* is ambiguous. A source citation, a world relation, a logical rel
 
 ### 5.1 Source and attestation links — implemented counterparts
 
-| Relationship / data path | Current evidence | Meaning |
+| Relationship / data path | R1 evidence | Meaning |
 | --- | --- | --- |
 | `DOC → VER → representation → SEG/SAS` | S1 `schema.sql`; SAS (`ass`) byte span and quote digest | Exactly which captured source version contains the text |
 | `SAS ↔ CIN` (`cin_ass`) | S1 `store.py`, CIN requires at least one SAS | Which source assertion an interpretation depends on |
@@ -328,9 +328,13 @@ The word *link* is ambiguous. A source citation, a world relation, a logical rel
 | `source_reference` / `document_link` / `candidate` / `resolution` / `quote_match` | S1 source registry | Citation and document relationships, including potentially dependent sources |
 | `selection → obligation → output_binding` | S1 output path | How a generated statement is bound to a selected proposition and particular attestation |
 
-**SAS** means source assertion. The existing runtime table `ass` stores its anchor; the documented term does not rename the table.
+SAS denotes a source assertion. The S1 table `ass` stored its anchor.
 
 ### 5.2 Links between normalized propositions
+
+A `ref` selects an object, `part` selects a value binding, the proposed `atom` selects an expression in a fixed revision and `e` supplies documentary support. A citation cannot imply agreement. A [challenge to a commission decision](ATOM_WORKED_EXAMPLES.md#committee) is an asserted event that needs its own warrant. No additional inverse predicate has to be written into its target.
+
+The following names belong to the design proposed after the R1 audit. For example, `CAUSES` here is a proposed proposition link. The [vector catalog](ATOM_VECTOR_RELATION_CATALOG.md) separately describes `CAUSE_TO` and its converse. Similar names do not establish an executable mapping.
 
 | Proposed link kind | Direction | Already in R1 implementation? | Meaning and guard |
 | --- | --- | --- | --- |
@@ -448,7 +452,7 @@ Do **not** introduce a new global ID algorithm before reviewing the existing `SE
 
 ## 8. Mapping the design to existing software
 
-| Proposed logical component | Current factory line | S1 / INT line | What remains unresolved |
+| Proposed logical component | Factory in R1 | S1 / INT in R1 | What remains unresolved |
 | --- | --- | --- | --- |
 | Attribute | `template_data` | SPP semantic tuple can hold attribute-like propositions | Predicate dictionary and unit/precision |
 | Relation | `graph_edges`, `unmapped_claims` | SPP with referents and support | Secondary–secondary preservation, direction, n-ary roles |
@@ -484,15 +488,15 @@ The R1 report defined **NC01–NC12**. The following is a **design checklist**, 
 | NC11 | “Approximately 340 m” → exact 340, no unit | quantity and uncertainty |
 | NC12 | Secondary–secondary relation lost or misattached | argument roles, lossless preservation |
 
-R1 reports that the offline factory batch passed **49 tests**. It also reports that several controls are only partially covered, have no direct unit test, or have not been executed, including **NC05, NC07, NC09, NC11**. The 49 passing tests must not be presented as approval of this proposed atom model.
+R1 reported 49 selected offline Factory tests passing. NC05, NC07, NC09 and NC11 were among controls with partial coverage, no direct unit test or no execution. The batch did not establish general atomization quality, integrated SAS/CIN/SPP processing or TS001.
 
 ---
 
 ## 10. Decisions to make before TS001 data construction
 
-The following **proposed design review gates** are not a request to run new LLM experiments immediately. Their aim is to prevent TS001 from embedding accidental assumptions into its fixtures.
+The proposed TS001 fixtures depend on explicit choices about meaning, support and implementation. Unsettled assumptions must remain visible when interpreting any future result.
 
-| Decision | Proposed initial rule | Still needs design approval |
+| Topic | Proposed starting point | Open design question |
 | --- | --- | --- |
 | Atom forms | Use the five AM001 reference profiles as a testable baseline | Whether a distinguishing case warrants changing the vocabulary or choosing a different runtime encoding |
 | Unmapped claims | Preserve as candidates with evidence, do not treat as a final atom type | How and when to promote them to structured representations |
@@ -508,11 +512,11 @@ The following **proposed design review gates** are not a request to run new LLM 
 
 Before running TS001, specify at least one fully worked, source-anchored candidate for each basic form and one hard counterexample per meaning-bearing operator. Cases should include a multivalued predicate, an attributed possible event, a time/condition distinction, a quantified measurement, a true contradiction and a mere difference in reporting scope. Freeze the *model description* and fixture semantics for review; only then evaluate implementation.
 
-**TS001 remains `NOT_RUN`.** It tests whether arbitrary, unordered source-grounded knowledge can be assembled into new narratives; the present document only defines what must count as a meaning-preserving input. The model may change after counterexamples, but changes must be recorded transparently rather than silently recasting historical test outcomes.
+**TS001 · `NOT_RUN`.** The proposed test asks whether unordered, source-grounded knowledge can be assembled into new narratives. Future changes to the input model must remain distinguishable from the rules used to obtain earlier results.
 
 ## 11. Source-traceability and limits
 
-This proposal is grounded in the supplied *Atom Model Reconstruction R1* materials:
+The internal *Atom Model Reconstruction R1* audit comprises six reports:
 
 - `01_IMPLEMENTATION_MAP.md` — three code lines, schema paths, SAS/CIN/SPP semantics and update keys.
 - `02_ATOM_PROPERTIES_INVENTORY.md` — actual fields, types, validation, and experimental envelope.
@@ -540,4 +544,4 @@ LR09 MinIE distinguishes compact surface triples from semantic annotations. For 
 ## S08 research synthesis — semantic granularity and address roles (non-normative)
 Minimality concerns semantic sufficiency, not word count. LR14/36 node/edge vs atom distinction, LR05 context sufficiency and LR09 annotation limits support treating predicates, participants, operand addresses, qualifiers and references separately. Event identity does not entail claim equivalence. Typed graph vectors are not embeddings; a numeric index can propose candidates, not truth, causal or identity evidence. Preserve scoped negation/modality and source-defined obligations even when represented through necessary dependencies. Unified crosswalk (internal). No new property, atom form or vector adopted.
 
-The the AUTONOMOUS DEV contrasts distinguish zero L on defective automatic R1 records from 5/6 typed links on a valid fixed R2 roster. R5 showed that source-supported text or a joint gloss is not an address for a valid endpoint. R6 rejected two original proposals from the derived RT02 graph while retaining the originally proposed joint V13. Structural filtering is not semantic grading, and the result does not speak to numerical embedding quality.
+In the AUTONOMOUS DEV comparison, defective automatic R1 records yielded zero L, whereas a valid fixed R2 roster yielded 5/6 typed links. R5 showed that source-supported text or a joint gloss is not an address for a valid endpoint. R6 rejected two original proposals from the derived RT02 graph while retaining the originally proposed joint V13. Structural filtering is not semantic grading, and the result does not speak to numerical embedding quality.

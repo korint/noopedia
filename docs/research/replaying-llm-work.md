@@ -7,7 +7,7 @@
 
 ## Question
 
-Most LLM research output is a black box: you can inspect the final artifacts, but you cannot re-execute the reasoning that produced them. WP6 asked whether a study whose verdicts come from a local LLM can still be *verified* by an independent party who has no model access at all — by replaying the study from its logged inputs and checking that every computed artifact comes back byte-identical.
+WP6 examined which outputs an independent reviewer could reproduce byte for byte from the recorded requests and responses of a local LLM. The reviewer had no access to the model. The study distinguishes recomputation from logged inputs, verification by hash alone and fresh inference.
 
 ## Method
 
@@ -20,22 +20,20 @@ WP6's evaluation produced a full ledger: every model-facing request and response
 ## Observations
 
 - **Portable verify** (independent reviewer, no upstream access, no model): authenticates against the pin, consumes **492** of 645 unique ledger keys, replays **11 of 19** members byte-identically (metrics, per-case verdicts, controlled/heldout sets, red-team cases, the Experiment R series), and hash-verifies the 6 real-corpus members that need the pinned upstream to re-execute. **Zero live model calls.**
-- **Full verify** (on the original server, pinned upstream available): consumes **636** keys and genuinely replays **17 of 19** members byte-identically; the 9 archival keys consumed by nothing are declared, not hidden.
+- **Full verify** (on the original server, pinned upstream available): consumes **636** keys and reproduces **17 of 19** members byte for byte. The ledger identifies 9 unused archival keys.
 - **Tamper probes (actual exit codes):** append bytes to a metrics file → exit 1 before any canonical mutation; remove a member → 1; substitute a consistent-looking member → 1; mutate a replayed series → 1; duplicate a manifest key → 1; path traversal → 1; truncated ledger → 1. Authentic verify → 0.
 - **Test suites (study's own runs):** 30/30 V4 closure (20 targeted + 10 adversarial mutations), 23/23 base WP6, 68/68 earlier corrective tests — 121 total.
 - **Independent re-verification, as reported in the archived acceptance summary:** the portable audit re-ran the closure and base suites and **52 of 68** earlier corrective tests. **16 of those 68 were not independently re-run** because they require upstream pins/data unavailable on the audit host. Those 16 stand as reported by the study, not as independently repeated. 32 human-review units remained unadjudicated at acceptance.
 
 ## What failed or remained unresolved
 
-- The 16 un-replayed upstream runs are the study's honest boundary: they were passed in the study's own regression run, but no independent party re-executed them. If the pinned inputs are not recovered, they cannot be — and no claim of independent repetition should be made.
+- The study reported passing results for 16 upstream tests that the independent reviewer could not repeat without the pinned inputs.
 - Full real-corpus replay requires the pinned upstream on the original server; a portable reviewer necessarily gets `HASH_VERIFIED_ONLY` labels for those 6 members.
 - Temperature 0 reduces but does not eliminate variance, so fresh-inference determinism is not promised; the claim is replay determinism from the logged ledger.
 
 ## What this establishes — and what it does not
 
-Established: LLM-produced research output can carry a verifiable attestation that an independent party can check with zero model access — authenticate before replay, byte-compare what is replayed, and label honestly what is only hash-verified; and tampering is detected, never healed.
-
-Not established: independent verification of the 16 un-replayed runs, or that the underlying semantic verdicts are *correct* — replay attests to the integrity and reproducibility of the recorded computation, not to the truth of the judgments.
+For this ledger, the portable reviewer could authenticate the package before replay and reproduce 11 members without a model call. The tested mutations caused verification to fail without rewriting the canonical evidence. Agreement at the byte level verifies the recorded computation within this scope; it cannot establish that the model's semantic judgments were correct.
 
 ## Next experiment
 

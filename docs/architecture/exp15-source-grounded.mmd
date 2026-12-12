@@ -1,0 +1,47 @@
+flowchart TD
+  accTitle: Keyless operational admission and separate EXP-15 evaluation
+  accDescr: Six exact windows, strict form, bounded keyless admission and one-way SHA handover.
+  SRC["Exact W1–W6 windows and provenance<br/>exp15.sources"]
+  VIEW["Neutral addressable representation<br/>build15.load_corpus / request"]
+  M["LAN Qwen / S0 · A, C1 and C2<br/>raw + intent + receipt · exp15.transport"]
+  W["Strict local wire<br/>wire15.adapt · exp15.wire"]
+  I["Ordered admissible C1<br/>CHECKED.json · exp15.transport"]
+  G["Exact graph + source + neutral task<br/>operate15.run · exp15.operate"]
+  S["Temporary directory with 3 files<br/>Landlock + seccomp · isolate15.run"]
+  A["Documentary admission in a narrow class<br/>admit15.run · exp15.admit"]
+  R["Separate confirmations, partial and refusals<br/>no publication authority"]
+  X["STOP: no independent typed crosswalk<br/>AUTO: native and response not issued"]
+  O["OPERATIONAL + SHA + first boundary<br/>exp15.operation"]
+  subgraph E["Research surface: only after result is fixed"]
+  K["Pre-pinned closed key and criteria<br/>exp15.eval_prelock"]
+  Q["evaluator15.score / timestamp-only diagnostic<br/>exp15.evaluator"]
+  Z["Score + separate semantic evaluation<br/>not operational input"]
+  end
+  subgraph N["Separate constructive checks"]
+  REF["EXP‑14 archive: authored and prior KEY control"]
+  PG["PostgreSQL 16.15 · native15.sh<br/>exp15.native"]
+  L["Act withdrawal ≠ content withdrawal<br/>history, invalidation, reuse"]
+  end
+  SRC --> VIEW
+  VIEW --> M
+  M --> W
+  W --> I
+  I -->|"C2 only, without recovery"| M
+  W --> G
+  G --> S
+  S --> A
+  A --> R
+  A --> X
+  R --> O
+  X --> O
+  K --> Q
+  O -->|"one-way SHA handover"| Q
+  Q --> Z
+  REF --> PG
+  PG --> L
+  classDef source fill:#dbeafe,stroke:#1d4ed8,color:#0c1e39
+  classDef check fill:#ede9fe,stroke:#6d28d9,color:#1e1239
+  classDef refused fill:#fff3dc,stroke:#b45309,color:#402100
+  class SRC,VIEW,I,REF source
+  class W,A,S,K,Q check
+  class X,L refused

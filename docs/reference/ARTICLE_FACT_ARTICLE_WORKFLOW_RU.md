@@ -1,6 +1,6 @@
 # NOOPEDIA 2.0 — Articles ⇄ Atomic Facts Workflow
 
-**Current owner clarification, 9 December 2026.** Knowledge, including names, broad classification and the specific object type, is stored in atoms. The ten templates and the specific type guide research, editing and presentation; they are neither separate storage schemas nor a prohibition on other properties. Celsius is `TECH / measurement_unit`. The input validator checks structure, normalized values and typed reference resolution; a zero-atom result is valid, and invalid data is retained in RAW outside admitted atoms. The older rules for particular experimental converters below are retained for historical context and do not supersede these principles. See the [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [results](../research/atomic-input-and-unit-objects-review-2026-12-09.md).
+**Architectural clarification, 9 December 2026.** Knowledge, including names, broad classification and the specific object type, is stored in atoms. The ten templates and the specific type guide research, editing and presentation; they are neither separate storage schemas nor a prohibition on other properties. Celsius is `TECH / measurement_unit`. The input validator checks structure, normalized values and typed reference resolution; a zero-atom result is valid, and invalid data is retained in RAW outside admitted atoms. The older rules for particular experimental converters below are retained for historical context and do not supersede these principles. See the [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [results](../research/atomic-input-and-unit-objects-review-2026-12-09.md).
 
 **Document version:** V4.7 · 2026-10-22
 
@@ -26,8 +26,6 @@ Input and output are deliberately asymmetric: the original text is decomposed in
 - Conflicting values must not be averaged merely to produce smooth prose. Unresolved disagreement is itself knowledge.
 
 For news, atoms must preserve temporal coordinates at least wherever they differ: event/effective time, publication time, observation/capture time. A new current value does not erase the historical one.
-
-<a id="31-topic-independent-atomization--normative-principle"></a>
 
 ### 3.1. Topic-independent atomization — normative principle
 

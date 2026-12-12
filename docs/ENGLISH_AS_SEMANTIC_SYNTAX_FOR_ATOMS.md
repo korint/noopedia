@@ -1,28 +1,28 @@
 # Noopedia — Natural Language as Semantic Syntax: The English Example
 
-**Language boundary — 9 December 2026.** A shared atom structure should represent the same knowledge independently of source or output language. Short English machine keys are a candidate convention, not a requirement to translate every original claim or treat English labels as identity. Names, usage and language-specific expressions that are themselves knowledge belong in attributed atoms; generated translations are display representations unless independently grounded. The bilingual water trials retain useful shared typed values but also demonstrate missing role bindings and differing qualification structures. [Evidence](research/atomic-input-and-unit-objects-review-2026-12-09.md).
+**Research note.** “The wind started blowing” identifies an onset. “The wind was blowing” describes an ongoing process. A representation that retains only the participants and the verb loses a distinction that matters to a reader asking when the wind began. The [R2 working specification](ATOM_SPECIFICATION.md) defines expression structure; the examples here test what an interpretation needs to preserve.
 
-**Status:** RESEARCH/DESIGN NOTE — NOT A CANONICAL SCHEMA, NOT A PRODUCTION FEATURE.\
-**Scope:** meaning-preserving atomization and reconstruction; an English-language worked example, with principles that should be evaluated for other languages.\
+The [bilingual water trials of 9 December 2026](research/atomic-input-and-unit-objects-review-2026-12-09.md) recovered some typed values across languages but differed in qualification structure and missed role bindings. Short English keys are a possible notation, not identifiers for the things named. A source attesting a name or usage supplies knowledge about language. A translation produced solely for display supplies no independent attestation.
+
 **Related:** [Atom Types, Properties, Links, and Vectors](ATOM_TYPES_PROPERTIES_LINKS_AND_VECTORS.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md).
 
 ## 1. The analogy: English can be read as if it were a programming language
 
-Natural-language sentences have syntax that carries instructions for **how a proposition must be interpreted**. In English, negation, conditionals, word order, possessives, tense, aspect, phrasal verbs, quantifiers and reference to earlier expressions can change what a sentence asserts. In that limited sense, English may be analyzed **like a program**: the words and grammatical constructions are a source notation; the atomizer is an interpretive parser; atom forms, roles and qualified expressions are a proposed semantic intermediate representation; the assembler generates an alternative rendering.
+The compiler analogy concerns the separation of source notation, intermediate representation and output. An interpreter uses grammatical cues to recover roles, dependencies and scope; an assembler can then express those meanings in different words. Unlike a formal program, a passage may support several readings even after its syntax has been resolved. Atomic boundaries follow the knowledge expressed, not the words or clauses.
 
-This is a **methodological analogy, not a classification**. English is a natural language, **not** a formal programming language. It is often ambiguous, context-dependent and underspecified. Noopedia cannot simply execute it under fixed rules, infer an unmentioned cause, or treat one automatic parse as certified truth. The same proposal applies to other natural languages, whose grammatical systems may encode distinctions differently. English is a worked example, not a privileged ontology or required source language. Atomization targets units of knowledge, not lexical or grammatical units. Treat a language-specific cue as evidence about the instance, and a named experimental predicate as a scoped convention unless the rule can be justified by semantic roles, scope and typed dependencies. The [CR-08 study](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) checks both equivalent EN/RU/FR forms and similar-looking non-equivalent contrasts; a grammar rule or same-shaped graph alone cannot license a merge. In [the R10 DEV study](RESEARCH_TESTS_AND_RESULTS.md#cr-08--am002-autonomous-r10), supported relative event time could be readable in raw output yet rejected by its legacy qualifier path; nested attribution and focal certainty raised distinct representation or reading issues. The observed successes on two fixed graphs demonstrate neither automatic cross-language invariance nor a universal contract.
+[CR-08](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) compares equivalent English, Russian and French expressions with superficially similar expressions that differ in meaning. A common graph shape alone cannot establish equivalence. In [R10 DEV](RESEARCH_TESTS_AND_RESULTS.md#cr-08--am002-autonomous-r10), a relative event time appeared in raw output but could fail the earlier qualifier check. Nested attribution and the certainty of the focal claim posed separate problems of representation and interpretation. Success on two fixed graphs leaves automatic transfer across languages unresolved.
 
 ```text
 Immutable source bytes + language + context
     -> surface analysis (expressions, grammatical cues, ambiguity)
     -> semantic interpretation (SAS -> CIN; keep alternatives/unknowns)
     -> five existing atom forms + roles + scoped operators + evidence
-    -> content planning (molecules AND eligible standalone atoms)
+    -> content planning (direct use of atoms, optionally via molecules)
     -> new text, without access to the original wording
     -> semantic fidelity / source entailment / world warrant: distinct checks
 ```
 
-A *source map* analogous to a compiler's source-location mapping is useful: every source-derived atom should point to an **immutable source version and UTF-8 byte span** `[source_id, start_byte, end_byte)`, when such an anchor exists. A located quotation is not, by itself, proof that the atom is entailed by the passage.
+For text, a [source map](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md) can associate a source version with a half-open UTF-8 byte interval `[start_byte, end_byte)`. Locating the quotation and checking whether it supports the interpretation are separate tests.
 
 ## 2. English constructions that carry semantic instructions
 
@@ -42,7 +42,7 @@ An English verb's surface form and the claim's **actual temporal reference** are
 
 ## 3. Candidate meaning-preserving atomic properties
 
-The following is a **conceptual inventory**, not a new JSON contract. Existing `arguments`, `qualifiers`, roles, `polarity`, `modality`, `time`, source metadata and unresolved-reference mechanisms should be used first. New field names below are **candidates to test**, and their presence in this document does not authorize schema migrations or new canonical predicates.
+The table inventories distinctions a source can express. The [common writing profile](ATOM_SPECIFICATION.md) uses named roles, `ctx`, `mode`, `by` and `polarity` at their supported sites. Analysis of English aspect or tense introduces no mandatory field. For example, “A believed the gates had not closed” and “A did not believe the gates had closed” require different placement of negation. [Worked scope rules](ATOM_SCOPE_AND_QUALIFICATIONS.md)
 
 | Semantic concern | Candidate representation / carrier | Acceptance constraint |
 | --- | --- | --- |
@@ -55,11 +55,11 @@ The following is a **conceptual inventory**, not a new JSON contract. Existing `
 | Inter-sentence links | Accepted evidence-backed link; otherwise explicit/unresolved/inferred **presentation** relation with provenance | No `CAUSE_TO` from mere temporal or topical adjacency |
 | Recovery and evaluation | Original expression, unresolved alternatives, normalized interpretation, source support and output fidelity checked separately | Word-level match is neither semantic fidelity nor factual truth |
 
-The five existing logical forms—`ATTRIBUTE`, `RELATION`, `EVENT`, `CONDITIONAL`, `COMPOUND`—remain sufficient as the **starting hypothesis**, not a demonstrated universal guarantee. Avoid adding a sixth form merely to encode English aspect or possession. If a contrast cannot be represented without losing truth conditions, record a reproducible **representation gap** and propose only the smallest scoped change, separately from a production decision.
+The five expression forms are `ATTRIBUTE`, `RELATION`, `EVENT`, `CONDITIONAL` and `COMPOUND`. Their adequacy for a particular contrast is an empirical question. A reproducible representation gap requires two readings that differ in meaning and an account of why the available vocabulary, roles and scope cannot distinguish them. The analytical labels in the table are not additional R2 fields.
 
 ## 4. The statement “English is like a programming language” as an atom
 
-If a source makes this analogy, it must not be normalized into `English IS_A programming_language`. A defensible interpretation is a **qualified, attributed comparison**, for example:
+A comparison on one dimension does not entail class membership. The earlier synthetic sketch below separates the dimension of comparison from attribution and evidence. Its YAML keys illustrate the analysis, not the R2 grammar.
 
 ```yaml
 # CONCEPTUAL SYNTHETIC EXAMPLE — NOT CURRENT SCHEMA OR ESTABLISHED WORLD TRUTH
@@ -75,7 +75,7 @@ source: {source_version_ref: "required for a source-derived claim", byte_span: "
 status: INTERPRETATION_CANDIDATE
 ```
 
-This preserves the **analogy's scope** instead of falsely classifying English as software. Here an English sentence is also an object of knowledge; elsewhere English is a *source language* through which statements about other objects are expressed. These roles must not be conflated.
+Here English itself is the subject of the comparison. In an English report on the weather, English is the language of the source; the event under discussion is meteorological.
 
 ### Context can determine the semantic parse
 
@@ -85,7 +85,7 @@ See [external references](RELATED_RESEARCH_AND_REFERENCES.md) LR04–LR06 (decon
 
 ## 5. Minimal experimental method and boundaries
 
-Use a few **short contrast pairs first**, then two- or three-sentence paragraphs. Compare a faithful authored or corrected representation with the unchanged automatic route, and reconstruct **without original source text**. Evaluate **Correct / Partial / Incorrect** against the intended meaning and actual input separately; use qualified AI reviewers and deterministic structural checks for current DEV work. Human reader evaluation is a later activity, not a prerequisite for these studies. Maintain a separate structural checker for each loss-prone distinction, but never report a lexical-marker PASS as complete semantic support.
+The proposed experiment begins with minimal contrasts and then adds two- or three-sentence contexts. Compare an authored or corrected representation with the unchanged automatic route. Reconstruct from each without giving the assembler the source wording. Grade the result twice (`Correct`, `Partial`, `Incorrect`): against the intended interpretation and against what the assembler actually received. A faithful rendering of deficient input can pass the second test and fail the first. DEV evaluation uses AI reviewers and deterministic structural checks for individual distinctions. Lexical matches alone cannot establish semantic fidelity; human reader evaluation remains a separate study.
 
 For diagnostics, distinguish:
 
@@ -96,9 +96,9 @@ For diagnostics, distinguish:
 5. **Unsupported addition:** an agent, cause, attribution, date or other claim was added without source support.
 6. **Unresolved ambiguity:** the source does not determine a unique interpretation.
 
-The AM002 MINI-01/MINI-02 exploratory reports motivate these questions (possession, phase, tense, onset, attribution and unsupported causal links); they do **not** by themselves validate this proposed property inventory. Keep frozen AM001 and historical results unchanged. This document records a design perspective to test—not an instruction to deploy or silently expand the canon.
+The AM002 MINI-01/MINI-02 exploratory reports motivate the tests of possession, phase, tense, onset, attribution and unsupported causal links. They did not validate the proposed inventory or change the frozen AM001 contract.
 
 
 ## S05 research note — lexical reduction versus semantic operator relocation (2026-11-25)
 
-MinIE (LR09) provides an example of separating the surface predicate from negation, possibility, attribution and quantity annotations. Its “safe” mode is a heuristic, not a universal semantic-preservation proof. Natural-language syntax can encode an essential modifier (e.g. a restricted class, event phase, a joint condition or negation of a quantifier); a shorter surface expression is acceptable only if the same meaning is carried by the existing scoped roles/operators and resolvable dependencies. Treat source spelling/grammar and immutable byte evidence separately from the interpreted obligation. The English-as-program analogy is methodological: ambiguity and context prevent assuming a deterministic operator parse. LR47 evaluates local clauses and may ignore enclosing condition/negation; do not use that local rule for full-source fidelity. operator and granularity proposal (internal). No new grammatical fields, prompts or gates.
+MinIE (LR09) separates the surface predicate from annotations for negation, possibility, attribution and quantity. Its “safe” mode is heuristic. Shortening a phrase preserves meaning only when the representation retains the relevant restriction and its scope. For example, “not all” cannot be reduced to a negative predicate on every member of the class. LR47 evaluates local clauses and may omit an enclosing condition or negation. A local match therefore cannot establish fidelity to the full passage. The internal proposal on operators and granularity concerns this evaluation problem.

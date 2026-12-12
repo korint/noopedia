@@ -1,12 +1,43 @@
 # Noopedia — Research Glossary
 
-**R5 terminology:** [Concrete object type and Knowledge Tree](../OBJECT_TYPES_AND_KNOWLEDGE_TREE.md). **Concrete object type:** open specialization of a broad template, represented by mandatory classification knowledge. **Knowledge domain:** proposed ordinary object representing a field of inquiry; **Knowledge Tree:** proposed navigational projection of supported domain relations, distinct from the fourteen layers and from the template/type classification. The full original 14-domain taxonomy is to be recovered.
+For current notation, see the [R2 specification](../ATOM_SPECIFICATION.md). Vocabulary specific to earlier experiments appears under the study name. A research term does not by itself establish an implementation requirement.
 
-**Current terminology (9 December 2026).** [Structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification). **Object** = identity/referent, not a parallel fact record. **LID** = proposed stable technical logical identifier, not a natural-language name. **Template** = meaningful broad classification of subjects of human perception and inquiry, used for research/editor/default display (`TECH` etc.); **Layer** = one of fourteen complementary organizational, perspectival, derived or evidential dimensions, grouped as AXIS, VIEW, ASPECT, DERIVED and ATTACHMENT; **object type** = more specific classification (`measurement_unit`); both represented by mandatory atoms. **Form** = one of the five atomic structural profiles, independent of object class. **Naming atom** = ordinary knowledge atom for language-specific names/aliases, with usage and evidence. **UNITS** = derived selection of admitted unit objects; **unit reference** = stable selected object ID, not arbitrary spelling. **RAW / invalid_format** = preserved unadmitted candidate, not an atom form. **Input validator** = deterministic normalization, structure and reference checks, not truth/entailment assessment.
+## Objects and classification
 
-This glossary explains terms used in the current concept, research, and design documents. It does not define a running API, approved storage schema, licensing policy, or governance contract. Terms used only by the historical architecture and operational notes are not carried forward as requirements.
+| Term | Meaning |
+| --- | --- |
+| Knowledge | Content available for inquiry, with its basis, interpretation and limits. Recording a historically held belief need not endorse it. |
+| Knowledge object | The referent to which knowledge relates. A person, event, unit or context can have ordinary atoms. Names, classifications and descriptions belong in atoms; an index or header is a derived aid. |
+| Technical identity | An identifier or address selects a referent, record or occurrence in a stated domain. A proposed logical identifier (LID) can survive changes of name. |
+| Semantic identity | Sameness of meaning under a specified interpretation, including relevant roles, context and scope. Matching strings, addresses or numerical values alone cannot establish it. |
+| Template and object type | Broad class and more specific classification, both represented as knowledge. For Celsius these are `TECH` and `measurement_unit`. The [ten templates](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md) guide inquiry and display. |
+| Layer | One of fourteen complementary dimensions of organization in five groups: AXIS, VIEW, ASPECT, DERIVED and ATTACHMENT. [Layers](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md) are independent of expression form. |
+| Knowledge domain and Knowledge Tree | Proposed ordinary objects for fields of inquiry and a [navigational view](../OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) of their supported relations. Neither is a synonym for a layer. |
+| Naming atom and unit reference | A name is a language-dependent claim about a referent. A unit reference selects the unit object. `UNITS` denotes a derived selection of eligible objects. |
+| Input validator | Checks structure, normalization and references within its profile. `RAW` or `invalid_format` denotes a retained candidate outside admission, not a sixth form. |
 
 ## Meaning, records, and evidence
+
+The [atom specification](../ATOM_SPECIFICATION.md) uses the following distinctions.
+
+| Working term | Meaning |
+|---|---|
+| Value and component | A value supplies content in an expression. A component is an addressable part of a structured value; it need not be an independent assertion. |
+| Binding | A value used in a specific function with its context, commitment and warrant. |
+| Assertion and proposition | An assertion commits a speaker or source to content. A proposition is the content under consideration. It may also occur under a condition or within a denial. |
+| Context and qualification | Context fixes circumstances needed to interpret an expression. A qualification adds a claim about a specified target. See [local scope and `qual`](../ATOM_SCOPE_AND_QUALIFICATIONS.md). |
+| Modality and polarity | Modality concerns possibility, necessity and related commitments. Polarity concerns affirmation or denial. “Possibly not” and “not possibly” differ in scope. |
+| Approximation and measurement uncertainty | “About 10” marks an approximation. A reported standard uncertainty quantifies dispersion under a measurement model. Neither supplies the other. See [scientific values](../ATOM_WORKED_EXAMPLES.md). |
+| Documentary source and version | A source is an identifiable work or record. A version fixes the state consulted. The evidence used for a particular interpretation can comprise several locations in that state. |
+| Contradiction and alternative interpretation | Claims contradict when they cannot jointly hold under the same applicable conditions. Alternative interpretations can instead reflect unresolved reference or scope; they need not contradict. |
+| Constituent and member | A constituent fills a function within one record. A member repeats a function in a collection. A reading can itself be a record |
+| Observation | A particular act or result of observing, distinguished by its referents, basis and relevant circumstances. Equal dates or magnitudes alone cannot identify it |
+| Root handle and correspondence | A short name for one pinned root in a view, plus the system’s mapping when a new packet changes local names or an edit changes a path |
+| Component and whole-expression reference | `part` identifies a value through an ATTRIBUTE. The proposed `atom` identifies the complete root expression, including a conditional or compound |
+| Qualification target | A local set of one or more scoped bindings about which a single additional assertion is made |
+| Evidence alias and support | A supplied marker resolves to evidence in a particular version. A reviewed association identifies which interpretation warrants which commitment |
+| Excerpted view | A selection that retains the material necessary for a particular request, with its limits known to the reader |
+| Constructor and classification | A constructor determines how to read a value. The predicate `type` identifies an object's more specific class. The broader classification uses `template` |
 
 | Term | Meaning and boundary |
 | --- | --- |
@@ -17,7 +48,7 @@ This glossary explains terms used in the current concept, research, and design d
 | **CIN — contextual interpretation** | A reading of a source assertion that resolves, or explicitly leaves unresolved, referents, roles, attribution, modality, scope, and time. |
 | **SPP — normalized proposition** | A normalized, source-grounded meaning that can be compared and reused. Normalization is not independent confirmation or admission as fact. |
 | **Minimally sufficient representation** | Keep the fewest units, roles and links that preserve the required supported distinctions and dependencies. Fewer fields are not an improvement if they conflate different answers; more fields are not an improvement if they repeat one meaning. |
-| **Baseline form** | `ATTRIBUTE`, `RELATION`, `EVENT`, `CONDITIONAL`, or `COMPOUND` in the frozen AM001 reference. The set is a research hypothesis, not a limit or a required physical schema. |
+| **Baseline form** | `ATTRIBUTE`, `RELATION`, `EVENT`, `CONDITIONAL`, or `COMPOUND` in the frozen AM001 reference. R2 retains these five expression forms. Their adequacy beyond the studied cases is an open question; they do not prescribe storage tables. |
 | **Evidence anchor** | A locator in an identified source representation and version. Exact quote identity checks the anchor; it does not show that the evidence entails the claim. Coordinate units are part of the locator convention. See the [source registry proposal](../SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md). |
 | **Source support** | Evidence that a source expresses a given meaning. Distinct from reliability, independent corroboration, and truth in the world. |
 | **Source independence** | Independence of origin for the claim and scope under study. Different documents, URLs or source IDs do not certify independent origins; unknown does not mean dependent. See [Source Independence](../research/source-independence.md). |
@@ -30,6 +61,8 @@ This glossary explains terms used in the current concept, research, and design d
 
 ## Composition and perspectives
 
+**Accumulation** integrates observations, support and corrections while retaining distinctions and historical references. **Retrieval** selects material for a question, including necessary context and dependencies. **Reconstruction** expresses the supported meaning in a new answer, article or other representation. A correct selection can still yield an incorrect sentence.
+
 | Term | Meaning and boundary |
 | --- | --- |
 | **Predicate and semantic role** | A predicate expresses the relation, state, or event being described. Roles specify what the participants or expressions contribute to that predicate. A role is not a claim about independent evidential status. |
@@ -37,7 +70,7 @@ This glossary explains terms used in the current concept, research, and design d
 | **Semantic whole** | Meaning whose material parts or dependencies must be understood together in its scope; it need not have stored membership. |
 | **Intrinsic molecule** | A potentially overlapping structure arising from exact internal references, bindings and eligible typed links, independent of questions and templates. Sharing a member creates neither a new assertion nor another evidence source. See the [composition model](../KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md). Formation is optional for ordinary reconstruction; a molecule need not be a fixed stored object. |
 | **Task-relative view** | A selection of atoms, constituent uses and molecular structures for a question or template. It can supplement molecular access with full-graph retrieval without redefining intrinsic membership. |
-| **Entity template** | A schema or set of applicable questions about an entity class. Applicability does not supply an answer. |
+| **Entity template** | An object classification used to select relevant questions. It neither supplies their answers nor prohibits other properties. Earlier schema proposals used this term more narrowly. |
 | **Output template** | A policy for selecting, grouping, ordering, or rendering knowledge for a purpose. It does not change the meaning or evidential status of an atom. See [Ranking and Assembly](../TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md). |
 | **MPOV — multiple points of view** | Situated projections over shared, evidence-linked knowledge. Their coexistence does not imply equal justification. Alternative readings of one source are not automatically different attributed perspectives. See [Multiple Perspectives](../MPOV_MULTIPLE_PERSPECTIVES.md). |
 | **Evolution of understanding** | The evidence-supported history of how a subject was interpreted or explained, distinct from the history of the subject and from the knowledge store's revision log. |

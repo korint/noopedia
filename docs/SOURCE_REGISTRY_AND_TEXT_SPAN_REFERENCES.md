@@ -1,26 +1,28 @@
 # Noopedia — Source Registry and Compact Text-Span References
 
-DEV continuation: EKE-03B-R1 (internal) renewed grants for the same exact six versions/locators and fixed API recipient, separately from reproduction rights. The historical B1/BASE trace and new A1 raw locators remained attributable to the same P01; these pins do not confer admission, cross-source identity, independent support or any new composition transfer.
+A source registry answers two different questions: which exact representation supplied a passage, and which objects refer to the document across its revisions? Noopedia requires traceable documentary evidence. The compact locator and reverse index below are proposed storage mechanisms.
 
-DEV evidence: EKE-03B (internal) pinned six exact UTF-8 excerpt slices of saved readable public source editions. Reproduction rights, authority for model transfer, exact range resolution, and evidential warrant remain separate. A repeated publisher account of a proposition is neither an identity proof nor evidence independence. No cross-source support transfer was licensed.
+In the [R2 working specification](ATOM_SPECIFICATION.md), `e` cites evidence supplied for the relevant version. A marker can resolve through a registry; the writer does not encode the storage locator as a new atom field. [Citation and localization](ATOM_EVIDENCE_AND_RETRIEVAL.md) specify what a reader must recover for the selected binding.
 
-EKE-03A Addendum 03, accepted within scope (internal) keeps the source edition, evidence, joint sample and affected role attached to each parameter occurrence. Two measurements about the same interaction can retain independent attestations and different conditions; neither a split storage record nor a derived inverse is new source evidence.
+## Experimental evidence and limits
 
-EKE-03A offline evidence, accepted within scope (internal): an internal address and contextual binding keep exact source edition, byte range and assertion owner. Shared referents do not transfer warrant or erase independent attestations. A qualified reference cannot use foreign selectors to attribute one proposition's roles to another's evidence. Public availability of text does not authorize model transfer of that text or privately authored research materials.
+EKE-03B (internal) fixed six UTF-8 intervals in saved public editions. EKE-03B-R1 (internal) renewed transfer permissions for those versions, intervals and a specified API recipient. The B1/BASE trace and later A1 locators both referred to P01. This common origin did not establish independent support, identity across sources or permission for further transfer. Reproduction rights were assessed separately.
 
-Scoped EKE evidence (internal) separates immutable documentary custody (source, edition and exact evidence) from graph-bound addresses (use, role and graph version). A stable source span is not a warrant or a transferable graph address. A new edition must be checked afresh even when a label or local ID recurs. In the scoped EKE-02-R1 experiment (internal), the engine additionally binds particular context and documentary-reference operations to exact occurrence uses and versioned rule or mapping evidence. A valid source quotation is not a substitute for that binding.
+In the accepted offline tests of EKE-03A (internal) and Addendum 03 (internal), an addressed use retained the edition, byte range and containing assertion. Parameter occurrences also retained the joint sample and affected role. Two measurements of the same interaction can have distinct conditions and evidence. Splitting a record or deriving an inverse adds no attestation.
 
-**Status:** The first-class source and atomic provenance requirements below are project principles. The compact text-span field and reverse-link layout remain design candidates, not implemented canonical object-JSON fields. They reuse, rather than replace, the existing SAS / CIN / SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
+EKE (internal) distinguishes a source locator from the use of that passage in a particular graph revision. EKE-02-R1 (internal) additionally bound selected context and documentary-reference operations to versioned rules or mappings. A matching quotation alone cannot establish that the rule applies to the selected occurrence.
+
+The proposed layout reuses the SAS/CIN/SPP provenance chain. See [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [Original Sources and Narrative Assembly](SOURCES_ATOMIZATION_AND_NARRATIVE_ASSEMBLY.md), and [Object-Contained Atoms](OBJECT_CONTAINED_ATOMS_AND_LINK_INTEGRITY.md).
 
 ## 1. Purpose
 
-Every source-derived atom should be able to point precisely to the textual evidence from which it was extracted. The ordinary, compact locator in an object's compressed JSON is:
+For each passage supporting a source-derived atom, the proposed compact representation in the object's compressed JSON is:
 
 `[source_id: INT, start: INT, end: INT]`
 
-The compact locator is the **atom-to-source side** of bidirectional source navigation. The **document-to-object side** is a stored reverse vector from a logical document to each related Noopedia object (not to each atom). These sides operate at **different granularity**: a passage address is not an atom-to-atom vector, and the reverse document vector does not identify a particular atom or certify the claim. A link to a passage does **not** prove that the passage entails the entire claim; contextual interpretation and support assessment remain necessary.
+From an atom, a reader follows the locator to a passage. From a logical document, a reverse vector identifies related objects, not individual atoms. Neither direction alone establishes that a passage supports the full claim.
 
-Example, illustrative only (not a production schema or validated Eiffel Tower measurement):
+The historical storage sketch below illustrates two numerical locator triples. Its object map, `predicate`, `number`, unit symbol and offsets belong to that sketch. Current authoring uses `roles`, `p`, a named value with an admitted unit ID and the version’s supplied evidence markers. [Citation and localization rules](ATOM_EVIDENCE_AND_RETRIEVAL.md)
 
 ```json
 {
@@ -64,7 +66,7 @@ This is one navigable provenance chain, not a linear foreign-key or containment 
 
 ## 2. What exactly is `source_id`?
 
-**Decision candidate: make `source_id` identify one *immutable, addressable, canonical text representation*.** A new editorial version or a change to canonical extraction produces a different `source_id`; IDs must never be reused. Thus an atom needs only three integers, not an extra version field, to resolve a stable span.
+In this design, `source_id` identifies one immutable, addressable text representation. A new editorial version or a change in canonical extraction receives a fresh identifier. Because the identifier already selects a version, the locator needs only two additional integers.
 
 A source registry maps `source_id` to metadata, for example:
 
@@ -84,9 +86,9 @@ A source registry maps `source_id` to metadata, for example:
 | `lifecycle` | Active, withdrawn, superseded, inaccessible, etc., without ID reassignment |
 | `document.objects` (proposed) | Stored reverse document-to-object vectors, one entry per distinct `object_id`; optional relation role (`MENTIONS`, `PROVIDES_EVIDENCE`) and contributing `source_id` references |
 
-**Why two identifiers?** `document_id` identifies a logical work that may evolve; `source_id` identifies exactly the immutable text that an atom actually cites. A new version of a web article must not alter earlier anchors. If source storage already uses distinct `DOC`, `VER` and `representation` IDs, the adapter may map a single compact `source_id` to the pinned representation rather than invent another unrelated canonical truth layer.
+A revised article can retain its `document_id` while earlier citations still resolve to the original bytes. Where the source store already distinguishes `DOC`, `VER` and `representation`, an adapter can map the compact `source_id` to that exact combination.
 
-The registry may be implemented as existing source/document records, a file-backed index or another durable store. It does **not** require one SQL row per atom, and is separate from object BLOBs. The text bytes associated with `source_id` remain immutable; reverse object links are **mutable metadata of the logical document**, maintained separately from the frozen source representation and its digest.
+The registry can reuse durable source records or a file-backed index outside object BLOBs. Reverse links belong to the logical document and can change without altering the frozen text or its digest.
 
 <a id="3-offset-semantics-one-normative-convention"></a>
 
@@ -94,7 +96,7 @@ The registry may be implemented as existing source/document records, a file-back
 
 ## 3. Offset semantics: byte-locator design versus pinned SAS profile
 
-For the proposed byte-indexed text profile, use the following rules; they do not change the executable INT‑03 S1/F1 profile linking SRC to a SAS anchor (zero-based Unicode code points, half-open, UTF‑8 quote digest). A non-text selector names a different typed target; an adapter must identify representation and unit, not silently reinterpret three integers.
+The executable INT‑03 S1/F1 profile uses zero-based, half-open Unicode code-point offsets for the SRC-to-SAS anchor and hashes the UTF-8 quotation. The proposed profile below counts bytes instead. In `AéB` with precomposed `é` (U+00E9), the middle character occupies code points `[1,2)` but UTF-8 bytes `[1,3)`. An adapter must identify the representation and offset unit. Non-text selectors address other types of target.
 
 1. Use **zero-based offsets** over the **uncompressed bytes** of the immutable canonical UTF-8 text selected by `source_id`, regardless of how the text is physically compressed or archived.
 2. `start` is **inclusive**, `end` is **exclusive**: cited bytes are `text_bytes[start:end]`.
@@ -117,13 +119,15 @@ An occurrence may resolve through the SAS anchor to DOC/VER, pinned encoding/rep
 
 One atom may depend on several passages in one source, on passages from different sources, or on context outside the shortest quoted span. Accordingly, `evidence` is an array of triples; preserve the original order of the anchors only for reproducible capture, not as the order in which the knowledge must be narrated.
 
+In the 12 December atom-language proposal, the triples above describe resolved storage locators. A writer places a supplied evidence marker in `e` at the binding it supports. A failed excerpt inside a known fragment can retain that fragment for review. Only a warranted fragment-level association may then support the binding at that granularity. [Evidence validation and recovery](ATOM_EVIDENCE_AND_RETRIEVAL.md)
+
 The three-integer locator answers **where the text is**. It does not encode whether a source `SUPPORTS`, `CONTRADICTS`, or merely `REPORTS` an assertion, whether several sources are independent, or whether the claim is currently admitted. These belong in attestation and interpretation metadata (the existing SAS/CIN/SPP support/decision chain), optionally referenced compactly from the atom. Do not treat source count as corroboration count.
 
 When a claim requires more context, preserve additional context spans/segment IDs as evidence metadata. A short quote can be exact yet fail to entail the claim; comparison with sufficient source context remains necessary.
 
 **Research boundary (non-normative).** In the real-dossier reconciliation (internal), a shortened interpretation or nested citation can share exact bytes without sharing every obligation. Maintain independent occurrence and holder records; a retrospective report of the same result does not supply independent evidence, and an embedded citation to Thomas has an exact anchor in the inspected Naidu version, not in the unavailable Thomas original. No offset or citation contract changed.
 
-**Beyond text (R2, H5; candidate research contract).** Keep the existing versioned text-span profile unchanged. Other media may need compound selectors (a cell plus header, chart bar plus scale, map symbol plus legend, raster cell plus mapping and color table, SQL row/column and snapshot). A versioned text interpretation may be used if the mapping back to all required original loci is checkable. Source/Selector/State in W3C Web Annotation provides an analogy, not validation of the reading. Distinguish source, selector, interpretation rule, unit, reference frame/epoch and precision; identical source pixels with different legends can yield different semantic values. If a required legend, scale or transform is unknown, hold the interpretation. Do not infer independence from different media encodings of one origin. See [ASTRA-R2 integration](research/astra-r2-review.md).
+**Beyond text (ASTRA-R2, H5; research proposal).** Keep the existing versioned text-span profile unchanged. Other media may need compound selectors (a cell plus header, chart bar plus scale, map symbol plus legend, raster cell plus mapping and color table, SQL row/column and snapshot). A versioned text interpretation may be used if the mapping back to all required original loci is checkable. Source/Selector/State in W3C Web Annotation provides an analogy, not validation of the reading. Distinguish source, selector, interpretation rule, unit, reference frame/epoch and precision; identical source pixels with different legends can yield different semantic values. If a required legend, scale or transform is unknown, hold the interpretation. Do not infer independence from different media encodings of one origin. See [ASTRA-R2 integration](research/astra-r2-review.md).
 
 ## 5. Bidirectional links: exact atom spans and reverse document-to-object vectors
 
@@ -189,7 +193,7 @@ A batch reconciler may scan object BLOBs and group their eligible source anchors
 ## 6. Source ingestion, revisions and correction
 
 1. **Register** the logical work and its metadata when a new source arrives. Deduplicate identical ingested bytes only under an explicit identity policy; different websites may still share one original origin.
-2. **Preserve** the original file, a legally valid archival pointer, or a clear `UNAVAILABLE` status. Do not silently promise access to content you do not retain or have permission to serve.
+2. **Preserve** the original file, a legally valid archival pointer or an explicit `UNAVAILABLE` status. Indicate whether the material is retained and whether it can be served.
 3. **Extract** canonical text deterministically with a recorded versioned extraction profile.
 4. **Freeze and number** the text representation (`source_id`) and store its byte length and integrity digest.
 5. **Atomize and anchor** the reported passages by deterministic matching; the model proposes quotations/meanings, but does not get to invent offsets or verification statuses.
@@ -199,6 +203,8 @@ A batch reconciler may scan object BLOBs and group their eligible source anchors
 9. **Repair** missing source pointers and document-to-object reverse links through the immutable registry, object state and history when possible; if source text is genuinely lost, mark evidence unavailable rather than manufacturing a matching excerpt.
 
 ### Version lineage and assertion correspondence
+
+Within a reviewed aggregate, two local `s1` markers from different versions need different aliases. Record the work, version, representation, occurrence, interpretation and exact supported binding behind each alias. A challenge supported by one review may target a rule expressed in another document. The `atom` target identifies the rule in its historical scope. The challenge’s own `e` supplies its documentary basis. A withdrawal retires just the corresponding support and triggers reassessment of its dependent uses. [Example](ATOM_WORKED_EXAMPLES.md#committee)
 
 ```text
 DOC S

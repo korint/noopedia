@@ -1,0 +1,25 @@
+flowchart TB
+accTitle: EXP‑18 C — deterministic and model composition from one packet
+accDescr: One exact typed BASE Q1 packet is supplied to the EXP‑17 template assembler and Qwen in EXP‑18. The new question and status are passed to the model, but original prose only to P1. Semantic assessment is separate from technical STOP.
+  packet["One exact EXP‑17 packet · BASE/Q1<br/>R08 revision; R12 physical series; ORIGIN"]
+  det["EXP‑17 · render17.render<br/>packet only"]
+  llm["EXP‑18 · local Qwen 27B<br/>packet + question + standing"]
+  legacy["Deterministic text<br/>sources and R05 in the map"]
+  model["Actual new J58 text<br/>one completed response"]
+  sources["Exact original windows<br/>P1 only"]
+  p1["P1 · source ↔ presentation<br/>read assertions semantically"]
+  p2["P2 · packet ↔ presentation<br/>not old field-only checker"]
+  stop["R05_MASK/Q2 timeout without response<br/>three other inputs were not sent"]
+  packet --> det
+  packet --> llm
+  det --> legacy
+  llm --> model
+  model --> p1
+  model --> p2
+  packet --> p2
+  sources --> p1
+  llm -.-> stop
+  classDef evidence fill:#dcecff,stroke:#3467a1,color:#142744;
+  classDef diagnostic fill:#fff0d6,stroke:#a56622,color:#442b13;
+  class packet,det,llm,legacy,model,sources,p1,p2 evidence
+  class stop diagnostic

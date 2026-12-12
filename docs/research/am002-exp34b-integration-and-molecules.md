@@ -1,12 +1,12 @@
 # EXP-34B — Intrinsic organization and multi-source composition
 
-**Evidence availability:** This public edition reports findings and their limits. The underlying source captures, private review records, experimental code and replay archives are not included.
+[Evidence available for this AM002 study](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability)
 
 **Execution complete; scientific lead decision `ACCEPT_SCOPED`.** Decision, exact replay and later lead observations (internal) · Stage B receipt (internal). Report (internal) · Stage A receipt (internal) · evidence index (internal). AM001 unchanged; AM002 OPEN.
 
 ## Design objective versus observation
 
-The owner intends knowledge molecules to arise automatically through internal atom links and the typed Noopedia relation mechanism, not through presentation templates, lexical selection or obligatory numerical clustering. Keep atomic records, technical/semantic references, typed vectors, intrinsic organization, template selection, and human-readable presentation distinct. The bounded experiment operationalizes this intention as a pure, versioned reference view with directional dependencies and appropriately licensed cross-source witnesses. It does not validate automatic recognition of arbitrary semantic groups.
+The hypothesis is that molecules can arise from internal atom references and typed relations, independently of presentation templates, lexical selection or numerical clustering. EXP-34B tested this idea with a versioned view derived from references, directional dependencies and licensed cross-source witnesses. The design distinguishes the atomic records, technical and semantic references, typed vectors, the organization they induce, template selection and presentation. The experiment did not establish automatic recognition of arbitrary semantic groups.
 
 ## Evidence to retain
 

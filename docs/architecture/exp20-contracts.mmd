@@ -1,0 +1,14 @@
+flowchart LR
+  accTitle: EXP-20 scoped predicate and expression contracts
+  accDescr: Semantic form and vector type are different. Conditional role reads do not issue standalone facts.
+  S["Pinned source and immutable saved atom"] --> F["Fundamental form plus roles and qualifiers"]
+  F --> R["Subject predicate candidate with explicit signature"]
+  R --> L["Scoped documentary read or precise refusal"]
+  R -.-> W["No catalogue promotion and no vector issuance"]
+  V["V01–V23: relations between atoms, separate contract"] -.-> W
+  F --> H["CONDITIONAL host: force, polarity, scope and attribution"]
+  H --> A["antecedent #1: expression only"]
+  H --> C["consequent #1: AND or OR, expression only"]
+  C --> O1["operand #1: own witness and horizon"]
+  C --> O2["operand #2: own witness, no inherited horizon"]
+  L --> T["Text with available scope and explicit limits"]

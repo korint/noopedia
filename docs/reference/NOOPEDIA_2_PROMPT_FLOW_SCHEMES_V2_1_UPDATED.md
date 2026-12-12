@@ -1,5 +1,7 @@
 # Status (16 October 2026)
 
+**12 December 2026 editorial note.** Use the [shared language](../ATOM_SPECIFICATION.md) to review new atom examples. Each template can suggest different questions and editor controls. The historical instruction to use a template-specific strict schema concerns the workflow described below. It does not create per-template variants of the five knowledge forms.
+
 **Current design clarification — 9 December 2026.** The diagrams below describe historical target orchestration. For the current design use a common knowledge-atom grammar, not a template-specific allowlist, and separate a justified empty result from a failed candidate. Code retains invalid RAW and validates deterministic values/references before commit; it does not decide truth. Template/type atoms feed research, editor and default display projections. [Current input boundary](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-input-and-typed-references); [prototype evidence](../research/atomic-input-and-unit-objects-review-2026-12-09.md).
 
 > The 16-October-2026 operational-integration status block formerly inlined in this document now lives in one shared file: `NOOPEDIA_2_OPERATIONAL_INTEGRATION_STATUS.md`. Current work status: `INTEGRATION_STATUS_2026-10-18.md`. The specification text below is unchanged.

@@ -7,7 +7,7 @@
 
 ## Question
 
-An encyclopedia that claims a fact is "confirmed by multiple sources" must first answer a question most pipelines skip: did those sources actually originate independently, or are they three copies of one press release? Noopedia's working rule is strict: a verbatim quote proves a source said something; it does not prove the claim is admitted, and distinct source identifiers do not prove independent origins.
+Three documents may repeat a single press release. WP4 examined what evidence could establish independent origins for a specific claim. D12-F1 tested two proposed shortcuts: inferring claim admission from an exact quotation and counting distinct source identifiers as independent origins.
 
 ## Method
 
@@ -17,21 +17,19 @@ The real corpus was 9 documents, including four "news" items about the same spac
 
 ## Observations
 
-- **WP4 real corpus:** 9 documents, 427 supports, 473 comparison scopes. Result: **0 confirmed edges, 0 families, 0 certified independent origins**. State distribution: 471 scopes `DEPENDENCY_UNKNOWN`, 2 `SUSPECTED_SHARED_UPSTREAM`. 571 candidate corroboration pairs were explicitly **withheld** rather than counted as confirmation. The reason the corpus certifies nothing is visible in the material itself: all four news documents are self-published press releases from the same two organizations, and the encyclopedia article paraphrases that material without exact shared quotes. The framework's correct behavior on a provenance-sparse corpus is to refuse.
+- **WP4 real corpus:** 9 documents, 427 supports, 473 comparison scopes. Result: **0 confirmed edges, 0 families, 0 certified independent origins**. State distribution: 471 scopes `DEPENDENCY_UNKNOWN`, 2 `SUSPECTED_SHARED_UPSTREAM`. 571 candidate corroboration pairs were explicitly **withheld** rather than counted as confirmation. The reason the corpus certifies nothing is visible in the material itself: all four news documents are self-published press releases from the same two organizations, and the encyclopedia article paraphrases that material without exact shared quotes. None of these observations met the study's requirement for direct evidence of origin.
 - **WP4 adversarial validation:** 53 synthetic fixtures with pinned expected states (including red-team fixtures for self-provenance, shared-origin keys, and mixed certification), 432 tests passing, and a 1,000-document benchmark completing in ~0.36 s. A coincidental text-shingle collision in the benchmark surfaced as SUSPECTED and was correctly **not** promoted to confirmed.
 - **D12-F1:** both hypotheses **falsified**. (1) A counterexample atom with a byte-exact quote remained held (quote integrity exact, claim not admitted). (2) The three distinct source documents shared **one** observed platform grouping, not one independently certified origin. Independence remained `UNKNOWN`, with zero additional independence credit.
 
 ## What failed or remained unresolved
 
-- The headline number is a null result, and it must be read precisely: **zero certified origins is not proof that the sources are dependent.** Their mutual independence remains UNKNOWN; the corpus simply provides no valid, direct evidence either way.
-- No real case in the available tree demonstrates a *certified* independent origin. The certification machinery is proven by synthetic fixtures, not by a real-world positive.
+- Zero certified origins leaves dependence unresolved. The corpus lacked valid direct evidence for either conclusion.
+- The positive certification cases were synthetic. No real case in the available material demonstrated a certified independent origin.
 - Provenance records inside the corpus (e.g., an article citing its own publisher) are treated as within-source credit, never as lineage; authenticating genuinely external provenance records would require attestation the framework does not have.
 
 ## What this establishes — and what it does not
 
-Established: distinct source IDs and exact quotes demonstrably do not create independence credit; the refusal machinery is deterministic, adversarially tested, and cheap at scale; and on this corpus the honest answer to "how many independent origins?" is "unknown, and we will not count corroborations until that changes".
-
-Not established: that any real corpus's sources are dependent, that no independently originated corroboration exists anywhere, or that the framework's thresholds (set as contract constants, not learned) are optimal.
+The deterministic checks withheld corroboration when only distinct source identifiers or exact quotations were available. The number of independent origins in the real corpus remains unknown. The tests did not establish the optimality of the fixed thresholds or performance beyond the measured benchmark.
 
 ## Source counts in the AM002 preparatory fixture
 

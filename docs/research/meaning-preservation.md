@@ -1,12 +1,12 @@
 # Meaning preservation across decomposition and composition
 
-**Read next:** [the determinacy example](#plain-language-determinacy) explains why all components can survive while the meaning is lost. For the pipeline observation, see [atomic bindings and article continuity](#atomic-bindings-and-article-continuity). The [results registry](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) distinguishes public summaries from internal evidence.
+A representation can retain every participant and value but lose the relation that binds them. The [determinacy example](#plain-language-determinacy) illustrates this failure; [atomic bindings and article continuity](#atomic-bindings-and-article-continuity) describes the pipeline observations. The [results registry](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability) distinguishes public summaries from internal evidence.
 
 **Research question under CR-02 and CR-08. Proposed, P0.** CR-02 owns the scope, binding and substitution semantics. CR-08 owns the observations under which different expressions can count as equivalent. CR-06 consumes the resulting controls for reconstruction. See the [comparative programme](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#preservation-route) for ownership and dependencies and the [results registry](../RESEARCH_TESTS_AND_RESULTS.md) for completed studies.
 
 ## What would have to be preserved?
 
-Suppose two reports were made by the same person on the same day. One attributes proposition *p* to the morning report and *q* to the evening report. A second account swaps the assignments. Both answer “which propositions were mentioned?” alike. They give different answers to “which report contains *p*?” A representation storing just the speaker, dates and unordered contents can satisfy the first question in both cases. No reader of that representation has evidence for the second answer. This is the significance of the historical M05 collision. The separate EXP-02 sidecar supplied a scoped positive binding witness on manual representations.
+Suppose a person makes a morning report and an evening report on the same day. One account assigns proposition *p* to the morning and *q* to the evening. Another reverses those assignments. Both contain the same propositions, but they disagree about which report contains *p*. A representation storing only the speaker, date and unordered contents cannot distinguish the two accounts. The historical M05 collision illustrates this loss. In a separate test, the EXP-02 sidecar preserved the binding for the manually constructed representations.
 
 ## Objects of comparison
 
@@ -142,8 +142,6 @@ At the exact historical R10 compact→C1 boundary, qualified joint role strings 
 AM002 R13 stage 1 (internal) tests the separation on four prepared open DEV families, not universal meaning preservation. Exact source/version/quote and a validated lineage can coexist with an unsupported role value, condition status, timestamp bearer or quantity kind. A faithful CIN-to-SPP copy preserves an already wrong reading; a differing supplied SPP can be detected by a separate comparison. An answer that needs two supporting fragments is not licensed merely because one valid link survives. Keep the known residue and withhold only the dependent conclusion; a role can be required while its value is unknown. These findings qualify the candidate laws, without establishing autonomous adjudication, independence on fresh closed cases, or changes to the accepted representation.
 
 **R13-B follow-up preflight (28 November 2026).** The separate R13-B record (internal) checked packet boundaries on one open, unscored fixture, not new judgments. Support over the full source (B), sufficiency over the declared grounds (W), retention of a complete alternative branch and evaluation of correct partial answers are still distinct, unmeasured questions. The separate R13-B-R1 attempt (internal) used an isolated corpus author but did not admit a closed corpus; its scoped acceptance (internal) adds no semantic observation. A minimal AND/OR B/W comparison remains only a proposal with separate channel and mandate requirements. No change to the candidate laws or their empirical status.
-
-<a id="atomic-bindings-and-article-continuity"></a>
 
 ## Atomic bindings and article continuity
 

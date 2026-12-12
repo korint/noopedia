@@ -1,0 +1,35 @@
+---
+config:
+  deterministicIds: true
+  deterministicIDSeed: noo-knowledge-pipeline
+  theme: neutral
+  fontFamily: DejaVu Sans
+---
+flowchart TD
+  accTitle: Overall knowledge pipeline and its evidence boundaries
+  accDescr: Exact source branches into separate automatic and authored reference routes. Checked proposals enter only the archived DEV reader within this diagram. Stock storage is a separate baseline. Wider article or graph publication is proposed or separately gated.
+  SRC["Exact source: version, representation,<br/>rights and byte/range proof"]:::actual
+  MODEL["AUTO: model raw proposal<br/>A/B one pass or C1 checked inventory → C2"]:::archive
+  REF["REF: independently authored route<br/>not an AUTO repair or score"]:::archive
+  GATE["AUTO program: strict wire, source, role,<br/>occurrence and warrant checks"]:::archive
+  REFCHECK["REF program: check authored basis,<br/>source, scope and warrant independently"]:::archive
+  LOSS["No admitted row → no native write<br/>record first loss / STOP separately"]:::loss
+  PKT["Pinned lane packet<br/>raw + checked view, types and policy"]:::archive
+  DEV["Archived DEV reader on isolated PG<br/>verify scope/currentness; compose and prove"]:::archive
+  OUT["Documentary answer: full / partial / withhold<br/>exact proof or refusal per required role"]:::archive
+  REUSE["Reuse only with current exact proof,<br/>profile, authority and receipt pins"]:::archive
+  STK["Stock S3: frozen S1/F1 record store,<br/>typed projections and selectors; unchanged"]:::actual
+  VIEW["Proposed general assembly: select atoms,<br/>compose/rank and render article/other view"]:::proposal
+  REL["Separate release/access decision<br/>no release established here"]:::proposal
+  SRC --> MODEL --> GATE
+  SRC --> REF --> REFCHECK
+  GATE -->|no admissible row| LOSS
+  GATE -->|admitted| PKT
+  REFCHECK -->|separate REF packet| PKT
+  PKT --> DEV --> OUT --> REUSE
+  DEV -.->|baseline contracts, not same reader| STK
+  OUT -.->|candidate evidence boundary| VIEW -.-> REL
+  classDef actual fill:#e8f4ec,stroke:#246547,color:#102a20
+  classDef archive fill:#e5effb,stroke:#265b92,color:#142841
+  classDef proposal fill:#f5eef9,stroke:#73518c,color:#30213b
+  classDef loss fill:#fff0dd,stroke:#935519,color:#3d2713

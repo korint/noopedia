@@ -1,0 +1,24 @@
+flowchart TD
+  accTitle: Semantic molecules and text assembly in EXP-17
+  accDescr: One archived DART graph passes through ordinary query and dynamic traversal; one assembler delivers text and maps to P1 and P2 review.
+  A["DART · D01 / D02 / D03<br/>Exact versions, CP / UTF-8 and ASS"] --> B["basis17.read · RC1 / RC2<br/>290 archived rows → 39 SPP, 39 ASS"]
+  B --> C["inputs/COMMON.json<br/>one archived snapshot and identity license"]
+  Q["QUESTIONS.json<br/>Q1 refinement · Q2 dependence"] --> D
+  Q --> E
+  C --> D["B0 · compose17.b0<br/>typed SQL and recursive relations"]
+  C --> E["B1 · compose17.b1<br/>goal → roles → warrants → boundary"]
+  D --> F["B0-M · materialize<br/>snapshot of the same query"]
+  E --> G["B2 · materialize<br/>snapshot of the semantic whole"]
+  D --> H["Identical typed packet<br/>values, relations, version and ASS; no source prose"]
+  E --> H
+  F --> H
+  G --> H
+  H --> I["render17.render · one assembler<br/>new text + assertion map"]
+  I --> J["P1 · source ↔ text<br/>role, meaning, first loss"]
+  A --> J
+  I --> K["P2 · packet ↔ text<br/>type, address, accessibility"]
+  H --> K
+  C --> L["R05_MASK · changes in a copy<br/>3 dependence decisions unavailable"]
+  L --> M["New view: values retained<br/>old B2 / B0-M for audit only"]
+  L --> E
+  L --> D

@@ -1,12 +1,14 @@
 # Noopedia — Object-Contained Atoms, Composite Addresses, and Link Integrity
 
-**Status:** architecture clarification and **proposed design contract** for review; not a claim about deployed code or completed tests.\
-**Scope:** object storage, local atom addressing, reciprocal vectors, change history, deletion, collaboration, lookup, and molecule discovery.\
+**Storage design.** Object containment is the architectural model. The numeric addresses, reciprocal storage layout and repair procedures below are proposals, not a description of a deployed implementation. Use the [R2 specification](ATOM_SPECIFICATION.md) for packet syntax.
+
 **Related:** [Atom Vector Relation Catalog](ATOM_VECTOR_RELATION_CATALOG.md) · [Comprehensive Atom Model](ATOM_MODEL_COMPREHENSIVE_DESIGN.md) · [Knowledge Molecules](KNOWLEDGE_MOLECULES_AND_COMPOSITION_MODEL.md) · [Knowledge Atoms](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md).
 
 ## 1. Architecture: the object is the physical storage unit
 
-The intended Noopedia storage model is **object-contained**. An object has an integer identifier and one **compressed JSON payload stored in a BLOB**. The payload contains local atoms, links and necessary technical data. All object knowledge, including names and classifications, resides in atoms; any separately materialized property is a derived projection, not a second authoritative value. **An atom is not an individual SQL row**, and there is no requirement for a canonical, global SQL table of all atoms. Logical atom and component addresses resolve within their declared object or representation scope. A locally identified referent can be stable within that scope without a resolved global alignment. Display labels, atomic classification, and physical placement do not substitute for scoped reference resolution. The bounded SQLite laboratory does not change the intended canonical storage design. The exact current JSON schema, compression method, history implementation, and SPP adapter must still be inspected in code before any implementation claim is made.
+The design stores an object’s local atoms, links and technical data as one compressed JSON payload in a BLOB keyed by an integer object identifier. It requires no global table with one SQL row per atom. Names, classifications and other knowledge reside in atoms; materialized properties are derived views.
+
+Logical atom and component addresses resolve within their declared scope. A stable local referent need not have a known global counterpart. Neither a display label, a classification nor physical placement establishes identity. The bounded SQLite experiment does not establish the deployed schema, codec, history mechanism or SPP adapter.
 
 ```text
 Database object record                       Compressed JSON payload after decoding
@@ -18,7 +20,7 @@ Database object record                       Compressed JSON payload after decod
                                            └────────────────────────────────────────┘
 ```
 
-**Identity and classification (9 December 2026, project direction).** The conceptual object header contains only technical identity (illustratively `id` and `lid`); it is not a store of mutable semantic fields. Mandatory broad-template and specific-type atoms provide the selected classification used in routing. Name and alias atoms supply derived editor/lookup labels. `TECH / measurement_unit` is the owner's classification of Celsius. `UNITS` is a projection from admitted unit objects, not a duplicate knowledge dictionary. Global object registration, reviewed alias/type authority, source-local to stable-object mapping and receipt pinning remain design work. The candidate input profile has packet/snapshot-local roots and named component addresses; do not confuse those with the older proposed numeric BLOB address or claim that a native migration occurred. [Current atomic model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification).
+**[Identity and classification](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) · 9 December 2026.** The object header carries only technical identity (for example `id` and `lid`). Mandatory template and type atoms supply the selected classification for routing, such as `TECH / measurement_unit` for the degree Celsius. Names and aliases supply editor labels. `UNITS` projects admitted unit objects. Global registration, alias and type authority, source-local alignment and receipt pinning remain open.
 
 ### 1.1 Atom address
 
@@ -28,18 +30,22 @@ The proposed stable address is **`(object_id INT, atom_id INT)`**. Both values a
 - **Semantic subject**: the entity or event the claim is *about*. It need not be the storage object.
 - **Object reference**: another object's identifier used as a semantic argument, without creating a second copy of an atom.
 - **Cross-object atom address**: a reference to an explicitly identified atom in another object, e.g., `(200, 12)`.
-- **Intrinsic molecular membership**: a derived organization of exact references and eligible links, possibly across objects; not storage ownership, copying or a duplicate fact.
+- **Intrinsic molecular membership**: an optional grouping derived from exact references and eligible links, possibly across objects. Membership neither transfers storage ownership nor creates a duplicate assertion.
 - **Article/task inclusion**: selection for presentation; not intrinsic membership or a semantic role.
 
 #### Logical and physical addressing
 
+The [reference table](ATOM_SPECIFICATION.md#4-references-and-history) specifies what an author can target. A short packet handle such as `a2` can designate a complete decision at a historical revision. Resolve it in the view supplied by the system. Keep separate the decision’s identity, its expressed version, the evidence version, and any physical revision that only repacks the same knowledge. During packet assembly two distinct revisions need two distinct handles. On disk, retain enough information to resolve the original target even after the current view changes.
+
 `(object_id, local_atom_id)` names the object-contained storage locator in this design. EKE's logical `article_id` identifies an article context and `atom_id` an atom in the declared resolution scope; neither is assumed interchangeable with `object_id` or `local_atom_id`. A scoped crosswalk may map the logical atom anchor to a physical record, but article referent, assertion identity, storage container and subject or other participant roles remain independent. An internal anchor (e.g. experimental `inside_atom_id` plus typed path/use context) identifies a constituent or occurrence of the owning atom; reliable reuse also resolves owner, role, source/graph version and applicable authorization. Valid resolution is not evidence that the binding is true. This correspondence does not define a new canonical address, imply physical migration or change the current codec.
+
+In the 12 December proposal, `{"part":["a1","v1"]}` selects a value binding in a pinned revision. The processor keeps its correspondence across edits. A local qualification on two such bindings requires both when that qualification is material to the read. Their shared participation creates no reciprocal vector. [Component identity](ATOM_SPECIFICATION.md) · [Qualification retrieval](ATOM_SCOPE_AND_QUALIFICATIONS.md)
 
 The local ID is never reused after publication, rejection, correction, archival, or deletion. This prevents a historic link to `100:7` from silently acquiring a different meaning. The object ID must also never be reassigned. If object merge/move operations are introduced, old object addresses need stable redirect or archival resolution, not silent reassignment.
 
 ### 1.2 Design size and identity decisions
 
-Do **not** allocate a separate global `BIGINT` per atom merely to create links, and do **not** repeat a 256-bit digest on every vector. Two 32-bit integer components make an eight-byte numeric atom address before serialization/record overhead. A BLOB can use compact local IDs and a relation codebook; the implementation must measure total compressed payload size rather than infer it from one field.
+Two 32-bit integer components occupy eight bytes before serialization and record overhead. This permits links without a separate global `BIGINT` per atom or a 256-bit digest on every vector. Compact local IDs and a relation codebook may reduce storage further. Measure the complete compressed payload; the width of one field does not predict it.
 
 An optional checksum of a **source version**, object snapshot, or canonical semantic payload may aid integrity or reproducibility. It does not replace `(object_id, atom_id)` and does not certify semantic equality. The existing content-addressed SPP IDs, where present, stay in their separate semantic/evidence layer; do not recast them as the object's physical atom ID.
 
@@ -67,7 +73,7 @@ A domain claim may refer to another **object** without pointing to a particular 
 
 ## 3. Canonical reciprocal vector convention
 
-For an accepted link from `A=(100,7)` to `B=(200,12)`, each object's JSON contains one **half-link**:
+In this proposed storage convention, an accepted cross-object link from `A=(100,7)` to `B=(200,12)` has one **half-link** in each object’s JSON. “Canonical” here describes the pair within this layout, not a required R2 field or an adopted relation vocabulary:
 
 ```text
 Object 100 / Atom 7                Object 200 / Atom 12
@@ -80,7 +86,7 @@ The two entries represent **one logical relationship**, not two independent clai
 
 ### 3.1 Minimal proposed payload, illustrative only
 
-The following is **not** the deployed JSON schema. It is an interoperable target shape for design review, shown uncompressed for readability.
+This historical layout illustrates a decoded storage object. The working authoring packet instead uses an array of roots. Any `object_properties.label` in this illustration is a derived display cache. The authoritative name is a sourced atom. `predicate`, `arguments`, `vectors` and technical addresses here describe the storage sketch.
 
 ```json
 {
@@ -152,7 +158,7 @@ This section distinguishes **recommended behavior** from features actually verif
 4. Insert the forward and inverse half-links into the owning object JSONs; increment each affected object's revision; recompress and save the BLOBs.
 5. Verify that the pair is reciprocal. Mark a temporarily incomplete pair as `pending_repair`, not as an accepted completed link.
 
-A database transaction spanning two objects is useful **if available and cheap**, but is not a philosophical requirement of this model. If an operation spans separate commits, a durable history/journal and repair process must cover the gap. Even if crashes are rare, two simultaneous editors can overwrite an object BLOB unless updates compare its revision or serialize writes. Use per-object revision checks; on conflict reload the current object and replay the atom-level operation, not a stale whole-blob overwrite.
+A single transaction can cover both objects where practical. Separate commits require a durable journal and a way to repair incomplete pairs. To prevent concurrent editors from overwriting one another, serialize writes or compare revisions for each affected object. On conflict, reload the current object and replay the atom-level operation rather than writing a stale BLOB.
 
 ### Update an atom
 
@@ -174,7 +180,7 @@ Reciprocal vectors help discover dependencies **when both halves are intact**; t
 
 ## 5. History-backed automatic integrity reconciliation
 
-Automatic inspection and recovery is a normal design facility, **not an assertion that the current code already provides it**. The ledger needs enough information to reconstruct link intent: operation ID, both addressed endpoints, relation kind/inverse, scope, writer, relevant revisions, operation state, and any review/evidence state.
+Automatic recovery depends on reconstructing the intended operation. The proposed ledger records its ID, both addressed endpoints, relation and inverse, scope, writer, relevant revisions, operation state and any review or evidence state.
 
 ### 5.1 Reconciliation algorithm
 
@@ -211,7 +217,7 @@ The implementation may scan objects in batches or use an **optional, rebuildable
 
 ## 6. Search and automatic molecule discovery
 
-**Do not turn every weak topical relation into a durable graph edge or every connected component into a molecule.** Object BLOBs are fetched by object ID, decoded, and used to build a temporary local atom/vector graph. Traversal can follow selected cross-object addresses. When object count grows, measure read amplification; consider a bounded cache or derived link/referrer index only if needed.
+A reader can fetch BLOBs by object ID, decode them into a temporary local graph and follow selected cross-object addresses. Topical similarity alone does not justify a durable edge, and connectivity alone does not establish a molecule. Measure read amplification as object counts grow before adding a bounded cache or derived referrer index.
 
 Suggested retrieval dimensions:
 

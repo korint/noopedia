@@ -1,0 +1,30 @@
+---
+config:
+  deterministicIds: true
+  deterministicIDSeed: noo-knowledge-lifecycle
+  theme: neutral
+  fontFamily: DejaVu Sans
+---
+flowchart TD
+  accTitle: Individual knowledge and output lifecycle
+  accDescr: Retain the source history, review candidate interpretation, bind the required occurrence and compose under the current authority. Withdrawal invalidates dependent reuse without deleting history or separately supported facts.
+  CAP["Capture exact source version<br/>record representation, rights and availability"]:::actual
+  PROP["Candidate assertion and interpretation<br/>retain original proposal separately"]:::archive
+  CHECK["Source, role, time, attribution, polarity,<br/>modality, scope and dependency checks"]:::archive
+  HELD["Hold or refuse unresolved candidate<br/>retain reason and original evidence"]:::loss
+  BIND["Licensed occurrence and role proof<br/>under current verified source and policy"]:::archive
+  READ["Select requirements and compose<br/>full / partial / withhold"]:::archive
+  RCPT["Current, exact scoped receipt<br/>reuse if all relevant pins still match"]:::archive
+  REV["New version, policy or withdrawal<br/>append action; trace affected proof"]:::archive
+  AUDIT["Prior snapshot and receipts: audit only<br/>do not delete or serve as current"]:::archive
+  FRESH["Recompose against current authority<br/>preserve independently licensed roles"]:::archive
+  CAP --> PROP --> CHECK
+  CHECK -->|unresolved / refused| HELD
+  CHECK -->|licensed| BIND --> READ --> RCPT
+  RCPT -->|pins still current| READ
+  RCPT -->|change invalidates dependency| REV
+  REV --> AUDIT
+  REV --> FRESH --> READ
+  classDef actual fill:#e8f4ec,stroke:#246547,color:#102a20
+  classDef archive fill:#e5effb,stroke:#265b92,color:#142841
+  classDef loss fill:#fff0dd,stroke:#935519,color:#3d2713

@@ -4,7 +4,7 @@
 
 ## Current atomic interpretation — 9 December 2026
 
-**The owner retains all fourteen layers and their five categories as a substantive part of the Noopedia concept.** They describe complementary dimensions of human perception, inquiry, interpretation and use of knowledge, not merely database tables, indexes or interface toggles. They organize one interconnected knowledge space rather than fourteen competing authoritative knowledge stores. Their original roles, numbering and category distinctions remain active conceptual design. Read historical storage language below through the [current atomic model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [template/type decision](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles).
+The fourteen layers organize knowledge along complementary dimensions of inquiry, interpretation and use. Their five categories serve different purposes: a date locates a claim in time, a perspective selects a reading, and a derived score ranks results. These functions operate on the same body of knowledge. Read historical storage language below through the [current atomic model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [template/type decision](NOOPEDIA_2_TEMPLATE_SYSTEM_V2_UPDATED.md#templates-as-research-editor-and-display-profiles).
 
 ### Five complementary roles, not interchangeable categories
 

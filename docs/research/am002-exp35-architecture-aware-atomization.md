@@ -1,6 +1,6 @@
 # EXP-35 — Architecture-aware automatic atomization
 
-**Evidence availability:** This public edition reports findings and their limits. The underlying source captures, private review records, experimental code and replay archives are not included.
+[Evidence available for this AM002 study](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability)
 
 **PARTIAL execution; lead ACCEPT_SCOPED.** Decision and separate lead observations (internal) · Stage B (internal). Report (internal) · Stage A receipt (internal) · private evidence (internal). AM001 unchanged; AM002 OPEN.
 

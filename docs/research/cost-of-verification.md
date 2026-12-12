@@ -7,7 +7,7 @@
 
 ## Question
 
-In the historical commit path measured here, each commit was verified against the full canonical ledger. The operational question is the price: how fast does verification cost grow as the ledger grows, where is the real bottleneck at scale, and what is the smallest change that reduces cost **without** weakening the verification itself?
+The historical implementation checked each commit against the full canonical ledger. The studies examined how verification time grew with ledger size, which operations dominated elapsed time and whether batching could reduce cost while preserving the same checks.
 
 ## Method
 
@@ -32,9 +32,9 @@ SCALE-1 (2026-10-24) ran 63 new documents end-to-end with the batched path, a pr
 
 ## What this establishes — and what it does not
 
-Established: the O(n²)-per-run verification cost is real and measurable; a bounded batch of new documents through the *unchanged* accepted commit cuts it by 10.33× on the measured workload with byte-identical canonical state; and at 63 documents the bottleneck has moved from ingestion to the update path and to review-volume ergonomics.
+Repeated full-ledger checks produced quadratic verification work over a run. Batching new documents reduced elapsed time by a factor of 10.33 on the 12-document workload while retaining the same commit procedure and byte-identical canonical state. At 63 documents, updating existing records and handling the volume of material for review became the main constraints.
 
-Not established: that the system scales indefinitely, that the update path is acceptable at large corpus size, or that the measured operator times apply to human operators. This is a cost characterization of a documented setup, not a performance certification.
+The measurements do not establish update performance on larger corpora or time requirements for human reviewers.
 
 ## Next experiment
 

@@ -1,21 +1,16 @@
 # Noopedia@home — Distributed Knowledge Processing and Independent Verification
 
-**Document role:** project-level technical concept and research proposal.  
-**Status:** PROPOSED — NOT IMPLEMENTED OR APPROVED FOR PRODUCTION.  
-**Scope:** volunteer-funded AI requests, independently executed Python workers, reference calibration, redundant candidate generation, and independent source-grounded verification.  
-**Architecture boundary:** this adds a possible execution-and-verification layer around Noopedia's existing SAS/CIN/SPP and admission path. It does **not** introduce a second knowledge model or grant volunteers authority to publish facts.
+**Research proposal.** Noopedia@home has not been implemented or approved for production. The protocol and acceptance criteria below apply to the proposed pilot only.
 
 ## 1. Vision: SETI@home for evidence-linked knowledge
 
-Noopedia may eventually need to process a huge amount of source material. Extraction, contextual interpretation, alignment, comparison, and verification may require many AI calls and substantial computing resources. Those costs need not be paid entirely by a single operator.
+The proposed experiment asks whether distributing extraction and review across volunteer resources reduces the cost borne by one operator without increasing false admissions. Volunteers could fund provider requests or execute tasks on their own machines. A coordinator would partition eligible source revisions, dispatch tasks and compare the results. The analogy with SETI@home concerns distributed computation only; there is no affiliation.
 
-**Noopedia@home** is a proposed voluntary network inspired by SETI@home: participants contribute either (a) access to paid AI computation or (b) actual processing performed on machines they operate. The server partitions approved, versioned source material into bounded tasks, dispatches them, records results, and performs controlled validation. The analogy concerns collaborative distributed computing only; it implies no affiliation with SETI or SETI@home.
-
-**The key principle is a separation of resources from authority.** Many people can pay for or execute computations; none of those computations automatically becomes canonical knowledge. Admission remains governed by source evidence, semantic fidelity, provenance, and the project's existing controlled paths.
+Each result is a candidate for the [source assertion, interpretation and comparison process](TECHNICAL_FOUNDATIONS.md). Funding or executing a request confers no authority to publish its output. The task identifies the representation profile being tested; a trial of the [R2 working language](ATOM_SPECIFICATION.md) would not change the contract of an earlier experiment.
 
 ## 2. Two first-class contribution modes
 
-The following modes are **equally legitimate parts of the proposed system**, not a preferred design plus a distant optional alternative.
+The modes differ in who executes the task and where credentials reside. Either can supply a candidate or a review.
 
 ### Mode A — Donate API capacity to Noopedia
 
@@ -56,7 +51,7 @@ The purpose is not to demand exact string equality with a single model. Two sema
 
 ## 4. The proposed normal task lifecycle
 
-Every task must identify an **approved source and exact revision**, and must be eligible for whichever third-party processing and redistribution are planned. The default initial policy is **two blind independent candidate executions, followed by a distinct server-controlled verification step**.
+Every task must identify an **approved source and exact revision**, and must be eligible for whichever third-party processing and redistribution are planned. The pilot would compare two separately executed candidates, each produced without access to the other, followed by a distinct server-controlled review. Blinding addresses copying; shared model errors require separate measurement (§5).
 
 ```text
     Approved source + revision + legal eligibility
@@ -93,15 +88,13 @@ Every task must identify an **approved source and exact revision**, and must be 
    Canonical SAS / CIN / SPP and allowed downstream views
 ```
 
-The modes shown for A/B are illustrative; assignment is flexible. If A and B disagree on a material assertion, the result must be held. A tie-breaker may use a third independent execution, but **2-out-of-3 majority voting must never substitute for verifying claims against the source**.
+A material disagreement places the result on hold. A third run may help locate the difference, but a majority cannot establish source support. When A and B agree, a separate reviewer checks the assertions against the passage and its evidence anchors. The review may use project capacity, an authorized server-managed contribution or an eligible local validator. Options include deterministic checks, a different model family or prompt, counterexamples drawn from the source, human review and applicable existing admission checks.
 
-If A and B agree, the coordinator invokes a **separate verification role**, which may use an project-operated key, a **donated API key managed by the server**, or a qualified local validator where policy allows. This reviewer sees the source passage and evidence anchors; it must check the proposed assertions rather than rubber-stamp the fact that two runs agreed. Depending on risk, verification may combine deterministic checks, a distinct model family or prompt, source-based counterexample probes, human review, or a stronger pre-existing admission gate.
-
-The outcome is a reviewed *candidate* for the current admission system. Even an agreed, source-supported proposition is not automatically an independently verified fact about the world.
+The outcome is a reviewed candidate. Its fidelity to the document and its independent justification as a statement about the world remain separate questions.
 
 ## 5. What constitutes independent work?
 
-**Different API keys do not necessarily produce independent evidence.** Different contributors can use the same provider, model snapshot, prompt, or upstream service. Likewise, two Python workers can copy one another's outputs, and two different model families can share systematic errors.
+Separate execution, statistical independence of errors and independence of documentary evidence are different properties. Two workers can share a provider, prompt or model snapshot, copy an output or make the same systematic error across model families. Even genuinely independent runs over one passage still examine one source.
 
 To make redundancy meaningful, track at least:
 
@@ -113,7 +106,7 @@ To make redundancy meaningful, track at least:
 
 For valuable or high-risk tasks, prefer diversity across models/providers and validator roles. Where only one provider is accessible, classify two runs as **redundant but correlated**; do not label them strongly independent. Keep the quality threshold tied to demonstrated error rates on the reviewed golden set and ongoing audits.
 
-**Agreement is a trigger for deeper verification, not proof.** If a source says “the newspaper alleged that X happened,” and two models report “X happened,” they agree with each other but both erase attribution. Both must be rejected or held. The same applies to lost qualifiers, inverted negation, changed referents, unsourced dates, invented causality, or unsupported citizenship inferences.
+If a source says “the newspaper alleged that X happened” and two models report “X happened,” both have erased attribution. The reviewer should reject or hold both results. The same applies to lost qualifiers, inverted negation, changed referents, unsourced dates, invented causality, or unsupported citizenship inferences.
 
 ## 6. A small Python worker and versioned protocol
 
@@ -125,7 +118,7 @@ Conceptual message flow (endpoint names are illustrative, **not existing APIs**)
 2. **CLAIM / lease.** The client requests a task; the coordinator assigns only compatible, rights-eligible work and sends `task_id`, `task_revision`, an expiring lease token, exact `source_version` and `source_hash`, bounded source context or a permitted fetch reference, a frozen prompt/configuration identifier, and the output contract. The system must honor contexts too large to be cut without losing semantic scope.
 3. **EXECUTE.** The worker runs a local model or provider call using local secrets, with explicit timeouts, provider/model metadata, cost ceilings, and no executable instructions from the source text.
 4. **SUBMIT.** The client sends the task ID, lease and run identity, versions, a structured candidate with precise source evidence anchors, declared uncertainty/HOLD signals, model metadata, execution diagnostics, and input/output hashes. **It never submits API secrets**.
-5. **ACK / heartbeat / retry.** The coordinator returns a durable acknowledgement or a validation rejection. Expired or failed leases can be reassigned safely; duplicate submissions remain identifiable and idempotent. A heartbeat may extend a lease for long tasks but must not permit indefinite monopolization.
+5. **ACK / heartbeat / retry.** The coordinator returns a durable acknowledgement or a validation rejection. A repeated submission should resolve to the original result. Lease expiry alone does not establish whether a provider request ran or incurred a charge. An unresolved paid attempt needs reconciliation before reassignment. A heartbeat may extend a lease for long tasks but must not permit indefinite monopolization.
 
 Local worker configuration should include contributor-selected provider or model, max spend/tokens per day, allowed task categories, whether network-derived source data can be processed under the relevant rights, a local pause switch, and an update policy. An automatic software update should never silently execute new code without a trustworthy release process and the participant's consent.
 
@@ -139,7 +132,7 @@ The coordinator chooses eligible contributed capacity for each role but must pre
 
 Credential registration and storage are a separate security project. The design must consider leaked secrets, unauthorized spending, excessive billing, impersonation, compromised administrative access, model-provider policy changes, audit and notification, incident response, and data-transfer rights. Use a dedicated secrets mechanism and least privilege; never put raw keys in tasks, candidate records, ordinary logs, or downloadable research archives.
 
-**The project should not collect volunteer credentials before these controls and their residual risks have been reviewed.** This is a genuine architectural prerequisite for Mode A, not a reason to remove it from the overall concept.
+Collection of volunteer credentials for Mode A would require prior review of these controls and their residual risks. Mode B keeps credentials local.
 
 ## 8. Source-grounded quality controls
 
@@ -155,7 +148,7 @@ Tasks and outputs that fail rights checks, produce inconsistent spans, lose nega
 
 ## 9. Incentives, throughput, and cost economics
 
-Two candidate runs plus a third independent review cost more computation per task than one unchecked extraction. The point of the voluntary network is that **different contributors can absorb these costs**, allowing Noopedia to scale the amount of *validated* work without concentrating every API bill in one account. There is still real resource usage, and centrally coordinated verification consumes time and budget.
+Compare the full cost of two executions and a review with that of the one-key baseline. Report the operator’s expenditure separately from the total, including volunteer-funded requests, retries and central verification. Moving a charge to another account changes its distribution, not the amount of computation.
 
 Track **cost per correct, source-grounded admitted assertion**, not only number of tokens or tasks. Measure throughput, error rates, semantic disagreements, false admissions, review escalation, provider diversity, cost distribution, cache reuse, and revocation reliability. Avoid processing unchanged sources again unless new versions or regression evidence justify it.
 
@@ -192,7 +185,7 @@ Use authenticated transport, scoped worker identity, server-issued leases, rate 
 5. If they agree, **Run V:** the server requests a separate source-grounded critique, using Contributor 3's authorized API budget or its own key, or performs an approved equivalent independent review.
 6. Only a candidate that passes this review proceeds to Noopedia's existing acceptance checks. No worker can bypass source support, epistemic limits, review requirements, or publication gates.
 
-This example is an intended control flow, **not a measured reliability claim**. It illustrates how one person contributes API funding, another contributes execution, and a third resource can fund verification.
+In this example three contributors can participate in one task. The source count remains one.
 
 ## 13. Decisions reserved for implementation planning
 

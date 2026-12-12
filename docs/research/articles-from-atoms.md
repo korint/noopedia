@@ -7,7 +7,7 @@
 
 ## Question
 
-Noopedia's core promise is that knowledge can be stored as atoms independent of the exposition order of the source text, then recompiled into a new article. The A4 line tested the narrowest version of that promise: take a frozen extracted article, decompose it into an atomic knowledge store, and compile a **new** article from the atoms — with a writer that never sees the original text — then audit whether meaning survived.
+A4 tested how much meaning survived a single-source round trip. For each frozen article, the system extracted and stored atoms. A writer then composed a new article from the atoms without seeing the source text. The audit compared the resulting claims and citations with the reference material.
 
 ## Method
 
@@ -32,9 +32,9 @@ Two follow-up studies repaired what v0's audit found. The semantic-integrity stu
 
 ## What this establishes — and what it does not
 
-Established, for two reference articles: the decompose → store → recompile chain is executable end-to-end with complete claim accounting; citation integrity is mechanically enforceable (0 violations); and the known writer failure modes (polarity, truncation) have identified root causes with validated repairs, measured by blinded sample.
+For two reference articles, the system completed extraction, storage and reconstruction with complete claim accounting and zero citation-integrity violations. Blinded sample checks supported the repairs for polarity errors and truncation. These checks do not establish semantic fidelity across the full population or production readiness.
 
-Not established: full-population semantic fidelity, cross-source narrative assembly, or production readiness. In particular, this is **not** the TS001 experiment — multi-source, multi-template assembly with order-independence and blind baseline comparison — which remains `NOT_RUN` (see [TS001 planned study](ts001-planned-study.md)). The two are different experiments and must not be conflated.
+The [planned TS001 study](ts001-planned-study.md) would test multi-source, multi-template assembly, order independence and comparison against a blind baseline. Its status remains `NOT_RUN`.
 
 ## RC2 external readers and RC3 offline views
 

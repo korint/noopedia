@@ -1,16 +1,12 @@
 # Noopedia — Research Notes
 
-**Navigation:** Use the [main thematic guide](../README.md) to choose a short reading pack. This index covers research results and historical experiments, not the current conceptual authority. This edition contains selected notes and conclusions; the underlying evidence archives are not included.
+The [R2 language studies](../RESEARCH_TESTS_AND_RESULTS.md#r2-studies) test whether readers recover meaning from structured knowledge. Their numbers are independent of AM002 and the earlier ASTRA-R2 review. For EXP-09–20, use the [original research package](../../research/NOOPEDIA-R2-EXP-09-20/README.md), [file map and replay instructions](../FILE_MAP.md) and [casebook](../../research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_CASEBOOK.html).
 
-**New evidence — 9 December 2026:** [Fundamental atom review, deterministic intake and unit objects](atomic-input-and-unit-objects-review-2026-12-09.md). Source archives and offline replay evidence; water, botanical components, source revisions, bilingual reconstruction, 49 intake tests, 10 resolver tests and limitations. Provisional candidate only; no new scientific acceptance status or campaign authorization.
+**Sources.** EXP-09 reuses 46 normalized measurements from 20 [selections with source URLs and locators](../../research/NOOPEDIA-R2-EXP-09-20/exp09_inputs.json): US Census Bureau QuickFacts, NASA Science, USGS, ESA, the Metropolitan Museum of Art, WMO, the UK Met Office and BIPM. These are experimental inputs, not publisher page snapshots. The [study review](../../research/NOOPEDIA-R2-EXP-09-20/NOOPEDIA_EXP_09_20_REVIEW.md) describes the comparisons and their limits.
 
-**Current scope:** [knowledge, not text](../PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text). Historical experiments preserve their original questions, definitions, denominators and outcomes. Future extraction/reconstruction studies evaluate knowledge identified in context, not all meaningful expressions. The [comparative program](../COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) describes compactness and valid zero-atom controls; no new work is authorized by this note.
+The [9 December input and unit prototype](atomic-input-and-unit-objects-review-2026-12-09.md) used an earlier profile. Its 49 intake and 10 resolver tests covered a different question from the R2 reading experiments.
 
 - [EKE-03 results and limitations](../RESEARCH_TESTS_AND_RESULTS.md#eke-03-scientific-closeout) and [AUTO-RECON-01 review](../RESEARCH_TESTS_AND_RESULTS.md#auto-recon-01--r6-review-and-rc1-finalization).
-
-Independent, source-traceable notes on what Noopedia's experiments have actually demonstrated, what failed, and what remains an open question. Each note stands on its own, keeps the original study IDs and negative results, and states precisely what its evidence does and does not support.
-
-These notes summarize historical research runs. They are **not** a claim of production readiness, and a scoped pass in one note is never an aggregate success rate. Where an experiment has not been run, the note says so.
 
 **Read next:** [Worked source-to-article example](../WORKED_KNOWLEDGE_EXAMPLE.md) (real Census results, with a separate invented teaching case), [AM002 findings through EXP-28](../RESEARCH_TESTS_AND_RESULTS.md#am002-exp24-exp28), or [ASTRA-R2 follow-up tests](astra-r2-followup-tests.md) (proposed, not executed).
 
@@ -38,7 +34,7 @@ These notes summarize historical research runs. They are **not** a claim of prod
 
 ## How to read these notes
 
-**Evidence availability:** The repository contains the methods and findings described here, not the original captures, gold tables, evaluation ledgers, or run packages. An archived independent review remains independent within its recorded scope; it does not make the study publicly reproducible. See the [evidence availability table](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
+**Evidence availability:** R2 EXP-09–20 includes the complete offline package. For earlier studies, a methods note or an independent review does not supply the original captures, reference tables or evaluation records. See the [evidence availability table](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability).
 
 - **Scoped results are narrow.** A `PASS_SCOPED` means "this measured behavior held on this corpus with these denominators" — not a general capability.
 - **Negative results are findings.** Zero certified origins, 5/26 full recall, 1/9 judge false positives, and 16 un-replayed runs are reported with the same care as successes.

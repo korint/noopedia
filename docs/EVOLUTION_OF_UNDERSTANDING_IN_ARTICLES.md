@@ -1,19 +1,16 @@
 # Noopedia — Evolution of Understanding in Encyclopedic Articles
 
-**Document role:** enduring project requirement for article composition and the history of ideas.  
-**Status:** intended editorial and semantic behavior; **not** evidence that the current article compiler or user interface implements it.
+**Editorial requirement for article reconstruction.** Automatic coverage of intellectual history has yet to be demonstrated.
 
 ## 1. Central requirement
 
-**A Noopedia article should describe not only its subject, but—where relevant, materially important, and supported by identifiable sources—how human understanding, beliefs, interpretations, and scientific explanations of that subject have developed and changed over time.**
+An article should explain how interpretations of its subject changed when those changes matter to the account and identifiable sources document them. A brief entry may summarize the change and link to a fuller treatment. A separate timeline can supplement the article.
 
-This is a distinguishing goal of Noopedia, alongside deep semantic atomization, evidence-sensitive **MPOV** (multiple points of view), and spatial, temporal, and semantic visualization, including exploratory spherical Noo-View representations.
-
-The history of understanding is **part of the subject's encyclopedia article**, not merely an optional log of page edits, an external timeline, or a separate visualization. Different article lengths and audiences may present it as a section, a short synthesis, or links to a deeper account. Do not invent a historical progression where reliable evidence or relevance is insufficient.
-
-The aim is to represent **how humanity has thought about, explained, debated, and reinterpreted the world**, as well as what can be established about the world itself. Historical beliefs and rejected theories remain meaningful objects of knowledge, but their historical existence is not proof of their correctness.
+Evidence that a community once accepted an explanation supports an assertion about that community at that time. The explanation itself may since have been rejected. A reader must be able to recover the earlier position without mistaking it for the article’s present assessment.
 
 ## 2. Four distinct kinds of history
+
+In the [commission example](ATOM_WORKED_EXAMPLES.md#committee), observation of the readings, a reviewer’s later assessment, a revision of the minutes and a migration of the encoded reference can have four different dates. A historical answer follows the decision actually identified by the reviewer. To describe a later rule, establish that revision separately. A difference between editions alone cannot establish that the earlier opinion changed.
 
 A system must not substitute one of these histories for another:
 
@@ -31,11 +28,11 @@ Source         ── documented VER lineage → revised carrier/content
 Noopedia       ── evidence-linked edit ───→ new knowledge snapshot
 ```
 
-These are separately identified histories, not four names for one clock. Link them only where evidence warrants it, preserving the relevant identities, temporal roles and provenance. A database correction does not change the event, amend a source or establish a discovery. A source publication date is not necessarily the date of the expressed view or the event; capture time is not publication or revision time. See [source lineage](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#version-lineage-and-assertion-correspondence) and [versioned knowledge editing](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#correctable-knowledge-lifecycle).
+A publication date may postdate both the event and the expressed view. Capture can occur later still. Correcting a database entry changes the stored account; evidence is needed to date a discovery or identify a revision of the source. See [source lineage](SOURCE_REGISTRY_AND_TEXT_SPAN_REFERENCES.md#version-lineage-and-assertion-correspondence) and [versioned knowledge editing](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md#correctable-knowledge-lifecycle).
 
 ## 3. Relationship to MPOV
 
-**MPOV and the evolution of understanding are complementary, not interchangeable.**
+Two comparisons can use the same evidence:
 
 - **MPOV is a perspective-specific projection of shared knowledge**, not a catalog of conspiracy theories or alternative truth claims. It can compare different emphases and interpretations even when the underlying factual account is compatible. For example, USSR and US accounts of a Cold War or space-race episode can foreground different institutions, questions, and concerns while sharing evidence-linked event anchors.
 - The evolution of understanding follows changes over time: the emergence of ideas, competing explanations, reinterpretations, revisions, shifts in evidence, and positions that became obsolete or remained disputed.
@@ -54,7 +51,7 @@ Historical assertions about understanding must preserve, as applicable:
 5. **Its epistemic status:** distinguish a historical claim about a belief from whether that belief was or remains supported, disputed, superseded, or invalidated.
 6. **Its provenance:** source passages, versions, dependence between sources, the context of quotation/attribution, and any review and publication restrictions.
 
-Representations should reuse Noopedia's existing source assertion, contextual interpretation, normalized proposition, provenance, temporal qualifiers, and perspective mechanisms (**SAS/CIN/SPP and the applicable accepted contracts**). This requirement **does not itself authorize new persistent tables, record kinds, or a separate history-of-ideas engine**. Any concrete storage extension requires a demonstrated gap and independent validation.
+The [SAS/CIN/SPP distinction](TECHNICAL_FOUNDATIONS.md) separates the recorded statement, its contextual reading and the proposition used for comparison. In the [R2 working profile](ATOM_SCOPE_AND_QUALIFICATIONS.md), attribution identifies the holder of a commitment, while conditions constrain the content at their site. A historical answer must recover both. A period, institution or explanatory model that has its own documented history can be an object with ordinary atoms.
 
 ## 5. Article assembly requirements
 
@@ -67,9 +64,7 @@ For an encyclopedia article where substantial source-supported history of unders
 - Where a shift or replacement is described, specify the supporting evidence or preserve uncertainty about the reason.
 - Keep the assembled text traceable to the underlying atoms, their source passages, and the article's selected output template and versions.
 
-This is a **default editorial coverage requirement**, not a fixed heading that every brief entry must mechanically contain. A short article can summarize the trajectory concisely or point to a detailed treatment. If checked sources do not support such a history, record that as a **scoped coverage gap** rather than fabricate consensus, dates, or discarded theories. Do not imply that the wider world lacks evidence merely because the current corpus lacks it.
-
-The article template should consider the history of understanding an **explicit coverage dimension** during selection, molecule formation, and ranking. A period with fewer repeated sources may still be indispensable to the subject's intellectual history.
+The article template should consider intellectual history when selecting and ranking atoms, whether or not a molecular grouping is available. One contemporary account may document a change absent from many later summaries. If the sources examined cannot establish a history, identify the gap and the corpus examined. The absence of a record in that corpus says little about what other archives contain.
 
 ## 6. Illustrative example: Mars
 
@@ -111,6 +106,6 @@ For a pilot, compare at least one subject with well-documented changes of interp
 
 ## 9. Scope and implementation status
 
-This is a **project-level requirement** for future encyclopedia article assembly. It is not a claim that Noopedia currently generates such sections. Implementation should first reuse existing atomization, provenance, temporal, selection, and article compiler paths. Any architectural change must be justified by concrete counterexamples and measured improvements, with attention to maintenance costs.
+The proposed pilot uses the existing routes for atomization, provenance, temporal interpretation, selection and article compilation. If a distinction disappears, compare the stored interpretation with the retrieved evidence and the final text before attributing the failure to the data model. Any proposed extension should identify the failing case, the measured improvement and the maintenance cost.
 
 See [Project Description and Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md), [Knowledge Lifecycle and Architecture](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md), and [Template-Driven Ranking and Molecular Assembly](TEMPLATE_DRIVEN_RANKING_AND_MOLECULAR_ASSEMBLY.md).

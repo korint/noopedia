@@ -1,0 +1,33 @@
+flowchart TB
+accTitle: EXP‑18 B — two non-nested Apollo 16 questions and reuse of a warranted branch
+accDescr: On one historical N1, Q1 and Q2 share the directed relation between engine firing and lunar orbit but have different quantities. Full retrieval and two reuse variants are compared and refuse identically when common warrant is lost.
+  src["N1 · Apollo 16 · EXP‑09 REF archive<br/>same representation, episode and policy"]
+  q1["Q1 · insertion and duration"]
+  q2["Q2 · insertion and orbit size"]
+  fire["Engine: 374.9 s<br/>Q1, do not repeat in Q2"]
+  orbit["Orbit: first size 170.3 n mi<br/>Q2, retrieve from current reading"]
+  rel["Shared INSERTS_INTO branch<br/>ENGINE_FIRING → LUNAR_ORBIT"]
+  proof["5 atoms/relation in closure<br/>E_LINK_1, SUP, ASS, scope, standing"]
+  full["Fresh full typed read"]
+  inc["Typed receipt and semantic whole<br/>common guard, different presentations"]
+  out["Identical Q2 packets<br/>typed node reads 7 → 2 in both reuse modes"]
+  mask["Offline: warrant unavailable<br/>or basis changed with same IDs"]
+  safe["Q1 and Q2: relation WITHHOLD<br/>each retains its own numerical fact"]
+  src --> q1
+  src --> q2
+  q1 --> fire
+  q1 --> rel
+  q2 --> rel
+  q2 --> orbit
+  rel --> proof
+  proof --> full
+  proof --> inc
+  orbit --> out
+  full --> out
+  inc --> out
+  proof -.-> mask
+  mask --> safe
+  classDef evidence fill:#dcecff,stroke:#3467a1,color:#142744;
+  classDef diagnostic fill:#fff0d6,stroke:#a56622,color:#442b13;
+  class src,q1,q2,fire,orbit,rel,proof,full,inc,out evidence
+  class mask,safe diagnostic

@@ -1,16 +1,20 @@
 # Noopedia — Semantic and Epistemic Principles
 
-EKE-03A Addendum 03, accepted within scope (internal) separates reverse lookup, role-swapped inference, symmetry and separately asserted reverse relations. A vector may reference exact parameter occurrences rather than duplicate data. Where explicitly qualified, inverse transformations can inspect source-specific quantities without manufacturing evidence or projecting unsupported parameters; null means unresolved in the fixture, not zero.
+An assertion can accurately report a hypothesis that later proved false. Three questions therefore require separate answers: what does the claim mean, which passage supports that reading, and what warrants accepting it as true? The [R2 working specification](ATOM_SPECIFICATION.md) describes the representation of claims. The following experimental results concern the limits of what a consumer can infer from that representation or from earlier research formats.
 
-EKE-03A offline evidence, accepted within scope (internal): distinguish a native represented relation, separately qualified semantic role mapping and proposed enrichment. A semantic vector can be an operational observation rather than an independent assertion. Inspection preserves polarity, modality, standing and dependencies; unrealized or dependent content cannot thereby become an occurred event. Valid ownership/type constraints do not prove an approved interpretation correct. A source-warranted but absent contrast cannot be reconstructed by co-location, B1 lineage or relation count.
+## Evidence from bounded studies
 
-Accepted EKE-01 evidence (internal) adds two concrete separations: documentary support for a proposal does not by itself license an operation, and model agreement can miss both a false whole-root attachment and unsupported cross-source identity. Correspondence, referent or event identity, and independence of warrant are separate questions; only the declared operation and applicability may consume a justified witness.
+EKE-03A Addendum 03 (internal) distinguishes reverse lookup, inference by exchanging roles, symmetry and a separately asserted reverse relation. A vector can point to an existing parameter occurrence. A qualified inverse transformation can inspect the associated quantity without creating a second attestation or assigning a parameter to an unsupported role. In that fixture `null` meant unresolved, not zero. It is not an R2 value.
 
-[EXP-35-R1 scoped acceptance](research/am002-exp35-r1-occurrence-transport.md) distinguishes a physically valid addressed use, source support, and a licensed relationship operation. In particular, address resolution into the whole operand set was not proof that the selected use denoted a specific operand; conservative withholding was not semantic repair. Audit metadata does not carry authority; scoped same-profile semantic assessments and authored role maps do not license identity, equivalence or evidence independence.
+EKE-03A (internal) compared a natively represented relation, a separately justified mapping of roles and a proposed enrichment. A semantic vector can expose an existing relation without asserting another one. Following it preserves the original modality, polarity, status and dependencies. A type-correct link alone cannot recover a missing contrast or turn a possible event into an occurrence.
 
-EKE-02-R1’s scoped experimental evidence (internal) illustrates that a supported same-event description reference can preserve two non-equivalent assertions and distinct subevents. Its supplied premise is not a discovery finding and does not establish evidence independence. A local context attachment likewise does not qualify the entire proposition.
+In EKE-01 (internal), models could agree on an erroneous attachment to a whole root or an unsupported cross-source identification. An alignment between passages, identity of the event described and independence of the sources each require their own justification. Evidence for one operation need not support another.
 
-Preserve what a claim means, what its source supports, and what warrants treating it as true. These are separate questions. The principles guide design and review; they do not prescribe a storage format or establish that the behaviors are implemented.
+In [EXP-35-R1](research/am002-exp35-r1-occurrence-transport.md), an address could resolve to the set of operands without identifying the intended member. Withholding the operation prevented misuse but did not repair the missing distinction. Neither audit metadata nor an authored role map established equivalence or independent support.
+
+EKE-02-R1 (internal) took a common event as a supplied premise. The two descriptions retained different assertions and subevents. The test did not discover the correspondence or establish independent support. It also distinguishes a condition on one binding from a condition on the proposition as a whole.
+
+Acceptance of these studies applies to their stated experimental conditions.
 
 ## 1. Semantic content
 
@@ -22,13 +26,15 @@ For the knowledge extracted from a source, atomization preserves the typed roles
 
 ### Context, interpretation and temporal binding
 
-An atom is a unit of knowledge, not an arbitrary unit of linguistic meaning, a segment of text or a storage record. A source expression can be essential evidence for knowledge established in context without itself requiring an atom. Its meaning may depend on earlier or later text, definitions, a quotation's attribution or a referenced table. Preserve the minimal sufficient context and exact evidence spans, not just the sentence containing the words. Resolve ambiguity when the source context warrants it; otherwise preserve or hold the alternatives without promoting them to unconditional propositions. Grammatical completeness is not semantic sufficiency for knowledge extraction: an unidentified referent or unresolved material scope may prevent a phrase from yielding a standalone knowledge atom. Context may establish the referent without requiring a globally named entity. Do not substitute a generic class for an unresolved particular subject. This is a question of what knowledge the source supports, distinct from whether that knowledge is true, disputed or hypothetical.
+An atom represents a meaningful unit of knowledge and may contain several independently addressable observations. The text needed to interpret one observation can span a definition, an attributed quotation and a table. Retain the relevant passages even when none supplies an additional assertion on its own.
+
+Context may identify a particular subject without giving it a globally unique name. Replacing an unresolved individual with a class changes the claim. When the evidence does not settle a material ambiguity, retain the competing readings with their qualifications or leave the interpretation unresolved.
 
 An event's occurrence, a state, its validity interval, an observation and a report are different semantic roles for time. A date attached to one does not automatically apply to the others. A state described in a year need not persist throughout that year. Changes inferred from successive states need explicit premises and must not acquire unsupported dates. Normative force, exceptions and applicability belong to rules; they are not claims that the regulated events occurred. A revisable inference is distinct from a correction of its underlying source assertion.
 
 ### Preservation is relative to declared observations
 
-**In plain language:** separating a piece of knowledge is safe only while its required answers remain recoverable from the resulting components and their bindings, under the intended contexts and updates. Preserving every individual word, value or object is not sufficient if their meaningful relationships disappear.
+A decomposition preserves a specified set of observations if their answers remain recoverable from the components and their bindings, including after the updates under study.
 
 For example, “Ivan bought an apple for EUR 5; Peter bought a pear for EUR 3” and “Ivan bought a pear for EUR 3; Peter bought an apple for EUR 5” have the same buyers, items, amounts and total. If atomization keeps only those separate lists, it cannot determine who bought the apple or how much Ivan paid. Keeping the roles associated with each purchase instance repairs that loss for these questions. The same information could be held in one joint expression or in explicitly linked components; a particular physical storage format does not follow from the example.
 
@@ -56,23 +62,17 @@ These are architectural interpretations of scoped evidence, not universal theore
 
 ## 2. Shared semantic principles for knowledge
 
-The aim is to share semantic principles for representing knowledge across domains, not to formalize all linguistic expression or to assume one universal language engine is implemented or complete. The [knowledge-first principle](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text) governs what is extracted; linguistic interpretation serves that goal. **SAS** (source assertion), **CIN** (contextual interpretation), and **SPP** (normalized proposition) distinguish source evidence, interpreted meaning, and policy-qualified comparison. They are not a formal atom identifier or a prescribed code or schema.
+The [knowledge-first principle](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text) makes the intended meaning the basis of comparison across genres. A source profile can help distinguish a prescription in a regulation from a description in a report. It cannot certify either claim as true.
 
-Different source genres and functions may require different ways of interpreting content, but this does not imply separate atomization engines by default.
-
-A **source profile** provides an interpretive context; it is not a basis for certifying truth.
-
-Specialization is permissible only when its necessity has been demonstrated, taking into account both the initial implementation cost and the future cost of maintenance.
+The [SAS/CIN/SPP model](TECHNICAL_FOUNDATIONS.md) distinguishes a source assertion, a contextual interpretation and a normalized proposition suitable for comparison. These are analytical roles, not atom identifiers. A specialized processing route needs evidence of a distinction the shared approach misses and an assessment of implementation and maintenance costs.
 
 ## 3. Types of content
 
-The presence of meaningful content, including a question, metaphor, or narrative transition, does not by itself warrant an atom. Preserve knowledge supported by that content, including attributed or hypothetical knowledge where applicable. Interpret source material in context before deciding whether it supports knowledge; unresolved candidates and non-knowledge expression are not interchangeable.
+An objection to a rule governing two quantities gives no evidence that either value is wrong. The [commission example](ATOM_WORKED_EXAMPLES.md#committee) grounds acceptance of the two measurements independently of the objection. A joint judgment remains about the pair. Two independent denials require two targets with separate negative scope. For instance, if P holds and Q fails, denial of their conjunction is true while denial of each is false. [Scope and attribution](ATOM_SCOPE_AND_QUALIFICATIONS.md)
 
-A source may contain factual assertions, observations, hypotheses, instructions or prescriptions, questions, evaluations, quotations, reports of other people's beliefs, and other semantic constructions.
+A question can document a research concern without asserting its answer. An instruction can establish an obligation without documenting compliance. Interpret metaphors, transitions and quotations in context before deciding whether they supply knowledge. Distinguish passages that support no separate claim from candidates whose interpretation remains unresolved.
 
-The system must not automatically turn an instruction into an event that occurred, a hypothesis into an established result, a source's statement into an objective fact, or ambiguity into definite knowledge.
-
-Preserve these distinctions in the applicable representation. A field named `modality`, `stance`, or `provenance` is not proof that the right operand or source was retained.
+The 12 December proposal distinguishes doubt about a measured value from a confidently asserted approximation. An attributed belief in non-occurrence puts the negation inside the belief. Denying that the person holds the belief puts negation outside it. The proposed placement rules identify that scope for each binding and each joint qualification. [Annotation scope](ATOM_SCOPE_AND_QUALIFICATIONS.md) · [Quantitative modifiers under consideration](ATOM_VALUE_CONSTRUCTORS.md)
 
 ## 4. Epistemic justification
 
@@ -103,11 +103,7 @@ A general atom can collect equivalent attestations, but material differences sta
 
 Accumulate new knowledge without overwriting original assertions, qualifications, interpretations or attestations. A new basis for an otherwise identical proposition need not duplicate the proposition, but its exact source and epistemic scope remain independently inspectable. Typed addressing and a valid digest establish mechanical integrity, not a correct role assignment or warrant; the origin owns its role decision. A licensed projection, including a directional view, does not create new independent evidence. Non-occurrence, occurrence with an adverse outcome, occurrence with no stated outcome, occurrence with an explicitly unknown outcome, uncertainty about occurrence, and source silence are distinct. Deny only the commitment in scope: no decision to reject a pair does not exclude other decisions. Silence does not support a negative event assertion, an unknown assertion, or a claim that no evidence exists elsewhere.
 
-Noopedia preserves provenance, argumentation, contradictions, changes, and the boundaries of what is known.
-
-Historically false statements, contested hypotheses, and uncertain information may have research value in their own right.
-
-Preserving that material does not mean publishing it as established encyclopedic fact.
+A superseded theory may still support a [history of understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md). Preserve its arguments, dates and provenance alongside the evidence that led to its rejection.
 
 ## 6. Reverse assembly
 
@@ -117,21 +113,15 @@ Reverse assembly must not silently strengthen modality, change referents, drop c
 
 **Reverse assembly is not the verbatim recovery of an original work.** Source expression, authorship, original order, and version-specific evidence must remain independently inspectable where permitted. An output may choose a different narrative sequence, but only while respecting meaningful temporal, logical, argumentative, or narrative dependencies.
 
-This does not forbid selectively reproducing an exact expression when it is itself knowledge, a necessary representation, or a permitted source quotation. For selected content, verify exact insertion programmatically, while checking meaning, support and truth separately. Exact bytes of a malformed extraction certify only that retained rendition: not the output of a speculation or an inaccessible original.
+This does not forbid selectively reproducing an exact expression when it is itself knowledge, a necessary representation, or a permitted source quotation. For selected content, verify exact insertion programmatically, while checking meaning, support and truth separately. A byte match against faulty OCR certifies fidelity to that rendition alone, not to an inaccessible original.
 
 ## 7. Engineering principle
 
-These principles establish invariants for the existing architecture; they do not, by themselves, require new tables, permanent record types, an ontology, or separate engines.
-
-Any change to the schema or a mandatory admission path requires concrete counterexamples, a measured benefit, and independent regression verification.
-
----
-
-**Implementation boundary:** These principles describe intended behavior; they do not establish that every behavior has been implemented.
+Test a proposed change to a schema or mandatory admission path against a reproducible counterexample, measure the gain and check independently for regressions. These design criteria do not establish implementation status.
 
 ## Atom structure and empirical verification
 
-The five AM001 reference forms belong to a frozen prototype, not a fixed ontology. Later AM002 development studies distinguish authored representability, automatic extraction and projection, and prose fidelity. They do not establish complete reconstruction or a new form. TS001 is the separate, unexecuted integrated cross-source narrative test. Distinguish the question each test answers from the principles it is designed to probe.
+The [R2 working language](ATOM_SPECIFICATION.md) fixes five expression forms while leaving the semantic vocabulary extensible. The frozen AM001 prototype has its own serialization. AM002 studies separately tested authored representation, automatic extraction, projection and prose fidelity. None establishes complete reconstruction. TS001, the integrated cross-source narrative test, remains unexecuted.
 
 ## Research note — semantic graph structure, attribution and uncertainty (S01)
 

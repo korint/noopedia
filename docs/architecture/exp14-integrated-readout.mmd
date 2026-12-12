@@ -1,0 +1,66 @@
+---
+config:
+  deterministicIds: true
+  deterministicIDSeed: noo-exp14-integrated-readout
+  theme: neutral
+  fontFamily: DejaVu Sans
+---
+flowchart TD
+  accTitle: EXP‑14 — from exact source to four native reads
+  accDescr: Historical EXP‑13 model responses are used without a new call or substitution of authored knowledge. Strict admission, proof of a particular operation, native output and reuse verification are distinct. The authored attribution check is isolated from AUTO.
+  SOURCE["1 · Exact source version<br/>text, representation, locators, rights"]:::archive
+  PROMPT["2 · Historical EXP‑13 request<br/>LOCK, P0/P1, S0/S1, pinned C1<br/>exp13.generation · exp13.p1"]:::archive
+  MODEL["3 · Historical EXP‑13 model<br/>new call in EXP‑14: NOT RUN"]:::archive
+  RAW["4 · Original bytes and handover<br/>REQUEST / INTENT / RESPONSE.raw / RECEIPT<br/>exp13.transport → exp13.custody"]:::archive
+  ADMIT["5 · Strict admission and EXP‑13 accounting<br/>exp13.score / exp12.wire / exp11.type<br/>raw response ≠ checked form ≠ decision"]:::archive
+  STOP["First loss: no body / parse / admission<br/>or refusal of one obligation<br/>exact reason, no filling of AUTO"]:::loss
+  PAIR["6 · Identical AUTO for each profile<br/>PACKETS + TYPE_PINS and their SHA‑256<br/>original rows, addresses and decisions retained"]:::dev
+  STAGE["7 · Strict input projection<br/>dev12_projection.stage / dev11.row_origin<br/>local refusals and original provenance"]:::dev
+  PROOF["8A · Operation proof exp14.proof<br/>issue → verify : pinned binary target_ref<br/>raw row, decision, rule, addresses and supports"]:::proof
+  CHECK["Only a temporary candidate is admitted<br/>dev11.row_origin check; original row unchanged<br/>not proof of value comparison"]:::proof
+  EXT["EXP‑13/B read extension<br/>exp13.b_roles.compose · exact role and occurrence<br/>expression_request = None for AUTO"]:::proof
+  RUN["C · Four-read orchestrator<br/>integrated14.sh → exp14.integrated<br/>four profiles on identical exact AUTO"]:::dev
+  F["frozen · FROZEN<br/>archived consumer"]:::dev
+  L["licensed · LICENSED<br/>archived + operation license"]:::dev
+  E["extended-only · EXTENDED_ONLY<br/>extended, without new license"]:::dev
+  J["joint · BOTH<br/>extended + operation license"]:::dev
+  NATIVE["10 · Response and warrant<br/>full / partial / withhold or not run<br/>values, relations, first refusals"]:::dev
+  REUSE["11 · Withdrawal and reread<br/>verify proof, scope and currency<br/>stale — refuse; history — audit only"]:::loss
+  BREF["8B · Separate authored packet B<br/>B_LOCK / B_CASES / B_CONTROLS<br/>not AUTO or a replacement for a missing row"]:::archive
+  B["Attribution and embedded content<br/>document ≠ speaker ≠ content<br/>speech14.sh → exp14.speech"]:::proof
+  BOUT["Separate B results<br/>binding, its supports or exact refusal<br/>not AUTO score or output"]:::dev
+  REF["Archived EXP‑13/B REF — separate<br/>exp13.b_native → byte comparison of NATIVE13<br/>not original AUTO warrants"]:::archive
+  REVIEW["12 · Comparison and research report<br/>separate tracks, no EXP‑13 rescoring<br/>DEV; not stock S3 or release"]:::dev
+  SOURCE -->|"window, role, exact passage"| PROMPT
+  PROMPT -->|"retained request"| MODEL
+  MODEL -->|"retained original and accounting"| RAW
+  RAW -->|"original and verified handover"| ADMIT
+  RAW -->|"failure or unparsed body"| STOP
+  ADMIT -->|"no admitted AUTO"| STOP
+  ADMIT -->|"paired pinned packets"| PAIR
+  PAIR -->|"pins and common corpus"| RUN
+  RUN --> STAGE
+  STAGE -.->|"exact refusal on AS_WRITTEN"| PROOF
+  PROOF -->|"verified for this case"| CHECK
+  PROOF -->|"refusal of this operation"| STOP
+  STAGE -.->|"separate type and warrant check"| EXT
+  STAGE --> F
+  STAGE --> L
+  CHECK -.->|"if proof exists"| L
+  CHECK -.->|"if proof exists"| J
+  EXT -.->|"extended reading"| E
+  EXT -.->|"extended reading"| J
+  F --> NATIVE
+  J --> NATIVE
+  L --> NATIVE
+  E --> NATIVE
+  NATIVE --> REUSE
+  NATIVE --> REVIEW
+  REUSE --> REVIEW
+  STOP -->|"first loss without substitution"| REVIEW
+  BREF --> B --> BOUT --> REVIEW
+  REF --> REVIEW
+  classDef archive fill:#e5effb,stroke:#265b92,color:#142841
+  classDef dev fill:#fff6d8,stroke:#8a6417,color:#372a0b
+  classDef proof fill:#f0e2fa,stroke:#6f438f,color:#352147
+  classDef loss fill:#fff0dd,stroke:#935519,color:#3d2713

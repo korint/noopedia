@@ -7,7 +7,7 @@
 
 ## Question
 
-Noopedia's admission path is: extract a claim, bind it to an exact verbatim source span, and let an entailment judge decide whether that span supports the claim. This study asks what happens when the span is genuinely verbatim but still does **not** entail the claim — and what the later gates did, and did not, prevent.
+The historical admission procedure linked an extracted claim to an exact source span and asked an entailment judge whether the span supported the claim. These studies examined two cases where the quotation was exact but the support was insufficient. They then tested whether revised checks would prevent admission.
 
 ## Method
 
@@ -32,9 +32,9 @@ The two cases were followed up on separate tracks: D16 (2026-11-11) added a dete
 
 ## What this establishes — and what it does not
 
-Established: on two real, named cases, verbatim span identity did not entail the claim, and a cheap deterministic pre-screen catches each measured class before the judge spends a call, with no weakening of the other screens.
+In both documented cases, an exact quotation failed to establish the extracted claim. The deterministic checks held the two observed patterns before calling the judge, while retaining the other checks.
 
-Not established: that the entailment judge is generally reliable, that no other antecedent-shaped failure classes exist, or that the screens have acceptable precision. The 9-control set is small by design; it documents failure modes, it does not measure their prevalence.
+The nine controls identify failure modes. They cannot estimate their prevalence, establish the judge's general reliability, rule out other antecedent errors or establish acceptable screening precision.
 
 ## Next experiment
 

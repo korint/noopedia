@@ -9,7 +9,7 @@
 
 ## Question
 
-When Noopedia breaks a source paragraph into knowledge atoms (with distinct roles for source assertion, contextual interpretation, and normalized proposition) and then reconstructs an article from those atoms, how much of the paragraph's meaning actually survives? This matters because the whole atom-based approach only works if decomposition is not silently lossy.
+The study tracked which of 26 predefined obligations survived extraction, review and reconstruction of one frozen paragraph. It distinguished source assertion, contextual interpretation and normalized proposition. The obligations belong to the historical protocol; they are not a general count of the paragraph's units of knowledge.
 
 ## Method
 
@@ -35,11 +35,9 @@ D16 added one deterministic guard, placed before the judge, for explicit citizen
 
 ## What this establishes — and what it does not
 
-Established, for this one frozen paragraph: a stage-by-stage measurement of where semantic content is lost; that restoring the evidence context fixes exactly the measured held set (13/13); that a cheap deterministic pre-screen closes the measured citizenship class without weakening the other screens; and that a read-only offline source→atoms→article chain works end-to-end on it.
+For this paragraph, raw extraction preserved 19/26 obligations at the core level and 5/26 in full. Restoring evidence context resolved 13/13 measured holds. The deterministic checks intercepted the tested citizenship errors without weakening the other checks. The read-only offline path completed reconstruction from atoms.
 
-Not established: general semantic completeness for other text, production safety, cross-source independence, or any whole-corpus recall. The honest summary is: on one paragraph, the raw layer keeps roughly three quarters of core obligations and one fifth of full obligations, and the later stages improve gating safety, not raw recall.
-
-<a id="coverage-is-a-stage-specific-measure"></a>
+The later checks improved admission decisions without increasing raw recall. These results establish neither whole-corpus recall nor completeness on other texts, cross-source independence or production safety.
 
 ## Coverage is a stage-specific measure
 

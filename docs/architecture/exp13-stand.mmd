@@ -1,0 +1,35 @@
+---
+config:
+  deterministicIds: true
+  deterministicIDSeed: noo-exp13-stand
+  theme: neutral
+  fontFamily: DejaVu Sans
+---
+flowchart TD
+  accTitle: EXP-13 experimental stand and frozen archive boundaries
+  accDescr: Track A tests wire fidelity with exact archived inventories, no new C1 and the unchanged reader. Track B separately compares the old reader with an opt-in experimental reader on authored controls. Neither track supersedes historical results or stock S3.
+  BASE["Frozen EXP-12/12-R2 archive<br/>exact source, key, C1 subsets and custody"]:::archive
+  TECH["A: separate synthetic preflight<br/>select and seal allowed generation factor(s)"]:::experiment
+  C2["A: fresh C2 only, no new C1<br/>P0/P1 × S0/S1 if selected; original inventory"]:::experiment
+  RAW["A: exact raw and usage ledger<br/>unchanged strict wire and local scoring"]:::experiment
+  STOP["Preflight / transport STOP<br/>record attempted and not-run slots"]:::loss
+  LOSS["Local first loss: parse, wire, warrant or native<br/>not a transport STOP; no REF substitution"]:::loss
+  REF["A: separate authored REF<br/>not model evidence"]:::archive
+  OLD["A: unchanged archived native reader<br/>only admitted rows; REF separately"]:::archive
+  AUTH["B: same authored representation and<br/>historical controls for old and new profiles"]:::experiment
+  COMP["B: isolated old vs opt-in DEV reader<br/>not the primary A reader or stock S3"]:::experiment
+  KLO["B target: K expression attachment;<br/>L/O exact role → occurrence → proof"]:::experiment
+  NEG["B negative and reuse controls<br/>withdrawal, history, scope and receipt pins"]:::experiment
+  REPORT["Separate comparison/custody records<br/>no historical rescore or release"]:::experiment
+  BASE --> TECH --> C2 --> RAW -->|admitted| OLD --> REPORT
+  TECH -->|preflight not passed| STOP
+  C2 -->|transport STOP| STOP
+  RAW -->|not admitted| LOSS
+  OLD -->|native proof or role refused| LOSS
+  REF --> OLD
+  BASE --> AUTH --> COMP --> KLO --> NEG --> REPORT
+  STOP --> REPORT
+  LOSS --> REPORT
+  classDef archive fill:#e5effb,stroke:#265b92,color:#142841
+  classDef experiment fill:#fff6d8,stroke:#8a6417,color:#372a0b
+  classDef loss fill:#fff0dd,stroke:#935519,color:#3d2713

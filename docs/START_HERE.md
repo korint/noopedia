@@ -1,12 +1,6 @@
 # Noopedia in plain language
 
-**Looking for a specific topic?** Use the [main thematic guide](README.md) for short reading paths; this page remains the plain-language introduction.
-
-**Exploring organized knowledge:** the [open object-type catalog and Knowledge Tree](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md) shows how an object such as Celsius has the broad template TECH and concrete type `measurement_unit`, while its relations to fields such as metrology can support navigation by disciplines. These are different dimensions of knowledge, not different storage formats.
-
-**Current direction (9 December 2026).** One object identity, all knowledge in atoms, one common structural model, many language and task presentations. Names and both object classifications are atoms. The ten templates and fourteen layers preserve meaningful ways of perceiving, investigating and organizing knowledge rather than flattening it into a collection of facts. The broad template and specific type choose helpful research questions, editor controls and default views. [Conceptual organization](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#unity-without-loss-of-organization). [Structural principles](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [recent small-scale experiments](research/atomic-input-and-unit-objects-review-2026-12-09.md).
-
-This is a guide to the research, not a software manual. Start with what Noopedia is trying to preserve, then follow a real example before reading the detailed design.
+[Documentation guide](README.md) · [A first atom](ATOM_SPECIFICATION.md) · [Research results](RESEARCH_TESTS_AND_RESULTS.md#r2-studies)
 
 ## Why organize knowledge differently?
 
@@ -14,7 +8,7 @@ Imagine that three research papers discuss the same experiment. One reports an o
 
 Noopedia investigates a different organization: record knowledge and its evidence in a reusable structure, keep disagreements and revisions visible, and assemble different explanations from it. The goal is not only better articles. Inspired by Vernadsky's conception of a common scientific apparatus, the project asks whether the structure of accumulated knowledge can help people find unanswered questions and carry out new investigations. This remains a scientific ambition, not a demonstrated result.
 
-**The distinction that matters for the atomic approach:** a good automatic converter creates an initial, evidence-linked representation of knowledge. The shared representation must be designed for completeness, precise meaning, correction and reuse, even when that first conversion is imperfect. A person should be able to correct a wrongly attached date, add a missing qualification or contribute a new supported observation without rewriting the source or a generated article. The same corrected knowledge should then support many outputs. Automatic atomization is essential; perfect automatic extraction is not the definition of a successful knowledge model.
+A first extraction can attach a date to the wrong observation. A contributor should be able to correct that association once, with its evidence, while retaining the original source and the earlier reading. An article and a timeline can then draw on the corrected observation.
 
 **We atomize knowledge, not text.** An encyclopedia article describes knowledge; its paragraphs are not atoms. A diary or poem may contain knowledge, but the artistic expression need not be represented. For example, “But the day is past” alone does not establish a date. In the context of dated diary entries it can help identify an event's date: the atom should represent the supported date or relationship, not repeat the phrase. Likewise, “the leaf is green on both sides” in isolation does not establish knowledge about an identifiable leaf or defined class. If the context supplies that information, extract the supported property; do not turn an unidentified leaf into a claim about all leaves. Some sources legitimately yield no atoms. See the [knowledge-first principle](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#knowledge-not-text).
 
@@ -26,12 +20,16 @@ Noopedia investigates a different organization: record knowledge and its evidenc
 | What somebody actually wrote or reported | SAS (source assertion). This is a source occurrence, not proof of truth. |
 | What the statement means in its context | CIN (contextual interpretation); keep uncertainty and alternatives when necessary. |
 | Meaning that can be compared and reused across sources | SPP (normalized proposition); equivalence is scoped and does not erase individual evidence. |
-| A unit of knowledge with correctly attached roles and qualifiers | A knowledge atom is a reusable unit of knowledge, not a sentence fragment or any arbitrary meaningful expression. Five frozen reference forms are a starting hypothesis, not a ceiling or a storage format. |
+| A unit of knowledge with correctly attached roles and qualifiers | A knowledge atom is a reusable unit of knowledge, not a sentence fragment or any arbitrary meaningful expression. The [working specification](ATOM_SPECIFICATION.md) uses five forms. An atom may contain several addressable observations. |
 | Related meanings that naturally belong together | A semantic whole can emerge from linked atoms; an intrinsic knowledge molecule is one possible organization of them. A question may select all or part of such a whole, or use atoms directly. Neither a molecule nor a task grouping is another atom or independent evidence. |
 
 A semantic vector is a typed relation between addressable units, not an embedding or a proof that a path is valid. An output template chooses what a reader needs. MPOV (multiple points of view) lets one inspect different attributed perspectives without treating them as equally justified. Noo-View and Noo Atlas are exploratory presentation instruments. See the [glossary](reference/GLOSSARY.md).
 
+The same [object](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) can be examined from different perspectives. The unit Celsius has a broad classification (`TECH`) and a specific type (`measurement_unit`). Its relationship to metrology supports [navigation by discipline](OBJECT_TYPES_AND_KNOWLEDGE_TREE.md). The [ten templates and fourteen layers](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md#unity-without-loss-of-organization) organize such questions without requiring a different expression language for each field.
+
 ## From a source to a new explanation
+
+Suppose two books give the same population for a city in 1950. If they use the same boundary and counting basis, one observation can carry both sources. A survey counting a larger area in the same year deserves its own binding. A question about 1950 may need both answers with their definitions. Other years can stay in the same atom without appearing in this answer. This is how accumulation and retrieval fit between atomization and reconstruction. [Worked population example](ATOM_WORKED_EXAMPLES.md#population)
 
 ```text
 Original source/version + evidence
@@ -71,7 +69,7 @@ Read the [worked example](WORKED_KNOWLEDGE_EXAMPLE.md). The teaching case introd
 |---|---|
 | The idea and its intellectual roots | [Philosophy](PROJECT_DESCRIPTION_AND_PHILOSOPHY.md), then [Vernadsky](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md). |
 | How people would read and explore it | [Worked example](WORKED_KNOWLEDGE_EXAMPLE.md), [MPOV](MPOV_MULTIPLE_PERSPECTIVES.md), [history of understanding](EVOLUTION_OF_UNDERSTANDING_IN_ARTICLES.md). |
-| How to develop a prototype | [Lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md), [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [detailed atom candidate](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [decision authority](DOCUMENTATION_STATUS_AND_DECISIONS.md). |
+| How to develop a prototype | [Lifecycle](KNOWLEDGE_LIFECYCLE_AND_ARCHITECTURE.md), [structural model](KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md), [atom specification](ATOM_SPECIFICATION.md), [earlier design alternatives](ATOM_MODEL_COMPREHENSIVE_DESIGN.md), [decision authority](DOCUMENTATION_STATUS_AND_DECISIONS.md). |
 | How to test the science | [Meaning preservation](research/meaning-preservation.md), [results](RESEARCH_TESTS_AND_RESULTS.md), [ASTRA-R2 follow-up test plan](research/astra-r2-followup-tests.md), [standing programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md). |
 | What has actually been achieved | [Project status](PROJECT_STATUS.md), [evidence availability](RESEARCH_TESTS_AND_RESULTS.md#evidence-availability). |
 

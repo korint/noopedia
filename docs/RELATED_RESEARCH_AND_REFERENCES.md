@@ -1,15 +1,22 @@
 # Noopedia — Related research and references
 
-**Literature inventory and comparative research basis.** Initial inventory: 25 November 2026. The purpose is to relate Noopedia's research to existing work, discover transferable methods, and specify falsifiable comparisons. This is not a systematic review, a claim of priority or novelty, an implementation inventory, or a list of formal dependencies.
+The [literature register](#living-register) identifies which edition of each work was examined, how much was read and which comparisons it supports. The [reading queue](#reading-queue) lists open questions by source. The [research program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda) groups them by scientific problem.
 
-**Working entry points.** [Current per-source register](#living-register) · [reading queue](#reading-queue) · [scientific programme](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md#project-wide-research-agenda). Earlier access notes below are dated records.
+The initial inventory dates to 25 November 2026. This selective bibliography supports comparisons of methods; it is not a systematic review and establishes no claim to priority or novelty.
 
 ## Evidence and reference status
 
-- The bibliography combines historical annotations, a staged literature review, and a publication metadata check. A citation in this inventory is not necessarily a source read in full. The literature motivates **research questions**, not evidence of implemented Noopedia mechanisms.
-- `STANDARD_SECTIONS` / `PUBLISHER_SECTIONS`: relevant sections available and inspected; `ABSTRACT` / `PUBLISHER_ABSTRACT`: abstract or preview inspected; `BIBLIOGRAPHIC_RECORD`, `DATASET_CATALOG`, `AUTHOR_PROJECT_AND_METADATA`: bibliographic/project-level evidence only. None of these labels asserts reproduction. Full-text analysis, redistribution rights and experimental reproduction are separate claims. See the [results registry](RESEARCH_TESTS_AND_RESULTS.md) for the experiments that actually ran; a paper's measurements are never Noopedia results.
-- In the original staged inventory LR01–LR62 are stable local bibliography IDs, not experiment IDs. The earlier W01–W56/E11–E26 bibliography has not been fully reconciled by DOI and title. This inventory is not exhaustive.
-- Noopedia atoms are not identical to independent fact-checking claims, OpenIE tuples, AMR nodes or LegalRuleML rules. Noopedia needs source assertions, contextual interpretation, normalized propositions, explicit dependencies, provenance and multiple compositions; each mapping must be checked.
+LR01–LR62 identify works in the original staged inventory, not experiments. Reconciliation of the earlier W01–W56/E11–E26 bibliography by DOI and title remains incomplete. The dated notes retain the evidence available at each stage.
+
+| Original access label | Material inspected |
+| --- | --- |
+| `STANDARD_SECTIONS` / `PUBLISHER_SECTIONS` | Relevant sections of a standard or publication |
+| `ABSTRACT` / `PUBLISHER_ABSTRACT` | Abstract or preview |
+| `BIBLIOGRAPHIC_RECORD`, `DATASET_CATALOG`, `AUTHOR_PROJECT_AND_METADATA` | Bibliographic, catalog or project information only |
+
+Access, full-text analysis, redistribution rights and experimental reproduction are separate questions. The [results registry](RESEARCH_TESTS_AND_RESULTS.md) records Noopedia experiments. Measurements reported by other authors remain attributable to their studies.
+
+A comparison with fact-checking claims, OpenIE tuples, AMR nodes or LegalRuleML rules must identify what each representation preserves. Relevant distinctions include source assertions, contextual interpretations, normalized propositions, explicit dependencies, provenance and reuse in different compositions.
 
 **AM002-LIT-01 S00 access note (2026-11-25).** The 34 existing LR IDs and cited URLs were inventoried from this document. No external primary source was opened during this preparation step; entries are `TO_READ` for the staged study and actual access is `NOT_ACCESSED`, with the earlier evidence labels retained as historical records. Source versions, licenses and external links will be verified when the relevant sources are read. The source index (internal) in the full research archive records this distinction. At that stage the W/E ledger was absent from the `docs/`-only input, so historical deduplication remains incomplete. UMR LR14/LR15 and AnCast++ LR34 have priority.
 
@@ -20,9 +27,9 @@ All 62 primary citation targets were reconciled against the staged source index.
 ## Existing intellectual and experimental basis
 
 - V. I. Vernadsky, *Scientific Thought as a Planetary Phenomenon*, §61, chapter 3. [Russian text](https://infoliolib.ru/philos/vernadsky/nmysl3.html); [RAS archive](https://www.arran.ru/node/1369). See [philosophical foundation](VERNADSKY_NOOSPHERE_AND_SCIENTIFIC_APPARATUS.md) for the bibliography and scope of the project's use.
-- R1 `01_IMPLEMENTATION_MAP.md`–`06_GAPS_AND_RECOMMENDATIONS.md`: existing field inventory, model comparison, initial typology, negative controls and proposed gaps; used in the [comprehensive design](ATOM_MODEL_COMPREHENSIVE_DESIGN.md). These internal source records were named in the supplied docs, not independently re-read here.
+- R1 `01_IMPLEMENTATION_MAP.md`–`06_GAPS_AND_RECOMMENDATIONS.md`: existing field inventory, model comparison, initial typology, negative controls and proposed gaps; used in the [comprehensive design](ATOM_MODEL_COMPREHENSIVE_DESIGN.md). The documentation cites these internal records; the inventory did not independently reassess them.
 - Historical D14–D17, INT-05/06, SCALE-1, A4, D12-F1 and Stage 7 WP4/WP6 results: see [research notes](research/README.md). Their individual evidence scopes and negative findings remain unchanged.
-- AM001 frozen experimental model and AM002 MINI/AUTOQA: see the [research results registry](RESEARCH_TESTS_AND_RESULTS.md) for the distinction between completed scoped studies and planned validation. MINI-04's final independent report and pair map were available in the supplied final review ZIP; MINI-05's final report and link expressivity map are now available in `AM002_MINI05_RESULT.zip` and summarized in the research results registry. The historical W01–W56 source files must be recovered/merged in the live workspace, not reconstructed from memory.
+- AM001 frozen experimental model and AM002 MINI/AUTOQA: see the [research results registry](RESEARCH_TESTS_AND_RESULTS.md) for the distinction between completed scoped studies and planned validation. The final review archive included MINI-04's independent report and pair map. `AM002_MINI05_RESULT.zip` contains MINI-05's report and link expressivity map. Reconciling W01–W56 requires the historical source files.
 
 ## Annotated external bibliography
 
@@ -208,12 +215,12 @@ Noopedia research question: Compare provenance of source, extraction, interpreta
 
 ## Reading order and boundaries
 
-1. Give particular priority to LR14–LR15 and LR34 (UMR and AnCast++) for atom vectorization and cross-sentence links. Read LR04–LR06, LR09, LR01 and LR19 alongside the completed MINI-04 and MINI-05 evidence. They address the currently demonstrated context, attachment and operator problems.
-2. Then examine LR11, LR20, LR24 and LR30 for molecules and meaning-preserving composition; LR07, LR22, LR23, LR26 and LR27 for complementary error analysis, not a new autonomous verifier project.
+1. LR14–LR15 and LR34 (UMR and AnCast++) have priority for comparing typed, directed links across sentence boundaries. LR04–LR06, LR09, LR01 and LR19 address the context, attachment and operator problems observed in MINI-04 and MINI-05.
+2. LR11, LR20, LR24 and LR30 inform comparisons of molecular groupings and meaning preservation in composition. LR07, LR22, LR23, LR26 and LR27 supply complementary methods for error analysis.
 3. Read LR02–LR03 and official [LegalRuleML examples](https://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/os/examples/normalized/) for a domain-specific comparison after core semantics. LR03 also has a [2026 preprint](https://doi.org/10.2139/ssrn.6602381); version-specific numerical results must not be combined with the later journal version.
 4. Review multilingual semantic representations, frame roles, temporal/provenance vocabulary and retrieval optimization only where a test question motivates them. A standard or citation is not by itself a reason for implementation.
 
-The [comparative research program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) groups these references by research question rather than prescribing one experiment per paper. The research coordinator maintains the current executable plan in the existing AM002 roadmap, with a separate legal-domain line if authorized.
+The [comparative research program](COMPARATIVE_SEMANTIC_RESEARCH_PROGRAM.md) groups these references by question. The AM002 roadmap distinguishes planned work from literature leads, including the conditional legal-domain comparison.
 
 ## AM002-LIT-01 S01 — verified reading update (2026-11-25)
 
@@ -313,7 +320,7 @@ No LR06/LR20/LR24–26 status change, no new experiment or runtime validation; n
 A record describes a particular work, release, specification or edition and the question for which it was inspected. A source can have several questions with different outcomes. Append dated changes, identify which earlier assessment they qualify and keep the historical source notes. The following axes are independent.
 
 | Axis | Values and evidence required |
-|---|---|
+| --- | --- |
 | Discovery and identity | **Located** captures a candidate with a recoverable reference. **Metadata checked** identifies the verified title, authors or responsible organization, edition/date and primary locator. A working URL alone leaves the record at located. A preprint, release and journal version may need separate treatment. |
 | Reading | **Uninspected**, **record**, **abstract**, **partial**, **full**. Full identifies the named object, including a single guide page or directory when applicable. Access to a PDF does not establish that it was read. Record the precise sections inspected. |
 | Comparison | **Lead** identifies a question; **compared** requires a stated mechanism, point of correspondence and limit. For an annex versus a missing standalone file, keep separate judgments. |
@@ -326,7 +333,7 @@ A record describes a particular work, release, specification or edition and the 
 ### Priority reading by expected change to a scientific decision
 
 | Order | Sources and specific reading | Decision or stopping rule |
-|---|---|---|
+| --- | --- | --- |
 | 1 | LR64 accessibility and binding, LR63 formation/conversion; LR69 revision postulates and LR85 original chapter; LR91 copying assumptions | Resolve which guarantees have a countermodel and whether independence is observable. Reuse exact prior results first. A new theorem about the general model stays coordinated with published ASTRA-R1/R2 work. |
 | 2 | LR67 positive-query derivations, LR68 selectors, LR92 cell/row semantics and LR93 canvas/annotation; LR14/15/34 and exact LR43/44 release only for an unresolved UMR endpoint | Draft one typed evidence or relation comparison. Stop if the necessary element is absent or the existing crosswalk answers the question. |
 | 3 | LR01 and LR53–57 for unresolved standalone rule interchange; LR77/78 scoring, LR75 assessment criteria, LR76 annotation and LR88 historical time | Pin a control for CR-09 or TS001 without repeating S07, R12 or C1. Record inaccessible files separately from annex evidence. |
@@ -876,10 +883,10 @@ International Image Interoperability Framework Consortium, version 3.0, 3 June 2
 
 ## ASTRA-R2 external comparison (28 November 2026)
 
-The external R2 study reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (internal), bibliographic registry (internal) and comparison matrix (internal) retain its local citation IDs, version and access scope. This is an attributed reading record, not a claim that the current editor independently reread the 34 works; the pre-existing LR IDs/statuses are not overwritten. The principal transferable distinctions are:
+The external ASTRA-R2 study, distinct from the [R2 language studies](RESEARCH_TESTS_AND_RESULTS.md#r2-studies), reports 34 sources (32 relevant-section readings, two abstract/card readings) and 19 comparison rows; the annotated bibliography (internal), bibliographic registry (internal) and comparison matrix (internal) retain its local citation IDs, version and access scope. The reading assessments are those of ASTRA-R2. They do not revise the independent LR identifiers or statuses.
 
 | Research family and R2 local IDs | Transfer to Noopedia and limitation |
-|---|---|
+| --- | --- |
 | [DET](https://lsv.ens-paris-saclay.fr/Publis/PAPERS/PDF/NSV-tods10.pdf), [FAG](https://www.comp.nus.edu.sg/~lingtw/papers/fagin.pdf), JOIN | Query determinacy, lossless relational decomposition and joint constraints. General mathematical results require stated classes and assumptions; no universal knowledge preservation follows. |
 | FOL, HOL, EV, W3CN, DRT, MRS, DB, FRAME, CG | Types, event-instance roles, binding, capture-free substitution, compatible readings and missing roles; require explicit signature and semantics. |
 | AMR, SMATCH, UMR, UMRP | Graph alignment and real multilingual annotations; similarity or schema-specific scores do not certify source ownership, warrant or joint meaning. |

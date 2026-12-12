@@ -1,6 +1,6 @@
 # EXP-35-R1 — Occurrence-preserving transport and semantic verification
 
-**Evidence availability:** This public edition reports findings and their limits. The underlying source captures, private review records, experimental code and replay archives are not included.
+[Evidence available for this AM002 study](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability)
 
 **`VERIFY / RESEARCH_DONE / ACCEPT_SCOPED`.** Exact lead decision (internal) · Stage B (internal) · Frozen report and evidence (internal). Parent EXP-35 is `PARTIAL / ACCEPT_SCOPED`; no frozen results changed. AM001 unchanged; AM002 OPEN.
 

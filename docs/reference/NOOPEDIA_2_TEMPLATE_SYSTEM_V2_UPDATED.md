@@ -4,9 +4,12 @@
 
 <a id="templates-as-research-editor-and-display-profiles"></a>
 
-## Current project decision — 9 December 2026
+<a id="current-owner-decision--9-december-2026"></a>
+<a id="current-project-decision--9-december-2026"></a>
 
-**Authority for current conceptual design.** The ten templates `BIO`, `CHRONOS`, `TOPO`, `LOGOS`, `TECH`, `ART`, `ORG`, `ETHNOS`, `PHENOMENON`, `ARTIFACT` are meaningful broad classifications of the subjects of human perception and inquiry, used for research, editing and presentation. They are not an exhaustive partition of reality, a closed ontology, distinct wire formats or storage schemas. Their existing codes, conceptual distinctions, question lists and connections to the fourteen-layer framework are retained as active conceptual design. They are not merely UI categories. The more specific `type` of an object is independent of its atom `form`. The owner fixes the example `celsius` to **`TECH / measurement_unit`**. Both template and type are mandatory classification atoms of an admitted knowledge object; names, synonyms and all other semantic properties are atoms too. Technical identity (`id`, proposed `lid`) is distinct from knowledge. Resolve classifications through evidence and reviewed policy; keep historical/conflicting assertions. The default profile can be changed without rewriting the knowledge, and no forced split or immutable template is required merely by a presentation classification.
+## Classification and presentation — 9 December 2026
+
+The ten templates `BIO`, `CHRONOS`, `TOPO`, `LOGOS`, `TECH`, `ART`, `ORG`, `ETHNOS`, `PHENOMENON`, `ARTIFACT` are meaningful broad classifications of the subjects of human perception and inquiry, used for research, editing and presentation. They are not an exhaustive partition of reality, a closed ontology, distinct wire formats or storage schemas. The more specific `type` of an object is independent of an atom’s `form`. For example, the unit `celsius` is classified as `TECH / measurement_unit`. Both template and type are mandatory classification atoms of an admitted knowledge object; names, synonyms and all other semantic properties are atoms too. Technical identity (`id`, proposed `lid`) is distinct from knowledge. Resolve classifications through evidence and reviewed policy; keep historical/conflicting assertions. The default profile can be changed without rewriting the knowledge, and no forced split or immutable template is required merely by a presentation classification.
 
 ### Why the ten distinctions matter
 
@@ -25,7 +28,7 @@ The original distinctions are retained because each makes a different kind of qu
 | `PHENOMENON` | Natural and social processes | What is observed, under what conditions, by what mechanisms, with what development and effects? |
 | `ARTIFACT` | Individual material objects and their histories | What is the object, how was it made, what are its material, condition, provenance and evidential significance? |
 
-A template is meaningful even before a GUI exists: it guides investigation, comparison and the identification of gaps. Its questions are not evidence of answers, nor grounds to atomize literary expression itself. Specific types refine this guidance (`TECH / measurement_unit` is the owner's explicit choice for Celsius). The categories may overlap and can evolve; their value is not contingent on their exhaustiveness. No new classification or template is introduced here.
+A template suggests questions and highlights gaps. It cannot supply an answer or justify a claim without evidence. More specific types refine the questions: for a unit, ask which quantity it measures and how its scale is defined.
 
 The original detailed template anatomy in §5 below remains a source of active research questions and conceptual distinctions. Its storage and enforcement prescriptions must be read through the current common atomic model. The same applies to the [fourteen-layer framework](NOOPEDIA_2_LAYER_MODEL_V2_UPDATED.md): the original conceptual functions are retained even when indexes and interfaces are implemented differently.
 
@@ -39,7 +42,7 @@ The original detailed template anatomy in §5 below remains a source of active r
 
 For `TECH / measurement_unit`, the default editor may offer name(s) and aliases, symbol, measured quantity, system, definition, related units, scale/interval where applicable, history and evidence. These are proposed controls, not additional atomic fields or required values. Select units from derived `UNITS`, filtered by explicit quantity kind; new units/aliases are separately registered/reviewed. The default display may present the same atoms as a localized unit card, equations and related objects. No GUI or universal conversion engine is implemented by this documentation change. See [structural model](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-object-identity-and-classification) and [typed input](../KNOWLEDGE_ATOMS_AND_STRUCTURAL_MODEL.md#atomic-input-and-typed-references).
 
-**Conceptual continuity and historical implementation reference below.** The October specification is preserved both for its still-relevant conceptual distinctions, questions and layer relationships and for interpretation of prior runs. Its conceptual content is not retired merely because storage details are superseded. Its descriptions of template-specific extraction allowlists, independent storage classes, locked/immutable templates, exhaustive coverage and a single master schema generating per-template DDL are superseded for the current knowledge model by the project decision above. References below to unchanged F1–F10 or previous canonical target status are statements about that historical version, not present-day authority to impose those requirements on atoms. Retain the original conceptual functions and useful safeguards (provenance, scope, temporal accuracy, no duplicate authority) independently of the old storage contract. No historical experiment is regraded.
+**Historical specification.** The October text below records the rationale and rules used by earlier experiments. Its F1–F10 storage prescriptions, extraction allowlists, fixed classifications and proposed schema generator do not govern R2. The distinctions among subjects, questions and layers still inform the design.
 
 ---
 
@@ -48,7 +51,7 @@ For `TECH / measurement_unit`, the default editor may offer name(s) and aliases,
 
 **NOOSPHERE Template System — Full Specification (v2)**
 
-**Historical status as of 13 October 2026: canonical TARGET specification of the Template System (10 templates, storage classes, F1–F10 rules).** Current authority is the project decision above. The Core Architecture Brief §5 is a summary. It does not assert full implementation of the template master YAML or production storage.
+**Historical status as of 13 October 2026: canonical TARGET specification of the Template System (10 templates, storage classes, F1–F10 rules).** For current classification, see the December decision above. The Core Architecture Brief §5 is a summary. It does not assert full implementation of the template master YAML or production storage.
 
 **1\. What a Template Actually Is (and What It Is Not)**
 

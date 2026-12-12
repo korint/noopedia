@@ -1,0 +1,35 @@
+%%{init: {'theme':'neutral','flowchart':{'htmlLabels':false},'themeVariables':{'fontFamily':'DejaVu Sans'}}}%%
+flowchart LR
+    accTitle: EXP25 preservation from frozen meanings through actual packets
+    accDescr: The same sources and exact frozen B1 feed fresh BASE and PRESERVE; their packets alone feed the composition. Review locates per-unit and whole-key losses.
+    O["EXP24 H / X / Y<br/>exact source + 57 frozen B1 units"]
+    B["B2 BASE<br/>historical wire byte-identical"]
+    P["B2 PRESERVE<br/>same wire + 7 tested synthetic examples"]
+    W["Raw rows + exact evidence ranges<br/>declared lineage separately"]
+    F["Unchanged five-form projector<br/>role bindings, ports, refusals"]
+    K["Eligible actual packet<br/>no source prose / B1 / key"]
+    C["Unchanged packet-only composer<br/>new article"]
+    T["Trace by B1 component and source key<br/>source repair is separate"]
+    R["P1 source / P2 packet<br/>separate article readings"]
+    Q["Unit-to-article readback<br/>literal paths + prose spans"]
+    D["Offline lead copies<br/>carrier contrasts, no science input"]
+    O --> B
+    O --> P
+    B --> W
+    P --> W
+    W --> F
+    F --> K
+    K --> C
+    C --> R
+    K -.-> R
+    O -.-> T
+    W -.-> T
+    F -.-> T
+    K -.-> T
+    T -.-> Q
+    C -.-> Q
+    O -.-> D
+    classDef dev fill:#dcecff,stroke:#294d72,color:#113355
+    classDef check fill:#eee5fd,stroke:#765397,color:#402551
+    class O,B,P,W,F,K,C dev
+    class T,R,Q,D check

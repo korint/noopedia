@@ -1,6 +1,6 @@
 # AM002 EXP-34A — Composition, selection, and the next research boundary
 
-**Evidence availability:** This public edition reports findings and their limits. The underlying source captures, private review records, experimental code and replay archives are not included.
+[Evidence available for this AM002 study](../RESEARCH_TESTS_AND_RESULTS.md#evidence-availability)
 
 **`VERIFY / RESEARCH_DONE / ACCEPT_SCOPED`.** The scientific lead decision (internal) accepts partial evidence, not universal preservation or a production architecture. This synthesis interprets the frozen report (internal), design (internal), claim-level failure trace (internal), and paired comparison (internal) without changing them. See the [consolidated EXP-33/ARCH-01 findings](am002-exp33-arch01-consolidated-findings.md) for what preceded this work.
 
